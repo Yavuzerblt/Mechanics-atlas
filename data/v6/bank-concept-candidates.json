@@ -1,0 +1,608 @@
+[
+  {
+    "page": 1,
+    "position": 1,
+    "text": "It is possible to divide a vector by another vector, in which case the result is a scalar.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 1,
+    "position": 2,
+    "text": "A quantity can be expressed in different units, but it has only one dimension.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 1,
+    "position": 3,
+    "text": "Temperature is a vector quantity because it can sometimes be negative.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 1,
+    "position": 4,
+    "text": "If the velocity of an object has a changing direction and a constant magnitude, then the acceleration is zero.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 1,
+    "position": 5,
+    "text": "A negative acceleration always means that the speed is decreasing.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 1,
+    "position": 6,
+    "text": "The acceleration can be negative only when the object slows down.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 1,
+    "position": 7,
+    "text": "If you move north 100 m in 20 seconds and then move south 100 m in 20 seconds, your average velocity will be 5 m/s.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 1,
+    "position": 8,
+    "text": "If you move 10 meters due East in 10 seconds and then move 10 meters due West in another 10 seconds, your average velocity will be 1 m/s.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 1,
+    "position": 9,
+    "text": "I went to Istanbul, which is 450 km away, in 5 hours. Without waiting I returned back, again in 5 hours. In that case, my average velocity is 90 km/h.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 1,
+    "position": 10,
+    "text": "If you move north 10 meters in 5 seconds, and then move south 10 meters in 5 seconds, your average velocity will be zero.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 1,
+    "position": 11,
+    "text": "If an elevator goes down with constant velocity relative to the ground, the objects inside the elevator will fall down with an acceleration of magnitude smaller than g.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 1,
+    "position": 12,
+    "text": "When observed in a freely falling reference frame, all objects in free fall moves with constant velocity.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 1,
+    "position": 13,
+    "text": "If the air friction is neglected, any two objects thrown into the air move with constant velocity relative to each other.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 1,
+    "position": 14,
+    "text": "In a place where the gravity ⃗g is constant, the relative acceleration of two freely falling objects is exactly zero.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 1,
+    "position": 15,
+    "text": "In the International Space Station (ISS), the astronauts as well as ISS are in free fall. That is why they experience what we call “apparent weightlessness”.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 1,
+    "position": 16,
+    "text": "In ISS (International Space Station), the astronauts are far away from the Earth and there is almost no gravitational force on them. That’s why they experience weight- lessness.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 1,
+    "position": 17,
+    "text": "The gravity at the location of the International Space Station (ISS) is zero.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 1,
+    "position": 18,
+    "text": "An object is slowing down means that the angle between the velocity and the acceler- ation of the object is bigger than 90◦.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 1,
+    "position": 19,
+    "text": "Horizontal component of velocity of a projectile is constant.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 1,
+    "position": 20,
+    "text": "If you throw an object vertically upwards, its acceleration becomes zero when it is at its maximum height.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 1,
+    "position": 21,
+    "text": "If you throw an object vertically upwards, its acceleration when it is going up is different than its acceleration when it is going down.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 2,
+    "position": 1,
+    "text": "If Newton’s first law of motion is not valid in a reference frame, then the frame is called an accelerated reference frame.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 2,
+    "position": 2,
+    "text": "If the Newton’s first law is not satisfied, it means that we are not using an inertial reference frame.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 2,
+    "position": 3,
+    "text": "An inertial reference frame is defined as a frame in which Newton’s third law is valid.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 2,
+    "position": 4,
+    "text": "The kinetic friction force is always opposite to the relative velocity between the surfaces in contact.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 2,
+    "position": 5,
+    "text": "The ratio of the static friction force to the normal force can be smaller than the static friction coefficient µs.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 2,
+    "position": 6,
+    "text": "The static friction force is always opposite to the motion.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 2,
+    "position": 7,
+    "text": "Mass and weight are alternative names used for the same quantity.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 2,
+    "position": 8,
+    "text": "If we go to the Moon, our mass decreases but our weight remains the same.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 2,
+    "position": 9,
+    "text": "If we go to the Moon, our weight becomes smaller but our mass remains the same.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 2,
+    "position": 10,
+    "text": "The law of inertia says that if no forces act on an object, it will eventually come to rest.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 2,
+    "position": 11,
+    "text": "Mass is the opposite of inertia: objects with larger masses show less inertia.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 2,
+    "position": 12,
+    "text": "A person with mass m pulls the Earth toward himself/herself with a force of mg, where g is the gravity.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 2,
+    "position": 13,
+    "text": "If a string is massless and goes around massless pulleys, then the tension on the string has the same value at every point on the string.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 2,
+    "position": 14,
+    "text": "If an object in circular motion has constant speed, then its tangential acceleration is zero.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 2,
+    "position": 15,
+    "text": "In uniform circular motion, the acceleration is towards the center but the net force is away from the center (radially outward).",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 2,
+    "position": 16,
+    "text": "In uniform circular motion, the acceleration and the net force are both radially inward.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 2,
+    "position": 17,
+    "text": "When an object does uniform circular motion, the net force on the object will be radially outward.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 2,
+    "position": 18,
+    "text": "For an object in uniform circular motion, the work done by the centripetal force (which is responsible for keeping the object in the circular trajectory) is always positive.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 2,
+    "position": 19,
+    "text": "When an object is in uniform circular motion, there is necessarily a force on it in the radially outward direction (as well as the one in the radially inward direction).",
+    "scope_status": "selected"
+  },
+  {
+    "page": 2,
+    "position": 20,
+    "text": "In uniform circular motion, the average acceleration of the object during one complete turn (one period) is zero.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 2,
+    "position": 21,
+    "text": "In uniform circular motion, the acceleration is in the same direction as velocity.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 2,
+    "position": 22,
+    "text": "Work done by Earth on a satellite in an elliptic orbit, in a time interval of one period is zero.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 2,
+    "position": 23,
+    "text": "Work is a vector quantity.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 2,
+    "position": 24,
+    "text": "When I lift up an object, the work done by gravity on the object is negative.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 3,
+    "position": 1,
+    "text": "For all objects sliding on a stationary ground, the work done by the normal force of the ground is always zero.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 3,
+    "position": 2,
+    "text": "The total work done by static friction is always zero.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 3,
+    "position": 3,
+    "text": "Kinetic friction may do positive work on some objects, but the total work done by kinetic friction is always negative.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 3,
+    "position": 4,
+    "text": "Work done by kinetic friction force on an object can sometimes be positive.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 3,
+    "position": 5,
+    "text": "When a car speeds up without its tires skidding, it is the static friction force which causes to accelerate it.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 3,
+    "position": 6,
+    "text": "For all cases when kinetic friction force acts on an object, the work done by this force on the object is negative.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 3,
+    "position": 7,
+    "text": "The total work done by the tension in a string to all objects it is acting is zero.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 3,
+    "position": 8,
+    "text": "If I lift a halter bar from the ground and lower it back to the ground again, the total work I do on the halter is positive.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 3,
+    "position": 9,
+    "text": "As part of weight training, I lifted up a barbell from the ground and lowered it down and repeated this 20 times, but the total work I did on the barbell is zero.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 3,
+    "position": 10,
+    "text": "If I lift a halter bar from the ground and lower it back to the ground again, the total work I do on the halter is zero.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 3,
+    "position": 11,
+    "text": "I pushed my desk without slipping or sliding my hands. If I did a +300 J work on the desk, then the desk did −300 J work on me.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 3,
+    "position": 12,
+    "text": "Work done by constraint forces (normal force, static friction and tension) may be non-zero, but the total work done by them is always zero.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 3,
+    "position": 13,
+    "text": "A conservative force always points in the direction in which the corresponding potential energy is decreasing.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 3,
+    "position": 14,
+    "text": "Potential energy is defined for non-conservative forces.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 3,
+    "position": 15,
+    "text": "The stable equilibrium points are places where the potential energy is a local minimum.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 3,
+    "position": 16,
+    "text": "Gravitational force is a conservative force.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 3,
+    "position": 17,
+    "text": "An equilibrium point for a force is a place where the force is zero.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 3,
+    "position": 18,
+    "text": "A force is conservative means that there is a potential energy associated with that force.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 3,
+    "position": 19,
+    "text": "The value of potential energy at a point is physically meaningless. Only differences of potential energy enter into physics.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 3,
+    "position": 20,
+    "text": "Kinetic energy of an object is an absolute quantity, independent of the reference frame used.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 3,
+    "position": 21,
+    "text": "For a system of particles, total momentum and the velocity of the center of mass are in the same direction.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 3,
+    "position": 22,
+    "text": "The total linear momentum of a system of particles change with time only when their center of mass accelerates.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 3,
+    "position": 23,
+    "text": "The total linear momentum of a system is conserved if the system is not doing any rotational motion.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 3,
+    "position": 24,
+    "text": "Linear momentum is conserved in inelastic collisions.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 3,
+    "position": 25,
+    "text": "Internal forces within a system always add up to zero.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 4,
+    "position": 1,
+    "text": "The escape speed from the surface of the Earth is around 11 meters per second.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 4,
+    "position": 2,
+    "text": "For a satellite around the Earth, the orbit always lies in a 2-dimensional plane (unless the satellite gets boosted by rockets).",
+    "scope_status": "selected"
+  },
+  {
+    "page": 4,
+    "position": 3,
+    "text": "Work done by Earth on a satellite in an elliptic orbit in one period time interval is zero.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 4,
+    "position": 4,
+    "text": "Escape speed is the speed necessary to place an object in an orbit around the Earth.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 4,
+    "position": 5,
+    "text": "If we want to decrease the orbital radius of a satellite in circular orbit, the work we should do on the satellite has to be positive.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 4,
+    "position": 6,
+    "text": "The period of a satellite depends only on its semimajor axis length and the central mass.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 4,
+    "position": 7,
+    "text": "A satellite reaches its maximum speed when it is at the maximum distance from the central mass.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 4,
+    "position": 8,
+    "text": "The orbital period of a satellite does not depend on satellite’s mass.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 4,
+    "position": 9,
+    "text": "The orbital period of a satellite increases if the semiminor axis length is increased while semimajor axis length is kept fixed.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 4,
+    "position": 10,
+    "text": "For a satellite in an elliptical orbit, the satellite is slower when it is farther away from the central mass.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 4,
+    "position": 11,
+    "text": "The period of a satellite around the Earth is inversely proportional to the square root of its mass; if satellite’s mass increases 4 times, its period decreases 2 times.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 4,
+    "position": 12,
+    "text": "Circle is a special ellipse in which the distance between the foci is maximum.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 4,
+    "position": 13,
+    "text": "If a satellite in a circular orbit around the Earth is moving inside air, it speeds up.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 4,
+    "position": 14,
+    "text": "Angular velocity is a vector perpendicular to the rotation axis.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 4,
+    "position": 15,
+    "text": "If the rotational acceleration of a rigid body is zero, then the linear acceleration of every part of the rigid body is necessarily zero.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 4,
+    "position": 16,
+    "text": "The value of torque of a given force depends on where you choose the origin.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 4,
+    "position": 17,
+    "text": "If you roll down a ring and a disk on an incline at the same time, the disk arrives to the bottom first.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 4,
+    "position": 18,
+    "text": "Angular momentum of a system is conserved if the net external torque on the system is zero.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 4,
+    "position": 19,
+    "text": "Moment of inertia is a vector quantity.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 4,
+    "position": 20,
+    "text": "Moment of inertia is a measure of the “rotational inertia” of an object, just like mass is a measure of linear inertia.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 4,
+    "position": 21,
+    "text": "Two different persons who have chosen different origins may disagree on whether the total angular momentum of a given system is conserved or not.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 4,
+    "position": 22,
+    "text": "Conservation of angular momentum is relative! There are physical situations where it is conserved in one reference frame, but it is violated in some other frame.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 4,
+    "position": 23,
+    "text": "If a cylinder rolls without sliding, kinetic friction force acts on it.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 4,
+    "position": 24,
+    "text": "The value of angular momentum depends on where you choose the origin.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 5,
+    "position": 1,
+    "text": "Torque is a scalar quantity.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 5,
+    "position": 2,
+    "text": "If a rigid body rotates with constant angular velocity, then none of the molecules within the rigid body does accelerated motion.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 5,
+    "position": 3,
+    "text": "The period of a simple pendulum is proportional to the square-root of the mass of the pendulum bob.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 5,
+    "position": 4,
+    "text": "For a mass attached to a spring, places where the potential energy equals the total energy are called turning points.",
+    "scope_status": "selected"
+  },
+  {
+    "page": 5,
+    "position": 5,
+    "text": "The buoyant force is a result of the altitude dependence of fluid pressure.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 5,
+    "position": 6,
+    "text": "Waves can have both energy and momentum.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  },
+  {
+    "page": 5,
+    "position": 7,
+    "text": "Sound waves in the air are transverse waves.",
+    "scope_status": "outside selected core or prerequisite; not included in frequency"
+  }
+]

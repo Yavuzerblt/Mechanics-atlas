@@ -1,0 +1,2350 @@
+[
+  {
+    "id": "original-accelerated-frame-1",
+    "type": "accelerated-frame",
+    "chapter": 5,
+    "prompt": "A truck accelerates right at 6 m/s². A crate slips backward relative to its floor, with μk=0.25 and g=10 m/s². Find the signed crate acceleration relative to the truck (m/s²; right positive).",
+    "answer": -3.5,
+    "hints": [
+      "Friction opposes relative slip, not ground motion.",
+      "Subtract the frame acceleration."
+    ],
+    "steps": [
+      "N=mg, so kinetic friction points right with magnitude μkmg. Ground acceleration = 2.5 m/s².",
+      "In the truck frame add the fictitious force −mA. Newton’s law: a_rel=μkg−A.",
+      "a_rel=-3.5 m/s²."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-accelerated-frame-2",
+    "type": "accelerated-frame",
+    "chapter": 5,
+    "prompt": "A truck accelerates right at 4 m/s². A crate slips backward relative to its floor, with μk=0.15 and g=10 m/s². Find the signed crate acceleration relative to the truck (m/s²; right positive).",
+    "answer": -2.5,
+    "hints": [
+      "Friction opposes relative slip, not ground motion.",
+      "Subtract the frame acceleration."
+    ],
+    "steps": [
+      "N=mg, so kinetic friction points right with magnitude μkmg. Ground acceleration = 1.5 m/s².",
+      "In the truck frame add the fictitious force −mA. Newton’s law: a_rel=μkg−A.",
+      "a_rel=-2.5 m/s²."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-accelerated-frame-3",
+    "type": "accelerated-frame",
+    "chapter": 5,
+    "prompt": "A truck accelerates right at 8 m/s². A crate slips backward relative to its floor, with μk=0.4 and g=10 m/s². Find the signed crate acceleration relative to the truck (m/s²; right positive).",
+    "answer": -4.0,
+    "hints": [
+      "Friction opposes relative slip, not ground motion.",
+      "Subtract the frame acceleration."
+    ],
+    "steps": [
+      "N=mg, so kinetic friction points right with magnitude μkmg. Ground acceleration = 4 m/s².",
+      "In the truck frame add the fictitious force −mA. Newton’s law: a_rel=μkg−A.",
+      "a_rel=-4 m/s²."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-windshield-1",
+    "type": "windshield",
+    "chapter": 5,
+    "prompt": "A bus accelerates right at 8 m/s². A small block slides down a vertical front window with μk=0.25. With g=10 m/s², find its vertical acceleration in the ground frame (m/s²; up positive).",
+    "answer": -8.0,
+    "hints": [
+      "Horizontal contact gives the normal force.",
+      "Friction points up."
+    ],
+    "steps": [
+      "N=mA=8m. The block shares the bus horizontal acceleration.",
+      "Friction is μkN upward; a_y=μkA−g=-8 m/s²."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-windshield-2",
+    "type": "windshield",
+    "chapter": 5,
+    "prompt": "A bus accelerates right at 5 m/s². A small block slides down a vertical front window with μk=0.4. With g=10 m/s², find its vertical acceleration in the ground frame (m/s²; up positive).",
+    "answer": -8.0,
+    "hints": [
+      "Horizontal contact gives the normal force.",
+      "Friction points up."
+    ],
+    "steps": [
+      "N=mA=5m. The block shares the bus horizontal acceleration.",
+      "Friction is μkN upward; a_y=μkA−g=-8 m/s²."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-windshield-3",
+    "type": "windshield",
+    "chapter": 5,
+    "prompt": "A bus accelerates right at 12 m/s². A small block slides down a vertical front window with μk=0.5. With g=10 m/s², find its vertical acceleration in the ground frame (m/s²; up positive).",
+    "answer": -4.0,
+    "hints": [
+      "Horizontal contact gives the normal force.",
+      "Friction points up."
+    ],
+    "steps": [
+      "N=mA=12m. The block shares the bus horizontal acceleration.",
+      "Friction is μkN upward; a_y=μkA−g=-4 m/s²."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-stacked-blocks-1",
+    "type": "stacked-blocks",
+    "chapter": 5,
+    "prompt": "A 2 kg block lies on a 3 kg block on a frictionless table. A rightward 30 N force pulls the lower block; the upper slides relative to it. μk=0.2, g=10 m/s². Find the lower acceleration (m/s²).",
+    "answer": 8.666666666666666,
+    "hints": [
+      "Draw separate force diagrams.",
+      "Friction on the lower block points left."
+    ],
+    "steps": [
+      "Upper contact normal is 20 N. Friction magnitude is 4 N.",
+      "Lower: F−fk=m2 a. Thus a=8.66667 m/s²."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-stacked-blocks-2",
+    "type": "stacked-blocks",
+    "chapter": 5,
+    "prompt": "A 1 kg block lies on a 4 kg block on a frictionless table. A rightward 35 N force pulls the lower block; the upper slides relative to it. μk=0.3, g=10 m/s². Find the lower acceleration (m/s²).",
+    "answer": 8.0,
+    "hints": [
+      "Draw separate force diagrams.",
+      "Friction on the lower block points left."
+    ],
+    "steps": [
+      "Upper contact normal is 10 N. Friction magnitude is 3 N.",
+      "Lower: F−fk=m2 a. Thus a=8 m/s²."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-stacked-blocks-3",
+    "type": "stacked-blocks",
+    "chapter": 5,
+    "prompt": "A 3 kg block lies on a 5 kg block on a frictionless table. A rightward 60 N force pulls the lower block; the upper slides relative to it. μk=0.1, g=10 m/s². Find the lower acceleration (m/s²).",
+    "answer": 11.4,
+    "hints": [
+      "Draw separate force diagrams.",
+      "Friction on the lower block points left."
+    ],
+    "steps": [
+      "Upper contact normal is 30 N. Friction magnitude is 3 N.",
+      "Lower: F−fk=m2 a. Thus a=11.4 m/s²."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-kepler-period-1",
+    "type": "kepler-period",
+    "chapter": 6,
+    "prompt": "A small body orbits the Sun with semimajor axis 4 AU. Using Earth’s 1 AU, 1 year orbit, find its period (years).",
+    "answer": 8.0,
+    "hints": [
+      "Same central mass.",
+      "T²/a³ is constant."
+    ],
+    "steps": [
+      "T/1 yr=(4 AU/1 AU)^(3/2).",
+      "T=8 years."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-kepler-period-2",
+    "type": "kepler-period",
+    "chapter": 6,
+    "prompt": "A small body orbits the Sun with semimajor axis 9 AU. Using Earth’s 1 AU, 1 year orbit, find its period (years).",
+    "answer": 27.0,
+    "hints": [
+      "Same central mass.",
+      "T²/a³ is constant."
+    ],
+    "steps": [
+      "T/1 yr=(9 AU/1 AU)^(3/2).",
+      "T=27 years."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-kepler-period-3",
+    "type": "kepler-period",
+    "chapter": 6,
+    "prompt": "A small body orbits the Sun with semimajor axis 25 AU. Using Earth’s 1 AU, 1 year orbit, find its period (years).",
+    "answer": 125.0,
+    "hints": [
+      "Same central mass.",
+      "T²/a³ is constant."
+    ],
+    "steps": [
+      "T/1 yr=(25 AU/1 AU)^(3/2).",
+      "T=125 years."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-ellipse-geometry-1",
+    "type": "ellipse-geometry",
+    "chapter": 6,
+    "prompt": "An elliptical orbit has semimajor axis 10 AU and perihelion 2 AU. Find aphelion in AU.",
+    "answer": 18,
+    "hints": [
+      "The focus is not the geometric center.",
+      "rp+ra=2a."
+    ],
+    "steps": [
+      "Along the major axis, rp+ra=2a. Therefore ra=2(10)−2=18 AU."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-ellipse-geometry-2",
+    "type": "ellipse-geometry",
+    "chapter": 6,
+    "prompt": "An elliptical orbit has semimajor axis 8 AU and perihelion 3 AU. Find aphelion in AU.",
+    "answer": 13,
+    "hints": [
+      "The focus is not the geometric center.",
+      "rp+ra=2a."
+    ],
+    "steps": [
+      "Along the major axis, rp+ra=2a. Therefore ra=2(8)−3=13 AU."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-ellipse-geometry-3",
+    "type": "ellipse-geometry",
+    "chapter": 6,
+    "prompt": "An elliptical orbit has semimajor axis 15 AU and perihelion 5 AU. Find aphelion in AU.",
+    "answer": 25,
+    "hints": [
+      "The focus is not the geometric center.",
+      "rp+ra=2a."
+    ],
+    "steps": [
+      "Along the major axis, rp+ra=2a. Therefore ra=2(15)−5=25 AU."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-apsis-speed-1",
+    "type": "apsis-speed",
+    "chapter": 6,
+    "prompt": "A comet’s perihelion and aphelion distances are 2 AU and 14 AU. Find vp/va.",
+    "answer": 7.0,
+    "hints": [
+      "Gravity has no torque about the central mass.",
+      "Velocity is perpendicular to radius at both apsides."
+    ],
+    "steps": [
+      "Angular momentum conservation gives rp vp=ra va.",
+      "vp/va=ra/rp=7."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-apsis-speed-2",
+    "type": "apsis-speed",
+    "chapter": 6,
+    "prompt": "A comet’s perihelion and aphelion distances are 3 AU and 12 AU. Find vp/va.",
+    "answer": 4.0,
+    "hints": [
+      "Gravity has no torque about the central mass.",
+      "Velocity is perpendicular to radius at both apsides."
+    ],
+    "steps": [
+      "Angular momentum conservation gives rp vp=ra va.",
+      "vp/va=ra/rp=4."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-apsis-speed-3",
+    "type": "apsis-speed",
+    "chapter": 6,
+    "prompt": "A comet’s perihelion and aphelion distances are 4 AU and 20 AU. Find vp/va.",
+    "answer": 5.0,
+    "hints": [
+      "Gravity has no torque about the central mass.",
+      "Velocity is perpendicular to radius at both apsides."
+    ],
+    "steps": [
+      "Angular momentum conservation gives rp vp=ra va.",
+      "vp/va=ra/rp=5."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-circular-orbit-1",
+    "type": "circular-orbit",
+    "chapter": 6,
+    "prompt": "A satellite follows a circular orbit of radius 4e+06 m where gravity is 4 m/s². Find its speed in m/s.",
+    "answer": 4000.0,
+    "hints": [
+      "Gravity supplies radial acceleration.",
+      "g=v²/r."
+    ],
+    "steps": [
+      "v=√(gr)=√(4×4e+06)=4000 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-circular-orbit-2",
+    "type": "circular-orbit",
+    "chapter": 6,
+    "prompt": "A satellite follows a circular orbit of radius 9e+06 m where gravity is 1 m/s². Find its speed in m/s.",
+    "answer": 3000.0,
+    "hints": [
+      "Gravity supplies radial acceleration.",
+      "g=v²/r."
+    ],
+    "steps": [
+      "v=√(gr)=√(1×9e+06)=3000 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-circular-orbit-3",
+    "type": "circular-orbit",
+    "chapter": 6,
+    "prompt": "A satellite follows a circular orbit of radius 2.5e+07 m where gravity is 1 m/s². Find its speed in m/s.",
+    "answer": 5000.0,
+    "hints": [
+      "Gravity supplies radial acceleration.",
+      "g=v²/r."
+    ],
+    "steps": [
+      "v=√(gr)=√(1×2.5e+07)=5000 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-escape-1",
+    "type": "escape",
+    "chapter": 8,
+    "prompt": "At radius 2e+06 m the gravitational acceleration of a planet is 2 m/s². Find the minimum escape speed there in m/s (ignore atmosphere).",
+    "answer": 2828.42712474619,
+    "hints": [
+      "Escape threshold means E=0.",
+      "GM=gr²."
+    ],
+    "steps": [
+      "½mv²−GMm/r=0. Thus v=√(2GM/r)=√(2gr)=2828.43 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-escape-2",
+    "type": "escape",
+    "chapter": 8,
+    "prompt": "At radius 8e+06 m the gravitational acceleration of a planet is 4 m/s². Find the minimum escape speed there in m/s (ignore atmosphere).",
+    "answer": 8000.0,
+    "hints": [
+      "Escape threshold means E=0.",
+      "GM=gr²."
+    ],
+    "steps": [
+      "½mv²−GMm/r=0. Thus v=√(2GM/r)=√(2gr)=8000 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-escape-3",
+    "type": "escape",
+    "chapter": 8,
+    "prompt": "At radius 1e+07 m the gravitational acceleration of a planet is 5 m/s². Find the minimum escape speed there in m/s (ignore atmosphere).",
+    "answer": 10000.0,
+    "hints": [
+      "Escape threshold means E=0.",
+      "GM=gr²."
+    ],
+    "steps": [
+      "½mv²−GMm/r=0. Thus v=√(2GM/r)=√(2gr)=10000 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-spring-constraint-1",
+    "type": "spring-constraint",
+    "chapter": 8,
+    "prompt": "A moving pulley makes the spring extension twice the block displacement x. A block of mass 2 kg has x=0.2 m and speed 3 m/s; k=100 N/m. Find its total mechanical energy in J.",
+    "answer": 17.0,
+    "hints": [
+      "Use actual spring extension, not block displacement.",
+      "E=K+Us."
+    ],
+    "steps": [
+      "Spring extension =2x=0.4 m. Us=½k(2x)²=8 J.",
+      "K=½mv²=9 J. E=17 J."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-spring-constraint-2",
+    "type": "spring-constraint",
+    "chapter": 8,
+    "prompt": "A moving pulley makes the spring extension twice the block displacement x. A block of mass 4 kg has x=0.3 m and speed 2 m/s; k=200 N/m. Find its total mechanical energy in J.",
+    "answer": 44.0,
+    "hints": [
+      "Use actual spring extension, not block displacement.",
+      "E=K+Us."
+    ],
+    "steps": [
+      "Spring extension =2x=0.6 m. Us=½k(2x)²=36 J.",
+      "K=½mv²=8 J. E=44 J."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-spring-constraint-3",
+    "type": "spring-constraint",
+    "chapter": 8,
+    "prompt": "A moving pulley makes the spring extension twice the block displacement x. A block of mass 5 kg has x=0.5 m and speed 4 m/s; k=80 N/m. Find its total mechanical energy in J.",
+    "answer": 80.0,
+    "hints": [
+      "Use actual spring extension, not block displacement.",
+      "E=K+Us."
+    ],
+    "steps": [
+      "Spring extension =2x=1 m. Us=½k(2x)²=40 J.",
+      "K=½mv²=40 J. E=80 J."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-two-springs-1",
+    "type": "two-springs",
+    "chapter": 8,
+    "prompt": "A 2 kg block lies between two identical horizontal springs of constant 100 N/m each, both relaxed at x=0. Released from rest at x=0.3 m, find maximum speed in m/s.",
+    "answer": 3.0,
+    "hints": [
+      "Both springs store energy.",
+      "Speed peaks at minimum U."
+    ],
+    "steps": [
+      "Us=½kx²+½kx²=kx²=9 J.",
+      "At x=0, ½mv²=Us, so vmax=3 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-two-springs-2",
+    "type": "two-springs",
+    "chapter": 8,
+    "prompt": "A 3 kg block lies between two identical horizontal springs of constant 120 N/m each, both relaxed at x=0. Released from rest at x=0.5 m, find maximum speed in m/s.",
+    "answer": 4.47213595499958,
+    "hints": [
+      "Both springs store energy.",
+      "Speed peaks at minimum U."
+    ],
+    "steps": [
+      "Us=½kx²+½kx²=kx²=30 J.",
+      "At x=0, ½mv²=Us, so vmax=4.47214 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-two-springs-3",
+    "type": "two-springs",
+    "chapter": 8,
+    "prompt": "A 4 kg block lies between two identical horizontal springs of constant 200 N/m each, both relaxed at x=0. Released from rest at x=0.2 m, find maximum speed in m/s.",
+    "answer": 2.0,
+    "hints": [
+      "Both springs store energy.",
+      "Speed peaks at minimum U."
+    ],
+    "steps": [
+      "Us=½kx²+½kx²=kx²=8 J.",
+      "At x=0, ½mv²=Us, so vmax=2 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-vertical-springs-1",
+    "type": "vertical-springs",
+    "chapter": 8,
+    "prompt": "A 2 kg mass is between two vertical springs, each k=100 N/m, relaxed at y=0. It is released from rest at y=0. With upward y and g=10 m/s², find the lower turning point in m.",
+    "answer": -0.2,
+    "hints": [
+      "Include both springs and gravity.",
+      "At a turning point K=0."
+    ],
+    "steps": [
+      "U=ky²+mgy; E=0 initially.",
+      "At a turning point y(ky+mg)=0.",
+      "Nonzero root y=−mg/k=-0.2 m."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-vertical-springs-2",
+    "type": "vertical-springs",
+    "chapter": 8,
+    "prompt": "A 4 kg mass is between two vertical springs, each k=200 N/m, relaxed at y=0. It is released from rest at y=0. With upward y and g=10 m/s², find the lower turning point in m.",
+    "answer": -0.2,
+    "hints": [
+      "Include both springs and gravity.",
+      "At a turning point K=0."
+    ],
+    "steps": [
+      "U=ky²+mgy; E=0 initially.",
+      "At a turning point y(ky+mg)=0.",
+      "Nonzero root y=−mg/k=-0.2 m."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-vertical-springs-3",
+    "type": "vertical-springs",
+    "chapter": 8,
+    "prompt": "A 3 kg mass is between two vertical springs, each k=150 N/m, relaxed at y=0. It is released from rest at y=0. With upward y and g=10 m/s², find the lower turning point in m.",
+    "answer": -0.2,
+    "hints": [
+      "Include both springs and gravity.",
+      "At a turning point K=0."
+    ],
+    "steps": [
+      "U=ky²+mgy; E=0 initially.",
+      "At a turning point y(ky+mg)=0.",
+      "Nonzero root y=−mg/k=-0.2 m."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-pendulum-energy-1",
+    "type": "pendulum-energy",
+    "chapter": 8,
+    "prompt": "A pendulum of length 2 m is released from rest with its string horizontal. At a later point cos θ=0.8, where θ is measured from the downward vertical. g=10 m/s². Find its speed (m/s).",
+    "answer": 5.656854249492381,
+    "hints": [
+      "The vertical drop is L cos θ.",
+      "Tension does no work on the bob."
+    ],
+    "steps": [
+      "Loss of gravitational energy =mgL cos θ. Equate to ½mv².",
+      "v=√(2gL cos θ)=5.65685 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-pendulum-energy-2",
+    "type": "pendulum-energy",
+    "chapter": 8,
+    "prompt": "A pendulum of length 1 m is released from rest with its string horizontal. At a later point cos θ=0.6, where θ is measured from the downward vertical. g=10 m/s². Find its speed (m/s).",
+    "answer": 3.4641016151377544,
+    "hints": [
+      "The vertical drop is L cos θ.",
+      "Tension does no work on the bob."
+    ],
+    "steps": [
+      "Loss of gravitational energy =mgL cos θ. Equate to ½mv².",
+      "v=√(2gL cos θ)=3.4641 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-pendulum-energy-3",
+    "type": "pendulum-energy",
+    "chapter": 8,
+    "prompt": "A pendulum of length 3 m is released from rest with its string horizontal. At a later point cos θ=0.5, where θ is measured from the downward vertical. g=10 m/s². Find its speed (m/s).",
+    "answer": 5.477225575051661,
+    "hints": [
+      "The vertical drop is L cos θ.",
+      "Tension does no work on the bob."
+    ],
+    "steps": [
+      "Loss of gravitational energy =mgL cos θ. Equate to ½mv².",
+      "v=√(2gL cos θ)=5.47723 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-dot-work-1",
+    "type": "dot-work",
+    "chapter": 7,
+    "prompt": "A constant force F=(3, 4, 0) N produces displacement Δr=(2, -1, 0) m. Find its work (J).",
+    "answer": 2,
+    "hints": [
+      "Work is a scalar dot product.",
+      "Multiply matching components and add."
+    ],
+    "steps": [
+      "W=Fx Δx+Fy Δy+Fz Δz=2 J."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-dot-work-2",
+    "type": "dot-work",
+    "chapter": 7,
+    "prompt": "A constant force F=(2, -3, 5) N produces displacement Δr=(1, 2, 3) m. Find its work (J).",
+    "answer": 11,
+    "hints": [
+      "Work is a scalar dot product.",
+      "Multiply matching components and add."
+    ],
+    "steps": [
+      "W=Fx Δx+Fy Δy+Fz Δz=11 J."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-dot-work-3",
+    "type": "dot-work",
+    "chapter": 7,
+    "prompt": "A constant force F=(4, 1, -2) N produces displacement Δr=(-2, 3, 1) m. Find its work (J).",
+    "answer": -7,
+    "hints": [
+      "Work is a scalar dot product.",
+      "Multiply matching components and add."
+    ],
+    "steps": [
+      "W=Fx Δx+Fy Δy+Fz Δz=-7 J."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-potential-gradient-1",
+    "type": "potential-gradient",
+    "chapter": 8,
+    "prompt": "U(x,y)=−3x²+5y² joules (SI coordinates). Find Fx at (2,1) m, in N.",
+    "answer": 12,
+    "hints": [
+      "Force is the negative gradient.",
+      "Hold y constant when differentiating x."
+    ],
+    "steps": [
+      "∂U/∂x=−6x.",
+      "Fx=−∂U/∂x=12 N."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-potential-gradient-2",
+    "type": "potential-gradient",
+    "chapter": 8,
+    "prompt": "U(x,y)=−4x²+2y² joules (SI coordinates). Find Fx at (1,3) m, in N.",
+    "answer": 8,
+    "hints": [
+      "Force is the negative gradient.",
+      "Hold y constant when differentiating x."
+    ],
+    "steps": [
+      "∂U/∂x=−8x.",
+      "Fx=−∂U/∂x=8 N."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-potential-gradient-3",
+    "type": "potential-gradient",
+    "chapter": 8,
+    "prompt": "U(x,y)=−2x²+6y² joules (SI coordinates). Find Fx at (3,2) m, in N.",
+    "answer": 12,
+    "hints": [
+      "Force is the negative gradient.",
+      "Hold y constant when differentiating x."
+    ],
+    "steps": [
+      "∂U/∂x=−4x.",
+      "Fx=−∂U/∂x=12 N."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-work-budget-1",
+    "type": "work-budget",
+    "chapter": 7,
+    "prompt": "A 2 kg block at rest on a rough horizontal floor is attached to a relaxed spring k=10 N/m. A horizontal 30 N force pulls it 1 m. μk=0.2, g=10 m/s². Find final speed (m/s).",
+    "answer": 4.58257569495584,
+    "hints": [
+      "Find each force’s work separately.",
+      "Spring force varies with position."
+    ],
+    "steps": [
+      "Applied work 30 J; friction work -4 J; spring work -5 J. Normal and gravity do zero work.",
+      "Net work 21 J = ΔK. v=4.58258 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-work-budget-2",
+    "type": "work-budget",
+    "chapter": 7,
+    "prompt": "A 3 kg block at rest on a rough horizontal floor is attached to a relaxed spring k=20 N/m. A horizontal 50 N force pulls it 0.5 m. μk=0.2, g=10 m/s². Find final speed (m/s).",
+    "answer": 3.605551275463989,
+    "hints": [
+      "Find each force’s work separately.",
+      "Spring force varies with position."
+    ],
+    "steps": [
+      "Applied work 25 J; friction work -3 J; spring work -2.5 J. Normal and gravity do zero work.",
+      "Net work 19.5 J = ΔK. v=3.60555 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-work-budget-3",
+    "type": "work-budget",
+    "chapter": 7,
+    "prompt": "A 4 kg block at rest on a rough horizontal floor is attached to a relaxed spring k=30 N/m. A horizontal 60 N force pulls it 1 m. μk=0.25, g=10 m/s². Find final speed (m/s).",
+    "answer": 4.183300132670378,
+    "hints": [
+      "Find each force’s work separately.",
+      "Spring force varies with position."
+    ],
+    "steps": [
+      "Applied work 60 J; friction work -10 J; spring work -15 J. Normal and gravity do zero work.",
+      "Net work 35 J = ΔK. v=4.1833 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-loop-contact-1",
+    "type": "loop-contact",
+    "chapter": 8,
+    "prompt": "A small block slides on the inside of a frictionless vertical circular track (one-sided contact) of radius 1 m. What minimum speed at the top keeps contact? g=10 m/s². Answer in m/s.",
+    "answer": 3.1622776601683795,
+    "hints": [
+      "At the top, inward points down.",
+      "At marginal contact N=0."
+    ],
+    "steps": [
+      "mg+N=mv²/R. Setting N=0 yields v=√(gR)=3.16228 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-loop-contact-2",
+    "type": "loop-contact",
+    "chapter": 8,
+    "prompt": "A small block slides on the inside of a frictionless vertical circular track (one-sided contact) of radius 2 m. What minimum speed at the top keeps contact? g=10 m/s². Answer in m/s.",
+    "answer": 4.47213595499958,
+    "hints": [
+      "At the top, inward points down.",
+      "At marginal contact N=0."
+    ],
+    "steps": [
+      "mg+N=mv²/R. Setting N=0 yields v=√(gR)=4.47214 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-loop-contact-3",
+    "type": "loop-contact",
+    "chapter": 8,
+    "prompt": "A small block slides on the inside of a frictionless vertical circular track (one-sided contact) of radius 3 m. What minimum speed at the top keeps contact? g=10 m/s². Answer in m/s.",
+    "answer": 5.477225575051661,
+    "hints": [
+      "At the top, inward points down.",
+      "At marginal contact N=0."
+    ],
+    "steps": [
+      "mg+N=mv²/R. Setting N=0 yields v=√(gR)=5.47723 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-slack-string-1",
+    "type": "slack-string",
+    "chapter": 8,
+    "prompt": "A bob on a string of length 2 m reaches an upper position where the inward projection of gravity is g×0.6. The string just goes slack. Use g=10 m/s². Find its speed (m/s).",
+    "answer": 3.4641016151377544,
+    "hints": [
+      "At slackening tension is zero.",
+      "Gravity supplies the radial acceleration."
+    ],
+    "steps": [
+      "At T=0: v²/L=g×0.6.",
+      "v=√(12) m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-slack-string-2",
+    "type": "slack-string",
+    "chapter": 8,
+    "prompt": "A bob on a string of length 1.5 m reaches an upper position where the inward projection of gravity is g×0.8. The string just goes slack. Use g=10 m/s². Find its speed (m/s).",
+    "answer": 3.4641016151377544,
+    "hints": [
+      "At slackening tension is zero.",
+      "Gravity supplies the radial acceleration."
+    ],
+    "steps": [
+      "At T=0: v²/L=g×0.8.",
+      "v=√(12) m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-slack-string-3",
+    "type": "slack-string",
+    "chapter": 8,
+    "prompt": "A bob on a string of length 3 m reaches an upper position where the inward projection of gravity is g×0.5. The string just goes slack. Use g=10 m/s². Find its speed (m/s).",
+    "answer": 3.872983346207417,
+    "hints": [
+      "At slackening tension is zero.",
+      "Gravity supplies the radial acceleration."
+    ],
+    "steps": [
+      "At T=0: v²/L=g×0.5.",
+      "v=√(15) m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-gravity-scaling-1",
+    "type": "gravity-scaling",
+    "chapter": 6,
+    "prompt": "Gravity at orbital radius r is 2 m/s². The planet surface lies at r/3. Find surface gravity (m/s²).",
+    "answer": 18,
+    "hints": [
+      "Gravity varies as inverse radius squared.",
+      "Use distances from the center."
+    ],
+    "steps": [
+      "g_surface=g(r/r_surface)²=2×3²=18 m/s²."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-gravity-scaling-2",
+    "type": "gravity-scaling",
+    "chapter": 6,
+    "prompt": "Gravity at orbital radius r is 5 m/s². The planet surface lies at r/2. Find surface gravity (m/s²).",
+    "answer": 20,
+    "hints": [
+      "Gravity varies as inverse radius squared.",
+      "Use distances from the center."
+    ],
+    "steps": [
+      "g_surface=g(r/r_surface)²=5×2²=20 m/s²."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-gravity-scaling-3",
+    "type": "gravity-scaling",
+    "chapter": 6,
+    "prompt": "Gravity at orbital radius r is 4 m/s². The planet surface lies at r/4. Find surface gravity (m/s²).",
+    "answer": 64,
+    "hints": [
+      "Gravity varies as inverse radius squared.",
+      "Use distances from the center."
+    ],
+    "steps": [
+      "g_surface=g(r/r_surface)²=4×4²=64 m/s²."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-orbit-energy-1",
+    "type": "orbit-energy",
+    "chapter": 6,
+    "prompt": "A satellite has mass 2 kg and circular speed 3 km/s. Find its total mechanical energy in MJ, with U=0 at infinity.",
+    "answer": -9.0,
+    "hints": [
+      "Circular orbit: U=−2K.",
+      "Convert km/s to m/s or use MJ directly."
+    ],
+    "steps": [
+      "E=−½mv²=−½(2)(3×1000)² J.",
+      "E=-9 MJ."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-orbit-energy-2",
+    "type": "orbit-energy",
+    "chapter": 6,
+    "prompt": "A satellite has mass 3 kg and circular speed 4 km/s. Find its total mechanical energy in MJ, with U=0 at infinity.",
+    "answer": -24.0,
+    "hints": [
+      "Circular orbit: U=−2K.",
+      "Convert km/s to m/s or use MJ directly."
+    ],
+    "steps": [
+      "E=−½mv²=−½(3)(4×1000)² J.",
+      "E=-24 MJ."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-orbit-energy-3",
+    "type": "orbit-energy",
+    "chapter": 6,
+    "prompt": "A satellite has mass 4 kg and circular speed 5 km/s. Find its total mechanical energy in MJ, with U=0 at infinity.",
+    "answer": -50.0,
+    "hints": [
+      "Circular orbit: U=−2K.",
+      "Convert km/s to m/s or use MJ directly."
+    ],
+    "steps": [
+      "E=−½mv²=−½(4)(5×1000)² J.",
+      "E=-50 MJ."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-spring-launch-1",
+    "type": "spring-launch",
+    "chapter": 8,
+    "prompt": "A compressed spring k=300 N/m, compression 0.2 m, launches blocks of mass 2 kg left and 4 kg right on frictionless ground. Initially at rest. Find the right block speed (m/s).",
+    "answer": 1.0,
+    "hints": [
+      "The two blocks have opposite momenta.",
+      "All initial spring energy becomes kinetic energy."
+    ],
+    "steps": [
+      "v_left=−(4/2)v_right from momentum.",
+      "½kx²=½[m₂+m₂²/m₁]v_right²; v_right=1 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-spring-launch-2",
+    "type": "spring-launch",
+    "chapter": 8,
+    "prompt": "A compressed spring k=400 N/m, compression 0.3 m, launches blocks of mass 1 kg left and 3 kg right on frictionless ground. Initially at rest. Find the right block speed (m/s).",
+    "answer": 1.7320508075688772,
+    "hints": [
+      "The two blocks have opposite momenta.",
+      "All initial spring energy becomes kinetic energy."
+    ],
+    "steps": [
+      "v_left=−(3/1)v_right from momentum.",
+      "½kx²=½[m₂+m₂²/m₁]v_right²; v_right=1.73205 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-spring-launch-3",
+    "type": "spring-launch",
+    "chapter": 8,
+    "prompt": "A compressed spring k=600 N/m, compression 0.1 m, launches blocks of mass 3 kg left and 6 kg right on frictionless ground. Initially at rest. Find the right block speed (m/s).",
+    "answer": 0.5773502691896257,
+    "hints": [
+      "The two blocks have opposite momenta.",
+      "All initial spring energy becomes kinetic energy."
+    ],
+    "steps": [
+      "v_left=−(6/3)v_right from momentum.",
+      "½kx²=½[m₂+m₂²/m₁]v_right²; v_right=0.57735 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-collision-energy-1",
+    "type": "collision-energy",
+    "chapter": 8,
+    "prompt": "Two blocks 2 kg and 3 kg move on frictionless ground with signed speeds 5 and 0 m/s and stick on impact. Find kinetic energy lost (J).",
+    "answer": 15.0,
+    "hints": [
+      "Use momentum first.",
+      "Subtract final kinetic energy from initial."
+    ],
+    "steps": [
+      "v_final=(2×5+3×0)/(2+3)=2 m/s.",
+      "K_i−K_f=15 J."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-collision-energy-2",
+    "type": "collision-energy",
+    "chapter": 8,
+    "prompt": "Two blocks 1 kg and 2 kg move on frictionless ground with signed speeds 6 and -3 m/s and stick on impact. Find kinetic energy lost (J).",
+    "answer": 27.0,
+    "hints": [
+      "Use momentum first.",
+      "Subtract final kinetic energy from initial."
+    ],
+    "steps": [
+      "v_final=(1×6+2×-3)/(1+2)=0 m/s.",
+      "K_i−K_f=27 J."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-collision-energy-3",
+    "type": "collision-energy",
+    "chapter": 8,
+    "prompt": "Two blocks 4 kg and 2 kg move on frictionless ground with signed speeds 3 and -2 m/s and stick on impact. Find kinetic energy lost (J).",
+    "answer": 16.666666666666668,
+    "hints": [
+      "Use momentum first.",
+      "Subtract final kinetic energy from initial."
+    ],
+    "steps": [
+      "v_final=(4×3+2×-2)/(4+2)=1.33333 m/s.",
+      "K_i−K_f=16.6667 J."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-friction-threshold-1",
+    "type": "friction-threshold",
+    "chapter": 5,
+    "prompt": "A 5 kg block rests on a level floor with μ_s=0.3. Pull horizontally. What minimum force reaches impending slip (N), with g=10 m/s²?",
+    "answer": 15.0,
+    "hints": [
+      "Normal equals weight here.",
+      "At the threshold only, f_s=μ_sN."
+    ],
+    "steps": [
+      "N=mg=50 N.",
+      "F_min=μ_sN=15 N."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-friction-threshold-2",
+    "type": "friction-threshold",
+    "chapter": 5,
+    "prompt": "A 4 kg block rests on a level floor with μ_s=0.25. Pull horizontally. What minimum force reaches impending slip (N), with g=10 m/s²?",
+    "answer": 10.0,
+    "hints": [
+      "Normal equals weight here.",
+      "At the threshold only, f_s=μ_sN."
+    ],
+    "steps": [
+      "N=mg=40 N.",
+      "F_min=μ_sN=10 N."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-friction-threshold-3",
+    "type": "friction-threshold",
+    "chapter": 5,
+    "prompt": "A 6 kg block rests on a level floor with μ_s=0.4. Pull horizontally. What minimum force reaches impending slip (N), with g=10 m/s²?",
+    "answer": 24.0,
+    "hints": [
+      "Normal equals weight here.",
+      "At the threshold only, f_s=μ_sN."
+    ],
+    "steps": [
+      "N=mg=60 N.",
+      "F_min=μ_sN=24 N."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-weightlessness-1",
+    "type": "weightlessness",
+    "chapter": 5,
+    "prompt": "A freely falling elevator’s scale reads zero even though gravity acts on the passenger.",
+    "answer": true,
+    "hints": [
+      "What does a scale measure?"
+    ],
+    "steps": [
+      "The scale reads normal force. Free fall gives N=m(g−g)=0."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-weightlessness-2",
+    "type": "weightlessness",
+    "chapter": 5,
+    "prompt": "An elevator descending at constant velocity makes a 60 kg passenger weigh less than 600 N (g=10).",
+    "answer": false,
+    "hints": [
+      "Velocity is not acceleration."
+    ],
+    "steps": [
+      "a=0 so N=mg=600 N."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-weightlessness-3",
+    "type": "weightlessness",
+    "chapter": 5,
+    "prompt": "A cabin accelerating upward makes the apparent weight larger than mg.",
+    "answer": true,
+    "hints": [
+      "Take up as positive."
+    ],
+    "steps": [
+      "N−mg=ma, so N=m(g+a)>mg."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-friction-1",
+    "type": "friction",
+    "chapter": 5,
+    "prompt": "A 10 kg block on a level floor with μs=0.6 is pushed with 15 N horizontally but stays still; its static friction magnitude is 60 N.",
+    "answer": false,
+    "hints": [
+      "Does static friction always attain its limit?"
+    ],
+    "steps": [
+      "The needed friction is 15 N; 60 N is only the maximum."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-friction-2",
+    "type": "friction",
+    "chapter": 5,
+    "prompt": "A driven wheel rolling without slip can have forward static friction.",
+    "answer": true,
+    "hints": [
+      "Consider relative tendency of the tire contact."
+    ],
+    "steps": [
+      "The driven tire tends to slip backward relative to the road; friction can point forward."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-friction-3",
+    "type": "friction",
+    "chapter": 5,
+    "prompt": "A crate slips east relative to a conveyor moving west; the kinetic friction on the crate points west.",
+    "answer": true,
+    "hints": [
+      "Use relative motion at contact."
+    ],
+    "steps": [
+      "Kinetic friction opposes the eastward relative velocity."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-friction-work-1",
+    "type": "friction-work",
+    "chapter": 7,
+    "prompt": "A conveyor belt moving right speeds up a sliding crate to the right; friction can do positive work on the crate.",
+    "answer": true,
+    "hints": [
+      "Compare force and displacement."
+    ],
+    "steps": [
+      "Both are rightward in the ground frame."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-friction-work-2",
+    "type": "friction-work",
+    "chapter": 7,
+    "prompt": "If two surfaces slide against each other, the combined contact friction power of the two surfaces is positive.",
+    "answer": false,
+    "hints": [
+      "Use relative velocity."
+    ],
+    "steps": [
+      "P_pair=−fₖ|v_rel|≤0."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-friction-work-3",
+    "type": "friction-work",
+    "chapter": 7,
+    "prompt": "For a block sliding uphill on a fixed rough ramp, kinetic friction does negative work.",
+    "answer": true,
+    "hints": [
+      "Which way is the displacement?"
+    ],
+    "steps": [
+      "Friction points down the ramp; displacement is uphill."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-constraint-work-1",
+    "type": "constraint-work",
+    "chapter": 7,
+    "prompt": "A stationary rigid ramp’s normal force does zero work on a point mass sliding along it.",
+    "answer": true,
+    "hints": [
+      "Normal means perpendicular."
+    ],
+    "steps": [
+      "N·dr=0."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-constraint-work-2",
+    "type": "constraint-work",
+    "chapter": 7,
+    "prompt": "An ideal no-slip contact can transfer energy between two moving bodies even when its combined power is zero.",
+    "answer": true,
+    "hints": [
+      "Consider each body separately."
+    ],
+    "steps": [
+      "Equal contact velocities and opposite forces cancel pair power, not individual work."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-constraint-work-3",
+    "type": "constraint-work",
+    "chapter": 7,
+    "prompt": "Tension always does zero work on each individual body attached to a string.",
+    "answer": false,
+    "hints": [
+      "Think of an object lifted by a rope."
+    ],
+    "steps": [
+      "Tension and displacement can be parallel, giving positive work."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-conservative-force-1",
+    "type": "conservative-force",
+    "chapter": 8,
+    "prompt": "If a force is Fₓ=−4x, its potential can be U=2x²+C.",
+    "answer": true,
+    "hints": [
+      "Differentiate U."
+    ],
+    "steps": [
+      "−dU/dx=−4x."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-conservative-force-2",
+    "type": "conservative-force",
+    "chapter": 8,
+    "prompt": "A conservative force does nonzero net work around a closed loop.",
+    "answer": false,
+    "hints": [
+      "Compare initial and final U."
+    ],
+    "steps": [
+      "W=−ΔU=0 for a closed loop."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-conservative-force-3",
+    "type": "conservative-force",
+    "chapter": 8,
+    "prompt": "A position-dependent force is necessarily conservative in two dimensions.",
+    "answer": false,
+    "hints": [
+      "Consider a nonzero curl."
+    ],
+    "steps": [
+      "Position dependence alone does not ensure path independence."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-potential-reference-1",
+    "type": "potential-reference",
+    "chapter": 8,
+    "prompt": "Adding 100 J to a potential function changes the associated force.",
+    "answer": false,
+    "hints": [
+      "Differentiate the constant."
+    ],
+    "steps": [
+      "Its derivative is zero; force is unchanged."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-potential-reference-2",
+    "type": "potential-reference",
+    "chapter": 8,
+    "prompt": "Gravitational potential near Earth may be chosen as zero at the laboratory floor.",
+    "answer": true,
+    "hints": [
+      "Is zero absolute?"
+    ],
+    "steps": [
+      "Only consistent potential differences affect dynamics."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-potential-reference-3",
+    "type": "potential-reference",
+    "chapter": 8,
+    "prompt": "Changing the potential zero while holding the numerical total energy fixed always describes the same physical orbit.",
+    "answer": false,
+    "hints": [
+      "Shift E consistently with U."
+    ],
+    "steps": [
+      "K=E−U; shifting only U changes K."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-energy-frame-1",
+    "type": "energy-frame",
+    "chapter": 7,
+    "prompt": "A passenger sitting in a moving train has zero kinetic energy in the train frame.",
+    "answer": true,
+    "hints": [
+      "What speed is measured there?"
+    ],
+    "steps": [
+      "v_rel=0."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-energy-frame-2",
+    "type": "energy-frame",
+    "chapter": 7,
+    "prompt": "A passenger sitting in a train has the same kinetic energy in the ground and train frames.",
+    "answer": false,
+    "hints": [
+      "K depends on speed."
+    ],
+    "steps": [
+      "Ground-frame kinetic energy is positive; train-frame is zero."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-energy-frame-3",
+    "type": "energy-frame",
+    "chapter": 7,
+    "prompt": "A Galilean boost changes the kinetic energy of a moving body in general.",
+    "answer": true,
+    "hints": [
+      "Use v′=v−V."
+    ],
+    "steps": [
+      "K′=½m|v−V|², generally different."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-energy-conservation-1",
+    "type": "energy-conservation",
+    "chapter": 8,
+    "prompt": "An isolated system of two objects sticking together always conserves total mechanical energy.",
+    "answer": false,
+    "hints": [
+      "Is mechanical energy the same as total energy?"
+    ],
+    "steps": [
+      "Internal dissipation changes mechanical energy to internal energy."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-energy-conservation-2",
+    "type": "energy-conservation",
+    "chapter": 8,
+    "prompt": "With only conservative forces doing work, K+U stays constant.",
+    "answer": true,
+    "hints": [
+      "Apply the work–energy theorem."
+    ],
+    "steps": [
+      "ΔK=W_c=−ΔU."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-energy-conservation-3",
+    "type": "energy-conservation",
+    "chapter": 8,
+    "prompt": "A rough fixed surface can reduce a block’s mechanical energy even if total energy of block plus surface is conserved.",
+    "answer": true,
+    "hints": [
+      "Where does the lost energy go?"
+    ],
+    "steps": [
+      "Friction transfers mechanical energy to internal thermal energy."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-equilibrium-1",
+    "type": "equilibrium",
+    "chapter": 8,
+    "prompt": "For U(x)=3x², x=0 is a stable equilibrium.",
+    "answer": true,
+    "hints": [
+      "Examine the curvature."
+    ],
+    "steps": [
+      "U has a local minimum at x=0."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-equilibrium-2",
+    "type": "equilibrium",
+    "chapter": 8,
+    "prompt": "For U(x)=−2x², x=0 is stable because F=0.",
+    "answer": false,
+    "hints": [
+      "Zero force does not guarantee stability."
+    ],
+    "steps": [
+      "U has a local maximum; small displacement increases the outward force."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-equilibrium-3",
+    "type": "equilibrium",
+    "chapter": 8,
+    "prompt": "At a one-dimensional turning point, the force must be zero.",
+    "answer": false,
+    "hints": [
+      "Turning point means v=0."
+    ],
+    "steps": [
+      "The force can be nonzero and reverse the velocity."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-orbital-mass-1",
+    "type": "orbital-mass",
+    "chapter": 6,
+    "prompt": "A test-mass satellite doubles its mass without recoil; its orbit around a fixed central mass is unchanged.",
+    "answer": true,
+    "hints": [
+      "Cancel the orbiting mass in Newton’s law."
+    ],
+    "steps": [
+      "Acceleration GM/r² remains unchanged."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-orbital-mass-2",
+    "type": "orbital-mass",
+    "chapter": 6,
+    "prompt": "Two negligible-mass satellites at the same circular radius have different periods solely because one is heavier.",
+    "answer": false,
+    "hints": [
+      "Find period from gravity."
+    ],
+    "steps": [
+      "T=2π√(r³/GM) is the same."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-orbital-mass-3",
+    "type": "orbital-mass",
+    "chapter": 6,
+    "prompt": "For a binary system of comparable masses, the exact relative-orbit period depends on the sum of both masses.",
+    "answer": true,
+    "hints": [
+      "Use the relative equation of motion."
+    ],
+    "steps": [
+      "T²=4π²a³/[G(M+m)]."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-kepler-area-1",
+    "type": "kepler-area",
+    "chapter": 6,
+    "prompt": "In an ideal central gravitational field, equal areas are swept in equal time intervals.",
+    "answer": true,
+    "hints": [
+      "What is the torque about the force center?"
+    ],
+    "steps": [
+      "Torque vanishes; areal velocity h/2 is constant."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-kepler-area-2",
+    "type": "kepler-area",
+    "chapter": 6,
+    "prompt": "For an ellipse, the satellite’s tangential speed is largest at apoapsis.",
+    "answer": false,
+    "hints": [
+      "Use angular momentum at apsides."
+    ],
+    "steps": [
+      "r_pv_p=r_av_a; r_p<r_a implies v_p>v_a."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-kepler-area-3",
+    "type": "kepler-area",
+    "chapter": 6,
+    "prompt": "Doubling the time interval doubles the swept area along a Kepler orbit.",
+    "answer": true,
+    "hints": [
+      "Areal velocity is constant."
+    ],
+    "steps": [
+      "ΔA=(h/2)Δt."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-work-sign-1",
+    "type": "work-sign",
+    "chapter": 7,
+    "prompt": "A 20 N force acts north as a body moves 3 m east; its work is zero.",
+    "answer": true,
+    "hints": [
+      "Use the angle between vectors."
+    ],
+    "steps": [
+      "20×3×cos90°=0."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-work-sign-2",
+    "type": "work-sign",
+    "chapter": 7,
+    "prompt": "A resisting force acting opposite to a 4 m displacement does positive work.",
+    "answer": false,
+    "hints": [
+      "cos180°=−1."
+    ],
+    "steps": [
+      "The work is negative."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-work-sign-3",
+    "type": "work-sign",
+    "chapter": 7,
+    "prompt": "An object in uniform circular motion receives zero instantaneous power from its net radial force.",
+    "answer": true,
+    "hints": [
+      "Compare v and radial force."
+    ],
+    "steps": [
+      "P=F·v=0."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-orbit-classification-1",
+    "type": "orbit-classification",
+    "chapter": 6,
+    "prompt": "A tangential launch at v=√(GM/r) produces a circular orbit in ideal gravity.",
+    "answer": true,
+    "hints": [
+      "Compare centripetal and gravitational acceleration."
+    ],
+    "steps": [
+      "They coincide at this speed."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-orbit-classification-2",
+    "type": "orbit-classification",
+    "chapter": 6,
+    "prompt": "At a given radius, v=√(2GM/r) with nonzero angular momentum gives a parabolic trajectory.",
+    "answer": true,
+    "hints": [
+      "Evaluate E."
+    ],
+    "steps": [
+      "E=0; eccentricity is 1."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-orbit-classification-3",
+    "type": "orbit-classification",
+    "chapter": 6,
+    "prompt": "A body launched tangentially at twice the circular speed has negative total orbital energy.",
+    "answer": false,
+    "hints": [
+      "Compare against escape speed."
+    ],
+    "steps": [
+      "2v_c>√2v_c, so E>0 and orbit is hyperbolic."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-accelerating-incline-1",
+    "type": "accelerating-incline",
+    "chapter": 5,
+    "prompt": "A smooth ramp slopes down to the right at angle θ with sinθ=0.6 and cosθ=0.8. It accelerates right at 2 m/s². Find signed down-ramp relative acceleration (m/s²), g=10.",
+    "answer": 4.4,
+    "hints": [
+      "Resolve gravity and fictitious force along the ramp."
+    ],
+    "steps": [
+      "a_rel=g sinθ−A cosθ=6−0.8(2)=4.4 m/s²."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-accelerating-incline-2",
+    "type": "accelerating-incline",
+    "chapter": 5,
+    "prompt": "A smooth ramp slopes down to the right at angle θ with sinθ=0.6 and cosθ=0.8. It accelerates right at 5 m/s². Find signed down-ramp relative acceleration (m/s²), g=10.",
+    "answer": 2.0,
+    "hints": [
+      "Resolve gravity and fictitious force along the ramp."
+    ],
+    "steps": [
+      "a_rel=g sinθ−A cosθ=6−0.8(5)=2 m/s²."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-accelerating-incline-3",
+    "type": "accelerating-incline",
+    "chapter": 5,
+    "prompt": "A smooth ramp slopes down to the right at angle θ with sinθ=0.6 and cosθ=0.8. It accelerates right at 8 m/s². Find signed down-ramp relative acceleration (m/s²), g=10.",
+    "answer": -0.40000000000000036,
+    "hints": [
+      "Resolve gravity and fictitious force along the ramp."
+    ],
+    "steps": [
+      "a_rel=g sinθ−A cosθ=6−0.8(8)=-0.4 m/s²."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-connected-friction-1",
+    "type": "connected-friction",
+    "chapter": 5,
+    "prompt": "Two 2 kg and 3 kg blocks are connected by a light rope sliding right on a horizontal floor, μk=0.2. A horizontal 30 N force pulls the second block right. Find the tension (N), g=10.",
+    "answer": 12.0,
+    "hints": [
+      "Treat both blocks as one system first.",
+      "Use only the first block to find T."
+    ],
+    "steps": [
+      "a=30/(2+3)−0.2×10=4 m/s².",
+      "T=m₁(a+μkg)=12 N."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-connected-friction-2",
+    "type": "connected-friction",
+    "chapter": 5,
+    "prompt": "Two 3 kg and 5 kg blocks are connected by a light rope sliding right on a horizontal floor, μk=0.1. A horizontal 40 N force pulls the second block right. Find the tension (N), g=10.",
+    "answer": 15.0,
+    "hints": [
+      "Treat both blocks as one system first.",
+      "Use only the first block to find T."
+    ],
+    "steps": [
+      "a=40/(3+5)−0.1×10=4 m/s².",
+      "T=m₁(a+μkg)=15 N."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-connected-friction-3",
+    "type": "connected-friction",
+    "chapter": 5,
+    "prompt": "Two 4 kg and 2 kg blocks are connected by a light rope sliding right on a horizontal floor, μk=0.3. A horizontal 48 N force pulls the second block right. Find the tension (N), g=10.",
+    "answer": 32.0,
+    "hints": [
+      "Treat both blocks as one system first.",
+      "Use only the first block to find T."
+    ],
+    "steps": [
+      "a=48/(4+2)−0.3×10=5 m/s².",
+      "T=m₁(a+μkg)=32 N."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-incline-spring-energy-1",
+    "type": "incline-spring-energy",
+    "chapter": 8,
+    "prompt": "A 2 kg block slides from rest down a rough ramp of vertical height 2 m and horizontal run 3 m, μk=0.2, then compresses a spring of 200 N/m on frictionless horizontal ground. Find maximum compression (m), g=10.",
+    "answer": 0.5291502622129182,
+    "hints": [
+      "Use the horizontal projection to calculate friction work.",
+      "At maximum compression v=0."
+    ],
+    "steps": [
+      "W_f=−μmg×run=−12 J.",
+      "½kx²=mgh+W_f=28 J.",
+      "x=0.52915 m."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-incline-spring-energy-2",
+    "type": "incline-spring-energy",
+    "chapter": 8,
+    "prompt": "A 4 kg block slides from rest down a rough ramp of vertical height 3 m and horizontal run 4 m, μk=0.25, then compresses a spring of 400 N/m on frictionless horizontal ground. Find maximum compression (m), g=10.",
+    "answer": 0.6324555320336759,
+    "hints": [
+      "Use the horizontal projection to calculate friction work.",
+      "At maximum compression v=0."
+    ],
+    "steps": [
+      "W_f=−μmg×run=−40 J.",
+      "½kx²=mgh+W_f=80 J.",
+      "x=0.632456 m."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-incline-spring-energy-3",
+    "type": "incline-spring-energy",
+    "chapter": 8,
+    "prompt": "A 5 kg block slides from rest down a rough ramp of vertical height 1 m and horizontal run 2 m, μk=0.15, then compresses a spring of 350 N/m on frictionless horizontal ground. Find maximum compression (m), g=10.",
+    "answer": 0.4472135954999579,
+    "hints": [
+      "Use the horizontal projection to calculate friction work.",
+      "At maximum compression v=0."
+    ],
+    "steps": [
+      "W_f=−μmg×run=−15 J.",
+      "½kx²=mgh+W_f=35 J.",
+      "x=0.447214 m."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-hoop-energy-1",
+    "type": "hoop-energy",
+    "chapter": 8,
+    "prompt": "A bead begins just below the top of a smooth vertical circular hoop that constrains the bead on both sides of radius 1 m with negligible initial speed. At an angle θ from the downward vertical with cosθ=0, find its speed (m/s), g=10.",
+    "answer": 4.47213595499958,
+    "hints": [
+      "Height loss is R(1+cosθ)."
+    ],
+    "steps": [
+      "½mv²=mgR(1+cosθ); v=√(20×1×(1+(0)))=4.47214 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-hoop-energy-2",
+    "type": "hoop-energy",
+    "chapter": 8,
+    "prompt": "A bead begins just below the top of a smooth vertical circular hoop that constrains the bead on both sides of radius 2 m with negligible initial speed. At an angle θ from the downward vertical with cosθ=0.5, find its speed (m/s), g=10.",
+    "answer": 7.745966692414834,
+    "hints": [
+      "Height loss is R(1+cosθ)."
+    ],
+    "steps": [
+      "½mv²=mgR(1+cosθ); v=√(20×2×(1+(0.5)))=7.74597 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-hoop-energy-3",
+    "type": "hoop-energy",
+    "chapter": 8,
+    "prompt": "A bead begins just below the top of a smooth vertical circular hoop that constrains the bead on both sides of radius 0.5 m with negligible initial speed. At an angle θ from the downward vertical with cosθ=-0.6, find its speed (m/s), g=10.",
+    "answer": 2.0,
+    "hints": [
+      "Height loss is R(1+cosθ)."
+    ],
+    "steps": [
+      "½mv²=mgR(1+cosθ); v=√(20×0.5×(1+(-0.6)))=2 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-elliptic-flight-1",
+    "type": "elliptic-flight",
+    "chapter": 6,
+    "prompt": "A probe departs tangentially from periapsis at radius 1 planet radii and reaches apoapsis at 4 planet radii. Its periapsis speed is 8 km/s. Find apoapsis speed (km/s).",
+    "answer": 2.0,
+    "hints": [
+      "Both velocities are tangential at the apsides."
+    ],
+    "steps": [
+      "r_pv_p=r_av_a; v_a=1×8/4=2 km/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-elliptic-flight-2",
+    "type": "elliptic-flight",
+    "chapter": 6,
+    "prompt": "A probe departs tangentially from periapsis at radius 2 planet radii and reaches apoapsis at 6 planet radii. Its periapsis speed is 9 km/s. Find apoapsis speed (km/s).",
+    "answer": 3.0,
+    "hints": [
+      "Both velocities are tangential at the apsides."
+    ],
+    "steps": [
+      "r_pv_p=r_av_a; v_a=2×9/6=3 km/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-elliptic-flight-3",
+    "type": "elliptic-flight",
+    "chapter": 6,
+    "prompt": "A probe departs tangentially from periapsis at radius 3 planet radii and reaches apoapsis at 9 planet radii. Its periapsis speed is 12 km/s. Find apoapsis speed (km/s).",
+    "answer": 4.0,
+    "hints": [
+      "Both velocities are tangential at the apsides."
+    ],
+    "steps": [
+      "r_pv_p=r_av_a; v_a=3×12/9=4 km/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-power-1",
+    "type": "power",
+    "chapter": 7,
+    "prompt": "At one instant a force F=(3, 4) N acts on an object with velocity v=(2, -1) m/s. Find signed instantaneous power (W).",
+    "answer": 2,
+    "hints": [
+      "Power is the dot product, not magnitude times magnitude."
+    ],
+    "steps": [
+      "P=F·v=3×(2)+4×(-1)=2 W."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-power-2",
+    "type": "power",
+    "chapter": 7,
+    "prompt": "At one instant a force F=(5, -2) N acts on an object with velocity v=(0, 3) m/s. Find signed instantaneous power (W).",
+    "answer": -6,
+    "hints": [
+      "Power is the dot product, not magnitude times magnitude."
+    ],
+    "steps": [
+      "P=F·v=5×(0)+-2×(3)=-6 W."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-power-3",
+    "type": "power",
+    "chapter": 7,
+    "prompt": "At one instant a force F=(-4, 3) N acts on an object with velocity v=(2, 4) m/s. Find signed instantaneous power (W).",
+    "answer": 4,
+    "hints": [
+      "Power is the dot product, not magnitude times magnitude."
+    ],
+    "steps": [
+      "P=F·v=-4×(2)+3×(4)=4 W."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-rolling-energy-1",
+    "type": "rolling-energy",
+    "chapter": 8,
+    "prompt": "A uniform disk rolls without slipping from rest down a ramp of height 1.8 m. I=0.5mR²; g=10 m/s². Find its center-of-mass speed (m/s).",
+    "answer": 4.898979485566356,
+    "hints": [
+      "Include rotation as well as translation.",
+      "Use ω=v/R."
+    ],
+    "steps": [
+      "No mechanical energy is dissipated by ideal rolling on a fixed ramp.",
+      "mgh=½mv²+½Iω²=½m(1+β)v².",
+      "v=√(2gh/(1+β))=4.89898 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-rolling-energy-2",
+    "type": "rolling-energy",
+    "chapter": 8,
+    "prompt": "A thin ring rolls without slipping from rest down a ramp of height 2.0 m. I=1mR²; g=10 m/s². Find its center-of-mass speed (m/s).",
+    "answer": 4.47213595499958,
+    "hints": [
+      "Include rotation as well as translation.",
+      "Use ω=v/R."
+    ],
+    "steps": [
+      "No mechanical energy is dissipated by ideal rolling on a fixed ramp.",
+      "mgh=½mv²+½Iω²=½m(1+β)v².",
+      "v=√(2gh/(1+β))=4.47214 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-rolling-energy-3",
+    "type": "rolling-energy",
+    "chapter": 8,
+    "prompt": "A uniform solid sphere rolls without slipping from rest down a ramp of height 2.1 m. I=0.4mR²; g=10 m/s². Find its center-of-mass speed (m/s).",
+    "answer": 5.477225575051661,
+    "hints": [
+      "Include rotation as well as translation.",
+      "Use ω=v/R."
+    ],
+    "steps": [
+      "No mechanical energy is dissipated by ideal rolling on a fixed ramp.",
+      "mgh=½mv²+½Iω²=½m(1+β)v².",
+      "v=√(2gh/(1+β))=5.47723 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-oscillator-energy-1",
+    "type": "oscillator-energy",
+    "chapter": 8,
+    "prompt": "A 2 kg mass at equilibrium receives a kick of 3 m/s on an ideal spring k=200 N/m. Find its total mechanical energy (J).",
+    "answer": 9.0,
+    "hints": [
+      "Energy at equilibrium is entirely kinetic.",
+      "At a turning point all energy is potential."
+    ],
+    "steps": [
+      "E=½mv₀²=9 J.",
+      "Set ½kA²=E to find amplitude.",
+      "A=0.3 m; requested answer=9."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-oscillator-energy-2",
+    "type": "oscillator-energy",
+    "chapter": 8,
+    "prompt": "A 0.5 kg mass is kicked at equilibrium at 4 m/s on a spring k=800 N/m. Find its maximum displacement magnitude (m).",
+    "answer": 0.1,
+    "hints": [
+      "Energy at equilibrium is entirely kinetic.",
+      "At a turning point all energy is potential."
+    ],
+    "steps": [
+      "E=½mv₀²=4 J.",
+      "Set ½kA²=E to find amplitude.",
+      "A=0.1 m; requested answer=0.1."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-oscillator-energy-3",
+    "type": "oscillator-energy",
+    "chapter": 8,
+    "prompt": "A 3 kg mass on an ideal spring k=300 N/m starts at equilibrium with v=-2 m/s. Find its first negative turning point (m).",
+    "answer": -0.2,
+    "hints": [
+      "Energy at equilibrium is entirely kinetic.",
+      "At a turning point all energy is potential."
+    ],
+    "steps": [
+      "E=½mv₀²=6 J.",
+      "Set ½kA²=E to find amplitude.",
+      "A=0.2 m; requested answer=-0.2."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-variable-work-1",
+    "type": "variable-work",
+    "chapter": 7,
+    "prompt": "In SI units a force Fₓ(x)=3x+2 acts on a particle moving from x=0 m to x=4 m. Find its signed work (J).",
+    "answer": 32.0,
+    "hints": [
+      "The force is not constant.",
+      "Integrate Fₓ dx over the signed interval."
+    ],
+    "steps": [
+      "W=∫ Fₓ(x) dx.",
+      "An antiderivative is (a/2)x²+bx.",
+      "W=(3/2)(4²−(0)²)+(2)(4−(0))=32 J."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-variable-work-2",
+    "type": "variable-work",
+    "chapter": 7,
+    "prompt": "In SI units a force Fₓ(x)=-2x+8 acts on a particle moving from x=1 m to x=3 m. Find its signed work (J).",
+    "answer": 8.0,
+    "hints": [
+      "The force is not constant.",
+      "Integrate Fₓ dx over the signed interval."
+    ],
+    "steps": [
+      "W=∫ Fₓ(x) dx.",
+      "An antiderivative is (a/2)x²+bx.",
+      "W=(-2/2)(3²−(1)²)+(8)(3−(1))=8 J."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-variable-work-3",
+    "type": "variable-work",
+    "chapter": 7,
+    "prompt": "In SI units a force Fₓ(x)=5x-4 acts on a particle moving from x=-2 m to x=2 m. Find its signed work (J).",
+    "answer": -16.0,
+    "hints": [
+      "The force is not constant.",
+      "Integrate Fₓ dx over the signed interval."
+    ],
+    "steps": [
+      "W=∫ Fₓ(x) dx.",
+      "An antiderivative is (a/2)x²+bx.",
+      "W=(5/2)(2²−(-2)²)+(-4)(2−(-2))=-16 J."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-angled-pull-1",
+    "type": "angled-pull",
+    "chapter": 5,
+    "prompt": "A 5 kg crate rests on a level floor. μs=0.5, g=10 m/s². A rope pulls 37° above horizontal (sin=0.6, cos=0.8). Find the force at impending slip (N).",
+    "answer": 22.727272727272727,
+    "hints": [
+      "Vertical balance sets N.",
+      "At impending slip fₛ=μₛN."
+    ],
+    "steps": [
+      "N=50−0.6F.",
+      "0.8F=0.5(50−0.6F).",
+      "F=25/1.1=22.73 N."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-angled-pull-2",
+    "type": "angled-pull",
+    "chapter": 5,
+    "prompt": "A 6 kg crate is pulled 30° above horizontal. g=10 m/s². What force makes the floor normal zero (N)?",
+    "answer": 120,
+    "hints": [
+      "Normal cannot be negative.",
+      "At lift-off F sinθ=mg."
+    ],
+    "steps": [
+      "N=60−F sin30°.",
+      "Set N=0. F=120 N."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-angled-pull-3",
+    "type": "angled-pull",
+    "chapter": 5,
+    "prompt": "A 10 kg crate slides right on a level floor. A 50 N pull points 37° above horizontal (sin=0.6, cos=0.8); μk=0.2, g=10. Find acceleration (m/s²).",
+    "answer": 2.6,
+    "hints": [
+      "The pull reduces N.",
+      "Subtract kinetic friction from horizontal pull."
+    ],
+    "steps": [
+      "N=100−30=70 N; fₖ=14 N.",
+      "Fₓ=40 N. a=(40−14)/10=2.6 m/s²."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-no-slip-coupling-1",
+    "type": "no-slip-coupling",
+    "chapter": 5,
+    "prompt": "A 2 kg upper block sits on a 3 kg lower block on a smooth floor. A 15 N force pulls the lower block right. No slip occurs. Find static friction on the upper block (N).",
+    "answer": 6,
+    "hints": [
+      "Both blocks share acceleration.",
+      "Upper block is accelerated only by friction."
+    ],
+    "steps": [
+      "a=15/5=3 m/s².",
+      "fₛ=2(3)=6 N right."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-no-slip-coupling-2",
+    "type": "no-slip-coupling",
+    "chapter": 5,
+    "prompt": "A 2 kg top block and 4 kg bottom block share a frictionless floor system. μs=0.4, g=10. A force pulls the TOP block right. Find maximum applied force for no slip (N).",
+    "answer": 12,
+    "hints": [
+      "The bottom is accelerated only by static friction.",
+      "Maximum shared acceleration is μs m_top g/m_bottom."
+    ],
+    "steps": [
+      "fₛ,max=0.4(2)(10)=8 N.",
+      "a_max=8/4=2 m/s².",
+      "F_max=(2+4)2=12 N."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-no-slip-coupling-3",
+    "type": "no-slip-coupling",
+    "chapter": 5,
+    "prompt": "A 1 kg upper block sits on a 2 kg lower block. The lower block is pulled with 12 N while the floor exerts 3 N kinetic friction. No slip. Find μs,min between blocks, g=10.",
+    "answer": 0.3,
+    "hints": [
+      "Use the combined system.",
+      "Required friction on the top equals m₁a."
+    ],
+    "steps": [
+      "a=(12−3)/3=3 m/s².",
+      "fₛ=3 N; N=10 N.",
+      "μs,min=3/10=0.3."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-radial-escape-boost-1",
+    "type": "radial-escape-boost",
+    "chapter": 8,
+    "prompt": "A satellite has circular speed 4 km/s. A small object leaves it radially outward relative to the satellite. Find the minimum relative launch speed for escape (km/s).",
+    "answer": 4,
+    "hints": [
+      "Radial and tangential velocities are perpendicular.",
+      "Escape requires v_total²≥2v_c²."
+    ],
+    "steps": [
+      "v_total²=v_c²+w².",
+      "At marginal escape v_c²+w²=2v_c²; w=v_c=4 km/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-radial-escape-boost-2",
+    "type": "radial-escape-boost",
+    "chapter": 8,
+    "prompt": "A satellite has circular speed 6 km/s. An object is launched forward tangentially relative to it. Find minimum relative speed for escape (km/s).",
+    "answer": 2.485281374238571,
+    "hints": [
+      "Velocities are parallel.",
+      "v_c+w=√2 v_c."
+    ],
+    "steps": [
+      "Escape threshold=6√2 km/s.",
+      "w=6(√2−1)≈2.485 km/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-radial-escape-boost-3",
+    "type": "radial-escape-boost",
+    "chapter": 8,
+    "prompt": "At circular speed 3 km/s, a probe receives an outward radial impulse giving it an additional 4 km/s. Find its speed at infinity (km/s).",
+    "answer": 2.6457513110645907,
+    "hints": [
+      "Use energy after the impulse.",
+      "v∞²=v_total²−2v_c²."
+    ],
+    "steps": [
+      "v_total²=3²+4²=25 (km/s)².",
+      "v∞²=25−18=7; v∞=√7 km/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-pendulum-force-1",
+    "type": "pendulum-force",
+    "chapter": 8,
+    "prompt": "A 2 kg pendulum is released from rest with its string horizontal. At 60° from downward vertical, find tension (N), g=10.",
+    "answer": 30,
+    "hints": [
+      "Energy gives speed before Newton’s second law.",
+      "T−mg cosθ=mv²/L."
+    ],
+    "steps": [
+      "v²=2gL cos60°.",
+      "T=3mg cos60°=30 N."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-pendulum-force-2",
+    "type": "pendulum-force",
+    "chapter": 8,
+    "prompt": "A 3 kg bob on a 2 m string passes the bottom at 4 m/s. Find tension (N), g=10.",
+    "answer": 54,
+    "hints": [
+      "Inward is upward at the bottom.",
+      "T−mg=mv²/L."
+    ],
+    "steps": [
+      "a_rad=16/2=8 m/s².",
+      "T=30+24=54 N."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-pendulum-force-3",
+    "type": "pendulum-force",
+    "chapter": 8,
+    "prompt": "A pendulum is released from rest at 30° from downward vertical. Find initial tangential acceleration magnitude (m/s²), g=10.",
+    "answer": 5,
+    "hints": [
+      "At release radial acceleration is zero.",
+      "Gravity projected along tangent gives g sinθ."
+    ],
+    "steps": [
+      "a_t=g sin30°=5 m/s², toward bottom."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-spring-force-equilibrium-1",
+    "type": "spring-force-equilibrium",
+    "chapter": 8,
+    "prompt": "Two horizontal springs of k=80 N/m each attach to a 2 kg mass. Both relaxed at x=0. Find signed acceleration at x=+0.25 m (m/s²).",
+    "answer": -20,
+    "hints": [
+      "Both springs restore toward zero.",
+      "F=−2kx."
+    ],
+    "steps": [
+      "F=−2(80)(0.25)=−40 N.",
+      "a=−40/2=−20 m/s²."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-spring-force-equilibrium-2",
+    "type": "spring-force-equilibrium",
+    "chapter": 8,
+    "prompt": "A 4 kg mass attaches to two vertical springs of k=100 N/m each, both relaxed at y=0. Upward positive, g=10. Find equilibrium coordinate y (m).",
+    "answer": -0.2,
+    "hints": [
+      "Include gravity in U.",
+      "Set dU/dy=0."
+    ],
+    "steps": [
+      "U=ky²+mgy.",
+      "2ky+mg=0, y=−40/200=−0.2 m."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-spring-force-equilibrium-3",
+    "type": "spring-force-equilibrium",
+    "chapter": 8,
+    "prompt": "A 5 kg mass is coupled to a pulley so a spring of k=50 N/m extends by 2x. Find signed acceleration at x=0.4 m (m/s²).",
+    "answer": -16,
+    "hints": [
+      "Differentiate potential with respect to block displacement, not spring extension.",
+      "U=2kx²; Fₓ=−4kx."
+    ],
+    "steps": [
+      "Fₓ=−4(50)(0.4)=−80 N.",
+      "a=−80/5=−16 m/s²."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-energy-speed-position-1",
+    "type": "energy-speed-position",
+    "chapter": 8,
+    "prompt": "A 2 kg particle has E=25 J in U(x)=3x²+1 J. Find its speed at x=2 m (m/s).",
+    "answer": 3.4641016151377544,
+    "hints": [
+      "K=E−U.",
+      "v=√(2K/m)."
+    ],
+    "steps": [
+      "U(2)=13 J, K=12 J.",
+      "v=√12 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-energy-speed-position-2",
+    "type": "energy-speed-position",
+    "chapter": 8,
+    "prompt": "A 3 kg block starts at rest at x=0.5 m between two identical springs k=120 N/m. Find speed at x=0.25 m (m/s).",
+    "answer": 3.872983346207417,
+    "hints": [
+      "Both springs contribute to U=kx².",
+      "Energy conservation."
+    ],
+    "steps": [
+      "E=120(0.5²)=30 J; U=120(0.25²)=7.5 J.",
+      "K=22.5 J; v=√15 m/s."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-energy-speed-position-3",
+    "type": "energy-speed-position",
+    "chapter": 8,
+    "prompt": "A 2 kg particle with total energy 18 J moves in U(x)=2x² J. Find positive turning point (m).",
+    "answer": 3,
+    "hints": [
+      "At a turning point speed is zero.",
+      "Solve E=U."
+    ],
+    "steps": [
+      "18=2x².",
+      "Positive root x=3 m."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-constant-density-gravity-1",
+    "type": "constant-density-gravity",
+    "chapter": 6,
+    "prompt": "Two uniform spherical planets have equal density. Planet B has triple the radius of A. Find g_B/g_A.",
+    "answer": 3,
+    "hints": [
+      "Mass scales as R³.",
+      "g=GM/R²."
+    ],
+    "steps": [
+      "g∝R for fixed density.",
+      "Ratio=3."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-constant-density-gravity-2",
+    "type": "constant-density-gravity",
+    "chapter": 6,
+    "prompt": "Two equal-density planets have surface gravities in ratio g_B/g_A=2.5. Find their escape-speed ratio v_B/v_A.",
+    "answer": 2.5,
+    "hints": [
+      "g∝R at fixed density.",
+      "v_esc=√(2gR)."
+    ],
+    "steps": [
+      "R_B/R_A=2.5.",
+      "v_B/v_A=√(2.5×2.5)=2.5."
+    ],
+    "source": "original practice; not a past exam"
+  },
+  {
+    "id": "original-constant-density-gravity-3",
+    "type": "constant-density-gravity",
+    "chapter": 6,
+    "prompt": "A uniform spherical planet has g=8 m/s² at its surface. Find gravity at half its surface radius, assuming uniform density (m/s²).",
+    "answer": 4,
+    "hints": [
+      "Only enclosed mass contributes inside a uniform sphere.",
+      "M(r)∝r³."
+    ],
+    "steps": [
+      "g(r)=GM(r)/r²∝r.",
+      "g(R/2)=4 m/s²."
+    ],
+    "source": "original practice; not a past exam"
+  }
+]

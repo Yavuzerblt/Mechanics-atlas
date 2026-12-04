@@ -1,0 +1,110 @@
+{
+  "d2023-q2": {
+    "a": "In the truck frame draw N up, mg down, kinetic friction right and the fictitious force m a_T left. N=mg; a_rel=μ_k g−a_T=2−5=−3 m/s².",
+    "b": "Add the truck acceleration: a_B=a_rel+a_T=−3+5=2 m/s² right.",
+    "c": "In the ground frame omit fictitious force. Friction is right because the box slips left relative to the floor. f_k=40 N, N=200 N; a_B=40/20=2 m/s² right."
+  },
+  "d2023-q3": {
+    "a": "Same central mass as Earth: T²/a³ is constant. a=(64 yr/1 yr)^(2/3) AU=16 AU.",
+    "b": "The two apsides span the major axis: r_a=2a−r_p=32−2=30 AU.",
+    "c": "At each apsis the velocity is perpendicular to the radius. Conservation of angular momentum gives r_p v_p=r_a v_a, so v_max/v_min=30/2=15.",
+    "d": "For negligible comet mass and isotropic mass loss with no recoil, the position and velocity follow the same central acceleration GM/r². The orbit, axes and period remain unchanged."
+  },
+  "d2023-q4": {
+    "a": "The moving pulley changes the spring length by 2x. Hence E=½m v²+½k(2x)².",
+    "b": "F_x=−dU/dx=−4kx; a=−4kx/m=−7.5 m/s² at x=0.3 m.",
+    "c": "E=½(40)(2²)+½(250)(0.6²)=125 J. At the right turning point v=0, so x_max=√(125/500)=0.5 m.",
+    "d": "Maximum speed occurs at x=0 where U=0; v_max=√(2E/m)=2.5 m/s."
+  },
+  "d2023-q5": {
+    "a": "At slackening T=0. The inward component of gravity at f is g cos θ; tangential magnitude is g sin θ. v_f²/L=g cos θ, so v_f=√(gL cos θ).",
+    "b": "The height increase from i to f in the drawing is L(1+cos θ). Conservation of energy gives v_i²=v_f²+2gL(1+cos θ)=gL(2+3cos θ).",
+    "c": "At the lowest point, inward is up. T_i−mg=mv_i²/L; T_i=3mg(1+cos θ)."
+  },
+  "d2022-q2": {
+    "a": "Gravity provides centripetal acceleration: GMm/r²=mv²/r. Thus v=√(GM/r), T=2π√(r³/GM).",
+    "b": "With zero potential at infinity, K=GMm/(2r), U=−GMm/r; E=−GMm/(2r).",
+    "c": "Immediately after doubling, E=½m(2v)²−GMm/r=GMm/r>0. It escapes; at infinity ½m v_inf²=GMm/r, so v_inf=√(2GM/r)."
+  },
+  "d2022-q3": {
+    "a": "The displacement is horizontal. W_F=100(0.2)(4/5)=16 J. N=100−100(3/5)=40 N, so W_f=−0.5(40)(0.2)=−4 J. W_s=−½(350)(0.2²)=−7 J. W_N=W_g=0.",
+    "b": "Net work=16−4−7=5 J. Starting from rest, ½(10)v²=5, hence v=1 m/s."
+  },
+  "d2022-q4": {
+    "a": "The height drop in the figure is R cos θ. Tension is perpendicular to the displacement. Energy yields v_f=√(2gR cos θ).",
+    "b": "Draw tension toward O and weight vertically downward. Radial acceleration points toward O; tangential acceleration points down the tangent toward the lowest point.",
+    "c": "a_rad=v²/R=2g cos θ; |a_tan|=g sin θ. T−mg cos θ=ma_rad, so T=3mg cos θ."
+  },
+  "d2022-q5": {
+    "c": "Mixed momentum/energy problem. Initial mechanical energy is ½(0.4)(30²)+½(0.2)(30²)+(0.2)(10)(45)=360 J. Center of mass starts at y=15 m, v=10 m/s up; at ground v=−20 m/s. Final mechanical energy=½(0.6)(20²)=120 J. Energy converted to internal energy in collision=240 J (no other dissipative process assumed)."
+  },
+  "d2019-q2": {
+    "a": "In the bus frame N points right, fictitious force m a_B left, weight down, kinetic friction up because A slides downward.",
+    "b": "Horizontal constraint gives N=m a_B. Vertical acceleration a_y=μ_k a_B−g=0.5(6)−10=−7 m/s². Relative acceleration is −7 j m/s².",
+    "c": "Add the frame acceleration: a_A=(6 i−7 j) m/s²."
+  },
+  "d2019-q3": {
+    "a": "For a circular orbit GMm/R²=m(2π/T)²R, hence T²=4π²R³/(GM).",
+    "b": "Using the Earth as reference, T_Eris=(64)^(3/2) yr=512 yr.",
+    "c": "r_a=2(64)−40=88 AU. Angular momentum conservation at apsides gives v_p/v_a=88/40=2.2."
+  },
+  "d2019-q4": {
+    "a": "Here θ is measured from the horizontal in the source figure. Height drop=L sin θ. v=√(2gL sin θ).",
+    "b": "Draw T along the string toward the pivot and mg vertically downward.",
+    "c": "a_rad=v²/L=2g sin θ toward O. Tangential acceleration has magnitude g cos θ toward the bottom.",
+    "d": "T−mg sin θ=m a_rad, hence T=3mg sin θ."
+  },
+  "d2019-q5": {
+    "a": "Use F=−∇U. For U=100−10xy²z³, F=(10y²z³,20xyz³,30xy²z²) N. At (1,1,1), divide by m=2 kg: a=(5,10,15) m/s².",
+    "b": "Displacement=(1,2,3) m. W=F·Δr=1−10+9=0 J."
+  },
+  "d2019-q6": {
+    "a": "Each spring deforms by x; U=kx². E=k(0.5²)=150 J. Turning points satisfy E=U, so x=±0.5 m.",
+    "b": "At x=0, ½mv²=150 J; v_max=10 m/s.",
+    "c": "At x=−0.3, U=600(0.3²)=54 J; K=96 J; speed=√(192/3)=8 m/s.",
+    "d": "F=−2kx=360 N right; a=120 m/s² right."
+  },
+  "d2018-q2": {
+    "a": "Upper: weight down, N₁ up, friction right. Lower: weight and N₁ down, floor normal up, pull right, both kinetic frictions left (for the stated slip).",
+    "b": "N₁=10 N, N₂=30 N, f₁=1 N, f₂=6 N. a₁=1/1=1 m/s²; a₂=(15−1−6)/2=4 m/s².",
+    "c": "If the blocks move together, treat them as one system; external horizontal force=12−6=6 N. a=6/3=2 m/s².",
+    "d": "The upper block has only static friction horizontally. f_s=m₁a=2 N right. The problem explicitly states no relative slip."
+  },
+  "d2018-q3": {
+    "a": "r=4.5×10⁷ m. v=√(gr)=3000 m/s; T=2πr/v=30000π s≈94248 s.",
+    "b": "Inverse-square law: g_s=g(r/r_s)²=0.2(7²)=9.8 m/s².",
+    "c": "v_s/v₀=√7; T_s/T₀=(1/7)^(3/2).",
+    "d": "A tangential boost above circular speed but below escape leaves E<0. The new orbit is an ellipse with the boost location at periapsis, planet at one focus."
+  },
+  "d2018-q4": {
+    "a": "From start to P, gravity work=−mgr=−30 J; friction work=−μmgd=−34 J. ΔK=½(2)(6²)=36 J. Thus W_s=100 J and ΔU_s=−100 J.",
+    "b": "At P, inward is horizontal and gravity is vertical: N=mv²/r=48 N inward. a_rad=24 m/s² inward; a_tan=10 m/s² downward. Magnitude=26 m/s².",
+    "c": "Energy from P to top: v_Q²=36−2(10)(1.5)=6 m²/s². Contact at Q requires v_Q²≥gr=15. The condition fails; the block loses contact before Q."
+  },
+  "d2018-q5": {
+    "a": "Upward y positive, both springs deform by |y|; U(y)=ky²+mgy, choosing U(0)=0.",
+    "b": "Released from rest at y=0 gives E=0. Solve y(ky+mg)=0: y=0 and y=−mg/k.",
+    "c": "U is minimum at y=−mg/(2k), U_min=−m²g²/(4k). Set ½mv²=−U_min: v_max=g√(m/(2k)).",
+    "d": "F_y=−2ky−mg; at y=0, a_y=−g."
+  },
+  "d2018-q6": {
+    "a": "Mixed momentum/energy: choose right positive. Momentum: 10v₁+20v₂=0. Energy: ½(6000)(0.2²)=½(10)v₁²+½(20)v₂².",
+    "b": "Initial spring energy=120 J. Substitute v₁=−2v₂; 30v₂²=120, giving v₂=2 m/s right, v₁=−4 m/s left."
+  },
+  "d2017-q2": {
+    "a": "GM_E/r²=(2π/T)²r, therefore T=2π√(r³/(GM_E)).",
+    "b": "K=GM_E m/(2r), U=−GM_E m/r, E=−GM_E m/(2r).",
+    "c": "The outward radial velocity w is perpendicular to the satellite tangential speed v_c. Escape requires ½m(v_c²+w²)−GM_E m/r≥0. With v_c²=GM_E/r, w≥√(GM_E/r)."
+  },
+  "d2017-q3": {
+    "a": "Yes; a differentiable scalar potential is supplied and the force is its negative gradient.",
+    "b": "F=(6x,−10y) N. At (0,0), F=0.",
+    "c": "At (2,1), F=(12,−10) N.",
+    "d": "U_i=1 J, U_f=5−12+1=−6 J. K_i=9 J, E=10 J. K_f=16 J; v_f=4 m/s.",
+    "e": "W=−ΔU=−(−6−1)=7 J. ΔK=16−9=7 J, verifying W_net=ΔK."
+  },
+  "d2017-q4": {
+    "a": "At release, v=0 so a_rad=0. With θ=37° from vertical, a_tan=g sin θ=6 m/s² toward bottom; T=mg cos θ=40 N.",
+    "b": "At bottom, a_tan=0. Energy gives v²=2gL(1−cos θ)=4 m²/s²; a_rad=4 m/s² upward. T=mg+ma_rad=70 N."
+  }
+}

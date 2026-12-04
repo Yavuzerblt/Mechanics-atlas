@@ -1,0 +1,411 @@
+[
+  {
+    "id": "bank-q31",
+    "pdf_page": 35,
+    "question": 31,
+    "parts": "a",
+    "types": [
+      "accelerated-frame"
+    ],
+    "year": null,
+    "exam": null,
+    "original_url": "question-bank.pdf#page=35",
+    "count_status": "Undated source; excluded from verified exam frequency",
+    "title": "Accelerated bus observation",
+    "solutions": {
+      "a": "For the floor block, N=mg and applied F=35 N right. In the bus frame add fictitious force 5×3=15 N left. Net horizontal force 20 N gives a_rel=4 m/s² right."
+    }
+  },
+  {
+    "id": "bank-q34",
+    "pdf_page": 38,
+    "question": 34,
+    "parts": "a–c",
+    "types": [
+      "accelerating-incline"
+    ],
+    "year": null,
+    "exam": null,
+    "original_url": "question-bank.pdf#page=38",
+    "count_status": "Undated source; excluded from verified exam frequency",
+    "title": "Frictionless accelerating incline",
+    "solutions": {
+      "a": "Incline slopes down to the right. Real forces: mg down and N perpendicular to ramp, up/right. Fictitious force mA to the left.",
+      "b": "Use down-ramp t=(cosθ,−sinθ), outward n=(sinθ,cosθ). N=m(g cosθ+A sinθ)=11m N. a_rel=g sinθ−A cosθ=6−4=2 m/s² down the slope.",
+      "c": "a_rel=(1.6,−1.2) m/s². Add (5,0): a_ground=(6.6,−1.2) m/s²."
+    }
+  },
+  {
+    "id": "bank-q35",
+    "pdf_page": 39,
+    "question": 35,
+    "parts": "a–d",
+    "types": [
+      "connected-friction"
+    ],
+    "year": null,
+    "exam": null,
+    "original_url": "question-bank.pdf#page=39",
+    "count_status": "Undated source; excluded from verified exam frequency",
+    "title": "Two connected blocks with friction",
+    "solutions": {
+      "a": "m₁: N₁ up, weight down, T right, friction left. m₂: N₂ up, weight down, F at 37° above +x, T and friction left.",
+      "b": "N₁=10 N; N₂=40−50(3/5)=10 N. Both fₖ=5 N. T−5=a; 40−T−5=4a.",
+      "c": "Sum horizontal equations: 40−10=5a, giving a=6 m/s² right.",
+      "d": "N₁=N₂=10 N; f₁=f₂=5 N left; T=11 N."
+    }
+  },
+  {
+    "id": "bank-q39",
+    "pdf_page": 43,
+    "question": 39,
+    "parts": "a–b",
+    "types": [
+      "stacked-blocks"
+    ],
+    "year": null,
+    "exam": null,
+    "original_url": "question-bank.pdf#page=43",
+    "count_status": "Undated source; excluded from verified exam frequency",
+    "title": "Top block driven on frictionless floor",
+    "solutions": {
+      "a": "No slip: a=24/3=8 m/s² for both. Lower block needs 8 N right; top feels 8 N left. Static maximum=0.55(20)=11 N, so valid.",
+      "b": "Sliding friction=0.2(20)=4 N, right on lower and left on upper. a₁=4/1=4 m/s²; a₂=(36−4)/2=16 m/s²."
+    }
+  },
+  {
+    "id": "bank-q43",
+    "pdf_page": 47,
+    "question": 43,
+    "parts": "a–c",
+    "types": [
+      "friction-threshold"
+    ],
+    "year": null,
+    "exam": null,
+    "original_url": "question-bank.pdf#page=47",
+    "count_status": "Undated source; excluded from verified exam frequency",
+    "title": "Angled force, sliding and lift-off thresholds",
+    "solutions": {
+      "a": "At rest N=mg−F sinθ. Impending slip F cosθ=μₛN, hence F_min=μₛmg/(cosθ+μₛsinθ).",
+      "b": "At loss of contact N=0, so F_max=mg/sinθ for sinθ>0.",
+      "c": "While sliding on the floor a=[F cosθ−μₖ(mg−F sinθ)]/m. This assumes continued contact and rightward slip."
+    }
+  },
+  {
+    "id": "bank-q48",
+    "pdf_page": 52,
+    "question": 48,
+    "parts": "a,b",
+    "types": [
+      "dot-work",
+      "potential-gradient"
+    ],
+    "year": null,
+    "exam": null,
+    "original_url": "question-bank.pdf#page=52",
+    "count_status": "Undated source; excluded from verified exam frequency",
+    "title": "Dot product and potential gradient",
+    "solutions": {
+      "a": "Δr=(4,−3,0) m. W=F·Δr=5(4)+4(−3)+1(0)=8 J.",
+      "b": "F=(10xy,5x²,−6) N; at (1,1,1) it equals (10,5,−6) N."
+    }
+  },
+  {
+    "id": "bank-q51",
+    "pdf_page": 55,
+    "question": 51,
+    "parts": "a–e",
+    "types": [
+      "incline-spring-energy"
+    ],
+    "year": null,
+    "exam": null,
+    "original_url": "question-bank.pdf#page=55",
+    "count_status": "Undated source; excluded from verified exam frequency",
+    "title": "Rough incline and horizontal spring",
+    "solutions": {
+      "a": "From the figure, ramp rise=1 m and horizontal run=2 m. N=mg cosθ and ramp length D, so W_f=−μₖmg Dcosθ=−0.1(5)(10)(2)=−10 J.",
+      "b": "The stationary incline has zero displacement; work on it by friction is zero.",
+      "c": "W_g=mg(1 m)=50 J.",
+      "d": "ΔU_g=−W_g=−50 J.",
+      "e": "Initial and final kinetic energies are zero. ½kx²=50−10=40 J; x=√(80/500)=0.4 m."
+    }
+  },
+  {
+    "id": "bank-q59",
+    "pdf_page": 63,
+    "question": 59,
+    "parts": "a–b",
+    "types": [
+      "work-budget"
+    ],
+    "year": null,
+    "exam": null,
+    "original_url": "question-bank.pdf#page=63",
+    "count_status": "Undated source; excluded from verified exam frequency",
+    "title": "Down and up a rough incline",
+    "solutions": {
+      "a": "Down: W_g=mgD sin37°=60 J; W_F=FD cos37°=20 J. ΔK=½(2)(4²)=16 J, so W_f=16−60−20=−64 J.",
+      "b": "Up: W_g=−60 J, W_F=−20 J, W_f=−64 J because the normal load and distance are unchanged. K_i=144 J, v_i=12 m/s."
+    }
+  },
+  {
+    "id": "bank-q62",
+    "pdf_page": 66,
+    "question": 62,
+    "parts": "a–c",
+    "types": [
+      "hoop-energy"
+    ],
+    "year": null,
+    "exam": null,
+    "original_url": "question-bank.pdf#page=66",
+    "count_status": "Undated source; excluded from verified exam frequency",
+    "title": "Bead on a vertical circular hoop",
+    "solutions": {
+      "a": "θ is measured from the downward radius. Height drop from top is R(1+cosθ). v=√[2gR(1+cosθ)]. Exact top-rest equilibrium needs an infinitesimal disturbance to start.",
+      "b": "Inward radial acceleration v²/R=2g(1+cosθ). Tangential acceleration magnitude g sinθ toward bottom. Gravity has inward projection −g cosθ. Therefore inward hoop force=m g(2+3cosθ); magnitude is its absolute value.",
+      "c": "Set signed hoop force to zero: cosθ=−2/3; θ≈131.81° from the downward vertical."
+    }
+  },
+  {
+    "id": "bank-q63",
+    "pdf_page": 67,
+    "question": 63,
+    "parts": "a–d",
+    "types": [
+      "elliptic-flight"
+    ],
+    "year": null,
+    "exam": null,
+    "original_url": "question-bank.pdf#page=67",
+    "count_status": "Undated source; excluded from verified exam frequency",
+    "title": "Elliptical flight from Earth",
+    "solutions": {
+      "a": "At initial and final points the velocity is tangential. r_p=R_E, r_a=3R_E, so a=2R_E. Focus separation=2ae=2R_E; second focus lies along major axis away from Earth toward apogee.",
+      "b": "Angular momentum or energy yields v_f=v₀/3=√(GM_E/(6R_E)). Energy at launch is −GM_E m/(4R_E).",
+      "c": "Circular orbit with equal period has radius equal to semimajor axis, 2R_E.",
+      "d": "From periapsis to apoapsis takes half a period: Δt=π√[(2R_E)³/(GM_E)]."
+    }
+  },
+  {
+    "id": "bank-q66",
+    "pdf_page": 70,
+    "question": 66,
+    "parts": "a–c",
+    "types": [
+      "escape",
+      "gravity-scaling"
+    ],
+    "year": null,
+    "exam": null,
+    "original_url": "question-bank.pdf#page=70",
+    "count_status": "Undated source; excluded from verified exam frequency",
+    "title": "Escape speed and constant-density scaling",
+    "solutions": {
+      "a": "With U(∞)=0, marginal escape means E=0: ½mv²−GMm/R=0, v_esc=√(2GM/R).",
+      "b": "Minimum incoming speed at infinity is zero; conservation of energy gives impact speed v_esc.",
+      "c": "At fixed density M∝R³, so g∝R and v_esc∝R. Thus g′/g=4 implies v′_esc/v_esc=4."
+    }
+  },
+  {
+    "id": "bank-q70",
+    "pdf_page": 74,
+    "question": 70,
+    "parts": "a–d",
+    "types": [
+      "apsis-speed",
+      "gravity-scaling",
+      "kepler-period",
+      "orbit-classification"
+    ],
+    "year": null,
+    "exam": null,
+    "original_url": "question-bank.pdf#page=74",
+    "count_status": "Undated source; excluded from verified exam frequency",
+    "title": "Circular versus elliptical satellite",
+    "solutions": {
+      "a": "At apsides r_p v_p=r_a v_a; ratio v₂P/v₂A=(5R/2)/(R/2)=5.",
+      "b": "Gravity ∝1/r², giving a₁B/a₂A=(5/2)²=25/4.",
+      "c": "a₂=(R/2+5R/2)/2=3R/2. T₁/T₂=(2/3)^(3/2).",
+      "d": "v=1.5v_c>√2v_c. E=GMm/R(9/8−1)=GMm/(8R)>0, hyperbola. The initial point is periapsis with tangential velocity."
+    }
+  },
+  {
+    "id": "bank-q92",
+    "pdf_page": 97,
+    "question": 92,
+    "parts": "d",
+    "types": [
+      "power"
+    ],
+    "year": null,
+    "exam": null,
+    "original_url": "question-bank.pdf#page=97",
+    "count_status": "Undated source; excluded from verified frequency",
+    "title": "Instantaneous power (mixed rotation question)",
+    "solutions": {
+      "d": "Only instantaneous power belongs here: P=F·v=(0,0,6)·(4,0,−1)=−6 W."
+    }
+  },
+  {
+    "id": "bank-q2-p6",
+    "pdf_page": 6,
+    "question": 2,
+    "parts": {
+      "i": "energy-conservation",
+      "v": "kepler-period",
+      "vii": "accelerated-frame",
+      "xiii": "accelerated-frame",
+      "xiv": "accelerated-frame",
+      "xv": "weightlessness"
+    },
+    "types": [
+      "energy-conservation",
+      "kepler-period",
+      "accelerated-frame"
+    ],
+    "year": null,
+    "exam": null,
+    "original_url": "question-bank.pdf#page=6",
+    "count_status": "Undated source; excluded from verified exam frequency",
+    "title": "Completion questions: energy, frames and orbital periods",
+    "solutions": {
+      "i": "Mechanical energy is conserved if the net nonconservative work on the chosen system is zero. In general Δ(K+U)=W_nc.",
+      "v": "The semimajor axis a, for a fixed solar mass in the test-particle approximation. T²=4π²a³/(GM).",
+      "vii": "An inertial reference frame. A free particle keeps a constant velocity.",
+      "xiii": "Check Newton’s first law: an isolated particle moves with constant velocity.",
+      "xiv": "Newton’s laws in their ordinary inertial-frame form require apparent forces in a translating accelerated frame. This does not mean fundamental physics ceases to apply.",
+      "xv": "It moves under gravity alone, neglecting drag and other forces."
+    },
+    "scope": "core"
+  },
+  {
+    "id": "bank-q2-p7",
+    "pdf_page": 7,
+    "question": 2,
+    "parts": {
+      "xvii": "conservative-force",
+      "xix": "kepler-area"
+    },
+    "types": [
+      "conservative-force",
+      "kepler-area"
+    ],
+    "year": null,
+    "exam": null,
+    "original_url": "question-bank.pdf#page=7",
+    "count_status": "Undated source; excluded from verified exam frequency",
+    "title": "Completion questions: potential and Kepler area law",
+    "solutions": {
+      "xvii": "A single-valued position-dependent potential energy whose negative gradient gives the force, in the region under consideration.",
+      "xix": "The line from the Sun to the planet sweeps out equal areas in equal time intervals."
+    },
+    "scope": "core"
+  },
+  {
+    "id": "bank-q31-p35",
+    "pdf_page": 35,
+    "question": 31,
+    "parts": {
+      "c": "rolling-energy"
+    },
+    "types": [
+      "rolling-energy"
+    ],
+    "year": null,
+    "exam": null,
+    "original_url": "question-bank.pdf#page=35",
+    "count_status": "Undated source; excluded from verified exam frequency",
+    "title": "Mixed-topic extension: rolling energy",
+    "solutions": {
+      "c": "Conservation of mechanical energy: mgh = ½mv² + ½Iω². For a uniform disk I=½mR² and rolling without slipping gives ω=v/R, so mgh=¾mv². With h=0.30 m, v=√(4gh/3)=2.0 m/s for g=10 m/s² (1.98 m/s for g=9.81)."
+    },
+    "scope": "mixed prerequisite: rotational kinetic energy"
+  },
+  {
+    "id": "bank-q97-p102",
+    "pdf_page": 102,
+    "question": 97,
+    "parts": {
+      "c": "oscillator-energy",
+      "d": "oscillator-energy"
+    },
+    "types": [
+      "oscillator-energy"
+    ],
+    "year": null,
+    "exam": null,
+    "original_url": "question-bank.pdf#page=102",
+    "count_status": "Undated source; excluded from verified exam frequency",
+    "title": "Spring energy as a function of time",
+    "solutions": {
+      "c": "From x(0)=0 and v(0)=6 m/s, ω=√(4500/5)=30 rad/s, x=0.2 sin(30t) m and v=6 cos(30t) m/s. K=90 cos²(30t) J; U=90 sin²(30t) J; E=90 J.",
+      "d": "At the first turning point, v=0, so 30t=π/2; t=π/60 s. Energy is entirely elastic potential at this instant."
+    },
+    "scope": "mixed prerequisite: SHM"
+  },
+  {
+    "id": "bank-q98-p103",
+    "pdf_page": 103,
+    "question": 98,
+    "parts": {
+      "c": "oscillator-energy"
+    },
+    "types": [
+      "oscillator-energy"
+    ],
+    "year": null,
+    "exam": null,
+    "original_url": "question-bank.pdf#page=103",
+    "count_status": "Undated source; excluded from verified exam frequency",
+    "title": "First minimum of kinetic energy",
+    "solutions": {
+      "c": "ω=√(800/0.5)=40 rad/s, x=(4/40)sin(40t), v=4 cos(40t). The minimum K=0 is first reached when 40t=π/2, so t=π/80 s."
+    },
+    "scope": "mixed prerequisite: SHM"
+  },
+  {
+    "id": "bank-q99-p104",
+    "pdf_page": 104,
+    "question": 99,
+    "parts": {
+      "c": "oscillator-energy"
+    },
+    "types": [
+      "oscillator-energy"
+    ],
+    "year": null,
+    "exam": null,
+    "original_url": "question-bank.pdf#page=104",
+    "count_status": "Undated source; excluded from verified exam frequency",
+    "title": "Constant spring oscillator energy",
+    "solutions": {
+      "c": "k=mω²=600 N/m, A=0.10 m. Released from rest at a turning point, E=½kA²=3 J at every instant. The ideal spring is conservative and there is no other work."
+    },
+    "scope": "mixed prerequisite: SHM"
+  },
+  {
+    "id": "bank-q100-p105",
+    "pdf_page": 105,
+    "question": 100,
+    "parts": {
+      "a": "oscillator-energy",
+      "d": "oscillator-energy"
+    },
+    "types": [
+      "oscillator-energy"
+    ],
+    "year": null,
+    "exam": null,
+    "original_url": "question-bank.pdf#page=105",
+    "count_status": "Undated source; excluded from verified exam frequency",
+    "title": "Turning points and mechanical energy graph",
+    "solutions": {
+      "a": "At equilibrium E=½mv₀²=37.5 J. At a turning point K=0, so ½kx²=37.5 J, x=±0.25 m.",
+      "d": "ω=20 rad/s; x=−0.25 sin(20t) m, v=−5 cos(20t) m/s; E=37.5 J, a horizontal line. At t=0 x=0, v=−5; at π/40 s x=−0.25, v=0."
+    },
+    "scope": "mixed prerequisite: SHM"
+  }
+]

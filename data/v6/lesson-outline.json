@@ -1,0 +1,294 @@
+[
+  [
+    5,
+    "Friction & non-inertial frames",
+    "Sürtünme ve ivmeli referans sistemleri",
+    [
+      [
+        "Static and kinetic friction",
+        "Static friction self-adjusts up to a limit to prevent slipping; kinetic friction acts once surfaces slide relative to each other. Always determine whether no-slip is possible before deciding which law to use.",
+        "0 ≤ |fₛ| ≤ μₛN; |fₖ| = μₖN",
+        "f and N: N; μ dimensionless. Use the equality for static friction only at the threshold. Giancoli concordance: 4-8 Friction."
+      ],
+      [
+        "Free-body workflow for friction problems",
+        "Draw all real forces first, choose axes along the likely motion or constraint, and write Newton’s second law componentwise. Friction direction follows actual or impending relative motion, not the object’s velocity alone.",
+        "ΣFₓ = maₓ; ΣFᵧ = maᵧ",
+        "Resolve forces before substituting friction formulas. Giancoli concordance: 4-7 Free-body diagrams, 4-8 Inclines."
+      ],
+      [
+        "Friction on an incline",
+        "On a stationary incline, choose axes parallel and perpendicular to the plane. Then N = mg cosθ unless other forces have normal components. Along the plane, compare the required static friction with μₛN.",
+        "N = mg cosθ; mg∥ = mg sinθ",
+        "N, mg∥: N; θ: angle. Use kinetic friction only after the no-slip test fails. Giancoli concordance: 4-8 Inclines."
+      ],
+      [
+        "Angled pull and lift-off",
+        "A pull at angle α changes the normal force and therefore the maximum static or kinetic friction. Separate the “start sliding” condition from the “lose contact” condition.",
+        "N = mg − F sinα; Fmin = μₛmg/(cosα + μₛsinα)",
+        "Valid on a horizontal floor with 0<α<90°. Lift-off occurs at N = 0. Giancoli concordance: 4-6 Normal force, 4-8 Friction."
+      ],
+      [
+        "Translating accelerating frame",
+        "For a nonrotating frame that accelerates with A relative to the ground, subtract the frame acceleration from the object’s ground acceleration. In the accelerating frame you may add a fictitious force −mA and solve as if Newton’s law still holds.",
+        "aᵣₑₗ = a − A; ΣFᵣₑₐₗ − mA = maᵣₑₗ",
+        "Use only for translating, nonrotating frames. In the inertial ground frame, do not add the fictitious force. Giancoli concordance: 4-2 Inertial reference frames."
+      ],
+      [
+        "Apparent weight and elevators",
+        "A scale reads the normal force, not mg directly. In vertical motion, apparent weight increases when the acceleration has an upward component and decreases when it has a downward component.",
+        "N = m(g + aᵧ)",
+        "Upward positive convention. Free fall gives N = 0. Giancoli concordance: 4-6 Weight and normal force; related circular-motion contact ideas from 5-2."
+      ],
+      [
+        "Rotating frames and fictitious forces",
+        "In coordinates rotating with angular velocity Ω, inertial forces must supplement real forces. The centrifugal term points away from the rotation axis and the Coriolis term is perpendicular to relative velocity.",
+        "Fcf = −m Ω × (Ω × r); Fcor = −2m Ω × vrel; Feuler = −m (dΩ/dt) × r",
+        "For a rotating origin that also translates, add −mA. These are rotating-coordinate equations, not extra real interactions. Giancoli Appendix C (PDF p.1020 onward); Euler vector term is an Atlas extension."
+      ],
+      [
+        "Coupled blocks and no-slip test",
+        "When bodies are intended to move together, first assume one common acceleration. Compute the static friction required by that assumption and compare it with μₛN. If the requirement is too large, switch to kinetic friction and solve the bodies separately.",
+        "a = ΣFext/Σm; |f_required| ≤ μₛN",
+        "Common-acceleration model is valid only while there is no relative slipping. Giancoli concordance: 4-7 and 4-8."
+      ],
+      [
+        "Accelerating ramp and wall",
+        "Choose axes tangent and normal to the moving surface. In the nonrotating ramp frame the effective gravity vector is g−A. Its normal component determines contact force and its tangential component determines relative acceleration if friction is absent. For a vertical front wall accelerating right, N=mA and friction is upward when the block slides down.",
+        "a_rel,s = (g−A)·ŝ; N = −m(g−A)·n̂; a_ground = a_rel + A",
+        "Unit vectors ŝ along the surface and n̂ away from it; N≥0 for a one-sided contact. Atlas applications of Giancoli §4-7, §4-8 and Appendix C."
+      ],
+      [
+        "Circular motion and friction",
+        "On a flat turn static friction supplies the necessary inward force. On a frictionless bank, the horizontal component of the normal provides radial acceleration and its vertical component balances gravity.",
+        "aᵣ = v²/r; v_max = √(μₛgr); tanβ = v²/(rg)",
+        "First speed limit: flat road, static friction only, no vertical acceleration. Banking formula: frictionless, β measured from horizontal. Giancoli §5-1–5-3 (printed pp.110–118)."
+      ]
+    ]
+  ],
+  [
+    6,
+    "Gravity & orbits",
+    "Kütleçekim ve yörüngeler",
+    [
+      [
+        "Universal gravitation",
+        "Every pair of masses attracts along the line joining their centers. Outside a spherical body, gravity acts as if all mass were concentrated at the center.",
+        "F = GMm/r²; g = GM/r²",
+        "G: N·m²/kg²; M,m: kg; r: m from the center. Giancoli concordance: 5-5, 5-6."
+      ],
+      [
+        "Surface gravity and scaling",
+        "For spherical bodies, surface gravity depends on mass and radius. If density is known, substitute M = 4πρR³/3 to study how g scales with R and ρ.",
+        "g = GM/R²; M = 4πρR³/3",
+        "Useful for comparing planets. Inside a uniform sphere, g(r) ∝ r. Giancoli concordance: 5-5, 5-6."
+      ],
+      [
+        "Circular orbit",
+        "In a circular orbit, gravity supplies the required centripetal acceleration. The orbital speed and period depend on the orbital radius and central mass.",
+        "v = √(GM/r); T = 2π√(r³/GM)",
+        "v: m/s; T: s; r: m. Circular orbit only. Giancoli concordance: 5-7 Satellites and 5-8 Kepler/Newton synthesis."
+      ],
+      [
+        "Ellipse geometry and apsides",
+        "For an ellipse, the central mass is at a focus, not at the center. Periapsis and apoapsis fix the semimajor axis and eccentricity.",
+        "rₚ + rₐ = 2a; e = (rₐ − rₚ)/(rₐ + rₚ); b² = a²(1−e²)",
+        "0 ≤ e < 1 for ellipses. Giancoli concordance: 5-8 Kepler’s laws."
+      ],
+      [
+        "Kepler laws",
+        "Bound ideal orbits are ellipses, equal areas are swept in equal times, and the orbital period depends on a³. Kepler’s third law can be derived from Newtonian gravitation.",
+        "T² = 4π²a³/(GM)",
+        "T: s; a: m. Central mass much larger than the satellite mass. Giancoli concordance: 5-8."
+      ],
+      [
+        "Areal speed and angular momentum",
+        "For central forces, torque about the center is zero, so angular momentum is conserved. The areal speed is therefore constant, which is Kepler’s second law in Newtonian form.",
+        "h = r v⊥; dA/dt = h/2; rₚvₚ = rₐvₐ",
+        "h: m²/s. At apsides the velocity is perpendicular to the radius. Giancoli concordance: 5-8 Newton’s synthesis."
+      ],
+      [
+        "Conic classification and vis-viva",
+        "Extension of Kepler’s laws using Newtonian gravity and energy. For nonradial trajectories about an isolated central mass, negative energy gives a bound ellipse, zero gives a parabola, and positive gives a hyperbola.",
+        "v² = GM(2/r − 1/a); e = c/|a|",
+        "Signed a: positive for ellipse, negative for hyperbola; 1/a=0 for parabola, for which e=1 and the finite-focus formula is not used. The full vis-viva formula is an Atlas extension, not claimed verbatim from Giancoli §5-8."
+      ],
+      [
+        "Orbital energy",
+        "For a bound Kepler orbit, the total mechanical energy depends only on the semimajor axis. Circular orbits are a special case with a = r.",
+        "E = K + U = −GMm/(2a); Ecirc = −GMm/(2r)",
+        "E: J. This does not mean K and U are constant separately along an ellipse. Giancoli concordance: 5-7, 5-8 and linked energy ideas."
+      ],
+      [
+        "Escape speed and infinity speed",
+        "Escape speed is the minimum speed needed to reach infinity with zero remaining speed when starting at radius r. More generally, the excess speed at infinity follows from total energy conservation.",
+        "vesc = √(2GM/r); v∞² = v² − 2GM/r",
+        "Ignore drag and thrust after launch. Giancoli concordance: 5-7 satellites/weightlessness; energy link to Ch. 6."
+      ],
+      [
+        "Uniform sphere and two-body corrections",
+        "Outside a spherically symmetric mass, use its total mass. Inside a uniform sphere, use the enclosed mass. If the two orbiting masses are comparable, the period of their relative orbit depends on their total mass.",
+        "g(r) = 4πGρr/3 (r≤R); T² = 4π²a³/[G(M+m)]",
+        "ρ: kg/m³. Interior formula requires uniform density. Two-body result uses relative semimajor axis a. Atlas extensions of Giancoli §5-5, §5-6, §5-8."
+      ],
+      [
+        "Satellite weightlessness and synchronous orbit",
+        "A freely falling cabin and its occupant accelerate together: a scale can read zero even when gravity is strong. A geostationary satellite is in a circular equatorial prograde orbit with the planet’s rotation period.",
+        "N = 0 (free fall); r_sync = [GM(T/2π)²]^(1/3)",
+        "T: s; r measured from planet center, altitude r−R. Giancoli §5-7 (printed pp.122–125)."
+      ]
+    ]
+  ],
+  [
+    7,
+    "Work & power",
+    "İş ve güç",
+    [
+      [
+        "Work by a constant force",
+        "Work is the component of force along the displacement multiplied by the displacement. A force perpendicular to motion does zero work.",
+        "W = F·Δr = Fd cosθ",
+        "W: J, F: N, d: m. Use signed angles carefully. Giancoli concordance: 6-1."
+      ],
+      [
+        "Sign of work and geometry",
+        "The sign of an individual force’s work is determined by its component along the displacement. Only the sign of the NET work tells whether kinetic energy increases or decreases. Zero net work leaves speed unchanged; direction may change or remain unchanged.",
+        "W = Fd cosθ; Wnet = ΣWi = ΔK",
+        "θ is the angle between force and displacement (not necessarily the incline angle). W: J, F: N, d: m. Giancoli §6-1, §6-3 (printed pp.139–144)."
+      ],
+      [
+        "Work by a varying force",
+        "When force changes with position, integrate the force component along the path. In one dimension, work is the signed area under the Fₓ–x graph.",
+        "W = ∫ F·dr = ∫ Fₓ dx",
+        "Area below the axis is negative. Giancoli concordance: 6-2."
+      ],
+      [
+        "Kinetic energy",
+        "Kinetic energy depends on speed only, not direction. It is a scalar and never negative in classical mechanics.",
+        "K = ½mv²",
+        "K: J; m: kg; v: m/s. Giancoli concordance: 6-3."
+      ],
+      [
+        "Work–kinetic energy theorem",
+        "The net work done on a particle equals the change in its kinetic energy. Apply the theorem to the net work, not to a single force unless that force is the only one doing work.",
+        "Wnet = ΔK",
+        "Wnet = ΣWi. Giancoli concordance: 6-3."
+      ],
+      [
+        "Work by springs and friction",
+        "For a spring, the work equals minus the change in spring potential energy. For kinetic friction on a fixed surface with constant N, the work is negative and proportional to distance traveled.",
+        "Ws = ½k(xi²−xf²); Wf = −μₖNd",
+        "k: N/m; x,d: m. Giancoli concordance: 6-2 and 6-4/6-5 links."
+      ],
+      [
+        "Power",
+        "Power is the rate at which work is done or energy is transferred. Instantaneous power equals the dot product of force and velocity.",
+        "Pavg = W/Δt; P = F·v",
+        "P: W (watt). P can be negative if a force removes energy. Giancoli concordance: 6-10."
+      ],
+      [
+        "Work-problem workflow",
+        "For multistep problems, list all forces that do work, choose either work–energy or full energy conservation, and keep track of signs. Use the work theorem when the path matters and pure potential energy is unavailable.",
+        "Wnet = ΣWi = ΔK",
+        "This is a strategy node rather than a new law. Giancoli concordance: 6-1 to 6-3 and 6-9."
+      ],
+      [
+        "Work at moving contacts",
+        "At a sliding contact kinetic friction opposes the relative sliding velocity. Its work on one object may be positive, negative or zero; total friction power of both contact surfaces is nonpositive. An ideal no-slip contact can transfer energy between bodies without dissipating mechanical energy at the contact.",
+        "P_pair = −fₖ|v₁−v₂|; P₁ = F₁·v₁",
+        "Use tangential velocities at the contact, not necessarily center-of-mass velocities. Atlas extension of Giancoli §4-8 and §6-9."
+      ]
+    ]
+  ],
+  [
+    8,
+    "Potential energy & conservation",
+    "Potansiyel enerji ve enerji korunumu",
+    [
+      [
+        "Conservative forces",
+        "A force is conservative when its work depends only on endpoints, allowing a potential energy function. Then force and potential are linked by a minus sign.",
+        "Wc = −ΔU; Fx = −dU/dx",
+        "Path independence is the defining idea. Giancoli concordance: 6-4 and 6-5."
+      ],
+      [
+        "Gravitational potential near Earth",
+        "Near Earth’s surface, the gravitational potential energy change is approximately linear in height. Choose the zero level conveniently, then remain consistent.",
+        "Uᵍ = mgy",
+        "Valid for nearly constant g over moderate height changes. Giancoli concordance: 6-4."
+      ],
+      [
+        "Elastic potential energy",
+        "An ideal spring stores energy in proportion to the square of its deformation from its NATURAL length. Its own restoring force is the negative derivative. In a vertical system, the equilibrium of the combined spring–gravity potential need not be the natural spring length.",
+        "Fₛ = −kx; Uₛ = ½kx²",
+        "k: N/m, x: m, U: J. Hooke-law regime. Giancoli §6-4 (printed p.148; PDF p.169)."
+      ],
+      [
+        "Gravitational potential of point masses",
+        "For orbital problems and large altitude changes, use the inverse-r gravitational potential, not mgh. The zero is conventionally taken at infinity.",
+        "U = −GMm/r",
+        "Always negative for an attractive two-body gravity model. Giancoli concordance: 6-4 with gravitation from Ch. 5."
+      ],
+      [
+        "Mechanical energy conservation",
+        "If only conservative forces do work, K + U remains constant. This often replaces Newton’s laws when speeds at different positions are needed.",
+        "Ki + Ui = Kf + Uf",
+        "Equivalent to ΔK = −ΔU. Giancoli concordance: 6-6 and 6-7."
+      ],
+      [
+        "Energy with nonconservative work",
+        "When friction, thrust, or another nonconservative force acts, include its work explicitly in the energy budget.",
+        "Ki + Ui + Wnc = Kf + Uf",
+        "Do not hide friction inside U unless a special effective model is defined. Giancoli concordance: 6-5 and 6-9."
+      ],
+      [
+        "Turning points and equilibrium",
+        "Turning points occur where the kinetic energy becomes zero, so E = U. Equilibrium positions satisfy dU/dx = 0, and their stability comes from the curvature of U(x).",
+        "E = U at turning points; dU/dx = 0",
+        "Stable equilibrium corresponds to a local minimum of U. Giancoli concordance: 6-4/6-5 ideas extended to potential diagrams."
+      ],
+      [
+        "Potential-energy diagrams and stability",
+        "From U(x), recover force from the negative slope and speed from E − U. This lets you read allowed regions, turning points, and stable/unstable points directly from the graph.",
+        "Fx = −dU/dx; v = √[2(E−U)/m]",
+        "Allowed motion requires E ≥ U. Giancoli concordance: 6-4 through 6-7 conceptual extension."
+      ],
+      [
+        "Binding energy and circular-orbit energy",
+        "A bound system has negative total energy relative to the zero at infinity. The energy required to remove the object to infinity is the binding energy.",
+        "Ebind = −E (for E<0); Ecirc = −GMm/(2r)",
+        "Binding energy is positive even though the total energy is negative. Giancoli concordance: gravity/orbit sections plus Ch. 6 energy ideas."
+      ],
+      [
+        "Escape and infinity speed",
+        "With U=0 at infinity and no later thrust or drag, the minimum launch speed for energetic escape is obtained by setting E=0. A physical trajectory must also avoid impact with the central body.",
+        "vₑₛ꜀ = √(2GM/r); v∞ = √(v²−2GM/r)",
+        "The infinity-speed formula applies only for E≥0 and a trajectory reaching infinity. Derivation: Atlas extension using Giancoli §5-7 and §6-6."
+      ],
+      [
+        "Potential gradient in several dimensions",
+        "Take the partial derivative with respect to each coordinate while holding the others fixed. The force points toward the local direction of most rapid decrease of potential; acceleration is force divided by mass.",
+        "F = −∇U; Fₓ = −∂U/∂x; Fᵧ = −∂U/∂y; F_z = −∂U/∂z; a = F/m",
+        "U in J, coordinates in m, derivatives in N. Atlas calculus extension of Giancoli §6-4–6-5."
+      ],
+      [
+        "Spring constraints and combined potentials",
+        "Write the actual deformation of every spring as a function of the chosen coordinate before adding potentials. For two identical horizontal springs, both relaxed at x=0, U=kx². If one spring extends 2x, U=2kx², so its generalized force along x is −4kx. With two vertical springs add mgy.",
+        "U = Σ ½kᵢ(Δℓᵢ)² + mgy; Fₓ = −dU/dx",
+        "Ideal massless springs and pulleys. Do not substitute the block displacement for spring extension without checking geometry. Atlas applications of Giancoli §6-4, §6-7."
+      ],
+      [
+        "Circular tracks, strings and pendulums",
+        "Use energy to find speed, then Newton’s law in the inward direction for the contact force or tension. For a pendulum angle θ from downward vertical, T−mg cosθ=mv²/L. A string becomes slack at T=0. A block on the inside of a one-sided circular track loses contact when N=0. A bead threaded on a hoop can have inward or outward constraint force.",
+        "aᵣ = v²/R; aₜ = ΣFₜ/m; v_top,min = √(gR)",
+        "Top speed condition applies to an inside track or taut string with gravity and inward contact only. Giancoli §5-2, §5-4, §6-7, §11-4."
+      ],
+      [
+        "Rolling and oscillator energy (mixed-topic extension)",
+        "A rolling rigid body has both translational and rotational kinetic energy. For no slip on a stationary surface, v_cm=ωR. For an ideal spring oscillator, energy is fixed by its amplitude and equals the maximum potential energy measured from equilibrium.",
+        "K = ½mv_cm² + ½I_cmω²; E_osc = ½kA²",
+        "Mixed-topic extension, not automatically core midterm material. Giancoli §8-3, §8-7 and §11-2."
+      ]
+    ]
+  ]
+]

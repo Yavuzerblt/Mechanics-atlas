@@ -1,0 +1,42 @@
+{
+  "original_exercises": 153,
+  "original_families": 51,
+  "dated_worked": 66,
+  "dated_concepts": 45,
+  "undated_worked": 52,
+  "undated_concepts": 64,
+  "page_ledger_entries": 139,
+  "lesson_sections": 44,
+  "static_checks": [
+    "unique original IDs",
+    "exactly three originals for each defined family",
+    "hints and steps present",
+    "same family IDs in coverage",
+    "all 139 page ledger entries retained",
+    "Node JavaScript syntax",
+    "expected-answer grade acceptance for all 153 originals",
+    "variable-force graph sign and label checks for 3 originals",
+    "source PDF SHA-256 equality to uploaded originals",
+    "Giancoli concordance added for atlas chapters 5–8 using uploaded textbook TOC/pages",
+    "all 51 defined families still have exactly three original exercises after V6 lesson update",
+    "V5 concept-diagram corrections retained in V6 (variable-work sign, orbit tangents, spring minimum)",
+    "44 lesson nodes and Turkish equivalents match embedded preview exactly",
+    "Source image files regenerated from original source pages; all displayed source paths exist",
+    "Original uploaded exam PDFs restored byte-for-byte",
+    "Corrected variable-force plot axis at x=0 when in plotted interval; actual-angle pendulum and circular-track diagrams",
+    "Reviewed existing dated and selected bank worked solutions; no claim of independent exhaustive physics verification",
+    "Headless Chromium DOM smoke test via set_content: chapter navigation, Turkish toggle, answer/hint retention, wrong answer handling, My Mistakes opening, exam selector; zero script errors",
+    "All 153 expected numeric/Boolean answers accepted by grade function; all 101 nonempty generated diagram step outputs checked for invalid numeric coordinates"
+  ],
+  "limitations": [
+    "Existing live site repository not accessible; no actual migration or deployment performed",
+    "139 pages indexed, not every subpart or potential exam family independently certified; mixed-topic candidates remain flagged",
+    "Original source page images are exact rendered pages; generated diagrams are schematic and do not exist for every question",
+    "Full arbitrary selected-text or question translation not implemented; 44 lesson nodes translated",
+    "Direct file URL navigation blocked by environment; browser test performed by injecting actual HTML; not an end-to-end deployment test"
+  ],
+  "browser_test": "Chromium DOM smoke test and all-practice grading/diagram-output tests passed via set_content. Local file navigation blocked by browser policy. Image paths checked on disk; production browser integration remains required.",
+  "source_image_assets": 61,
+  "rendered_diagram_step_checks": 101,
+  "textbook": "Giancoli, Physics: Principles with Applications, 7th Global Edition (2016), uploaded Physics .pdf"
+}

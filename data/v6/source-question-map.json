@@ -1,0 +1,699 @@
+[
+  {
+    "id": "d2023-q1",
+    "year": 2023,
+    "exam": "Midterm 2",
+    "pdf_page": 1,
+    "question": 1,
+    "parts": {
+      "a.1": "friction",
+      "a.2": "weightlessness",
+      "a.3": "ellipse-geometry",
+      "a.4": "ellipse-geometry",
+      "a.5": "kepler-area",
+      "a.6": "orbital-mass",
+      "a.7": "work-sign",
+      "a.8": "escape",
+      "a.9": "energy-conservation"
+    },
+    "bank_page": null,
+    "original_url": "dated-exams.pdf#page=1",
+    "solution_scan": "dated-exams.pdf#page=1",
+    "source_text_from_bank": null,
+    "source_scan": "dated-exams.pdf#page=1"
+  },
+  {
+    "id": "d2023-q2",
+    "year": 2023,
+    "exam": "Midterm 2",
+    "pdf_page": 2,
+    "question": 2,
+    "parts": {
+      "a": "accelerated-frame",
+      "b": "accelerated-frame",
+      "c": "accelerated-frame"
+    },
+    "bank_page": 37,
+    "original_url": "question-bank.pdf#page=37",
+    "solution_scan": "dated-exams.pdf#page=2",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 37\n33. In the figure shown, the truck (T) and\nthe box (B) are both at rest initially.\nThen, the truck starts accelerating to-\nwards right with a constant acceleration\naT relative to the ground.\nBecause of\nthis, the box starts sliding on the floor\nof the truck.\nmB = 20 kg ,\n⃗aT = 5 m/s2ˆı ,\nµk = 0.2 .\naT\nmB\ng\nµk\nx\n(a) Using the reference frame of the truck, which is an accelerated reference frame, (i) draw\nthe free-body diagram of the box and (ii) find the acceleration of the box relative to\nthe truck, ⃗aBT .\n(b) Using the results of (a), find the acceleration of the box relative to the ground, ⃗aB.\n(c) Now, solve the same problem, but this time by using the reference frame of the ground,\nwhich is an inertial reference frame. In other words, (i) draw the free-body diagram of\nthe box and (ii) find the acceleration of the box relative to the ground, ⃗aB.\n",
+    "source_scan": "dated-exams.pdf#page=2"
+  },
+  {
+    "id": "d2023-q3",
+    "year": 2023,
+    "exam": "Midterm 2",
+    "pdf_page": 3,
+    "question": 3,
+    "parts": {
+      "a": "kepler-period",
+      "b": "ellipse-geometry",
+      "c": "apsis-speed",
+      "d": "orbital-mass"
+    },
+    "bank_page": 73,
+    "original_url": "question-bank.pdf#page=73",
+    "solution_scan": "dated-exams.pdf#page=3",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 73\n69. Comet X’s orbit around the Sun has a period of 64 years. At its closest approach to the\nSun, the distance of X to the Sun (its perihelion distance) is 2 AU. (Note that AU, namely\nthe Astronomical Unit is the mean Earth-Sun distance.)\n(a) Find the semimajor axis length, s, of X’s orbit in AU units.\n(b) Find the aphelion distance (i.e., the maximum separation between X and the Sun) of\nthe orbit.\n(c) What is the ratio of the maximum and minimum speeds, vmax/vmin, of X. (Briefly\nstate which principle you have used to find it.)\n(d) As the light coming from the Sun causes the water on the comet to evaporate, the mass\nof the comet decreases with time. Describe how the mass loss of the comet change its\norbital parameters (i.e., how do the period and axis lengths change?). (Assume that\nevaporation happens along all directions equally).\n",
+    "source_scan": "dated-exams.pdf#page=3"
+  },
+  {
+    "id": "d2023-q4",
+    "year": 2023,
+    "exam": "Midterm 2",
+    "pdf_page": 4,
+    "question": 4,
+    "parts": {
+      "a": "spring-constraint",
+      "b": "spring-constraint",
+      "c": "spring-constraint",
+      "d": "spring-constraint"
+    },
+    "bank_page": 62,
+    "original_url": "question-bank.pdf#page=62",
+    "solution_scan": "dated-exams.pdf#page=4",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 62\n58. In the system shown, when the block is\nat the position x = 0, the spring is in its\nequilibrium length. There is no friction.\nx\nx = 0\nk\nm\n(a) Consider the situation when the block is at position x (with x > 0) and has instanta-\nneous velocity v. Write down the total mechanical energy of this system.\nFor this part and and the following, use the values m = 40 kg and k = 250 N/m and suppose\nthat the initial position and velocity of the block are x0 = +0.3 m and v0 = +2 m/s,\nrespectively.\n(b) What is the acceleration of the block at this initial position?\n(c) Find the maximum value of the position, xmax, of the block.\n(d) After reaching the point in part (c), the block turns back and starts moving towards\nleft. Find the maximum speed, vmax, it reaches.\n",
+    "source_scan": "dated-exams.pdf#page=4"
+  },
+  {
+    "id": "d2023-q5",
+    "year": 2023,
+    "exam": "Midterm 2",
+    "pdf_page": 5,
+    "question": 5,
+    "parts": {
+      "a": "slack-string",
+      "b": "slack-string",
+      "c": "slack-string"
+    },
+    "bank_page": 65,
+    "original_url": "question-bank.pdf#page=65",
+    "solution_scan": "dated-exams.pdf#page=5",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 65\n61. A small object with mass m is hung by a string with length\nL to a fixed point O. When the object is at position i, it\nis given an initial horizontal velocity. After that it moves\nalong a circular path until it reaches f, at which point the\nstring becomes loose and the object starts doing a free-fall\nmotion. The angle between the string and the vertical is θ\nwhen the object is at point f.\n(a) Drawing the free-body diagram at point f, find the\nspeed, vf, and the radial and tangential components\nof the acceleration, arad and atan, at this point. (Here\nand below, all answers must be expressed in terms of\nθ, L, m and g).\nm\nL\nO\nvf\nθ\ni\nf\ng\n(b) Find the initial speed, vi, of the object at point i.\n(c) Find the tension in the string when the object is at point i (for the time in part(c)).\n",
+    "source_scan": "dated-exams.pdf#page=5"
+  },
+  {
+    "id": "d2022-q1",
+    "year": 2022,
+    "exam": "Midterm 2",
+    "pdf_page": 7,
+    "question": 1,
+    "parts": {
+      "a.2": "orbital-mass",
+      "a.3": "kepler-area",
+      "a.4": "weightlessness",
+      "a.5": "work-sign",
+      "a.6": "escape",
+      "a.7": "friction-work",
+      "a.8": "ellipse-geometry"
+    },
+    "bank_page": null,
+    "original_url": "dated-exams.pdf#page=7",
+    "solution_scan": "dated-exams.pdf#page=7",
+    "source_text_from_bank": null,
+    "source_scan": "dated-exams.pdf#page=7"
+  },
+  {
+    "id": "d2022-q2",
+    "year": 2022,
+    "exam": "Midterm 2",
+    "pdf_page": 8,
+    "question": 2,
+    "parts": {
+      "a": "circular-orbit",
+      "b": "orbit-energy",
+      "c": "escape"
+    },
+    "bank_page": 72,
+    "original_url": "question-bank.pdf#page=72",
+    "solution_scan": "dated-exams.pdf#page=8",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 72\n68. A satellite with mass m is in a circular orbit with radius r around\na planet with mass M. Assume that M ≫m so that the planet\ncan be assumed to be at rest at all times.\n(a) Find the orbital speed v and the orbital period T of the\nsatellite in terms of the given quantities.\nM\nm\nr\n(b) Find the total mechanical energy of the satellite in terms of the given quantities. (Take\nthe gravitational potential energy to be 0 at infinity.)\n(c) Suppose that, due to some explosion, satellite’s velocity is suddenly doubled (i.e., its\nspeed became 2v where v is the value you have found in part (a)). Does the satellite\nstill remain in a bounded elliptical orbit around the planet or does it completely leave\nthe planet? If it leaves, what is the speed at infinity?\n",
+    "source_scan": "dated-exams.pdf#page=8"
+  },
+  {
+    "id": "d2022-q3",
+    "year": 2022,
+    "exam": "Midterm 2",
+    "pdf_page": 9,
+    "question": 3,
+    "parts": {
+      "a": "work-budget",
+      "b": "work-budget"
+    },
+    "bank_page": 61,
+    "original_url": "question-bank.pdf#page=61",
+    "solution_scan": "dated-exams.pdf#page=9",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 61\n57. A block with mass m, which is connected to a spring\nwith spring constant k, is initially at rest at the equi-\nlibrium position of the spring. When it is pulled by a\nconstant force F as shown, it displaces by a distance\n∆x to the right. The kinetic friction coefficient between\nthe block and the ground is µk.\nm = 10 kg\nk = 350 N/m\nµk = 0.5\n∆x = 20 cm\nF = 100 N\nk\nm\nF\n37◦\n∆x\nµk\n(a) Compute the works done by each of the forces acting on the block, namely the works\ndone by the applied force, WF , by the kinetic friction, Wkin, by the spring Wspr, by\nthe normal force, Wn, and by the gravity, Wgrav.\n(b) Find the final speed vf of the block.\n",
+    "source_scan": "dated-exams.pdf#page=9"
+  },
+  {
+    "id": "d2022-q4",
+    "year": 2022,
+    "exam": "Midterm 2",
+    "pdf_page": 10,
+    "question": 4,
+    "parts": {
+      "a": "pendulum-energy",
+      "b": "pendulum-energy",
+      "c": "pendulum-energy"
+    },
+    "bank_page": 64,
+    "original_url": "question-bank.pdf#page=64",
+    "solution_scan": "dated-exams.pdf#page=10",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 64\n60. A small object with mass m is tied to a string with\nlength R whose other end is fixed at point O. The\nobject is released from rest at the initial point i,\nwhich is at the same level as O. The object then\nswings and reaches to the final point f.\nR\nθ\ng\nO\nm\ni\nf\n(a) Find the final speed vf of the object at point f.\n(b) Draw the free-body diagram for the final point f. On the diagram, show the directions\nof the tangential and radial accelerations.\n(c) Compute the tangential and radial accelerations, atan and arad, and the tension in the\nstring, T, for the final point f.\n",
+    "source_scan": "dated-exams.pdf#page=10"
+  },
+  {
+    "id": "d2022-q5",
+    "year": 2022,
+    "exam": "Midterm 2",
+    "pdf_page": 11,
+    "question": 5,
+    "parts": {
+      "c": "collision-energy"
+    },
+    "bank_page": 75,
+    "original_url": "question-bank.pdf#page=75",
+    "solution_scan": "dated-exams.pdf#page=11",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 75\n71. At time t = 0, object A with mass mA = 0.4 kg is thrown from ground\nlevel (yA = 0) upwards with an initial speed of 30 m/s. At the same\ninstant, object B with mass mB = 0.2 kg is thrown downward from\na height of yB = 45 m with an initial speed of 30 m/s. The objects\ncollide in the air, stick to each other and continue their motion as a\nsingle object.\n(a) Find the initial position, ycm, and velocity, vcm of the center-of-\nmass.\ny\nyA\nv0\nyB\nv0\nA\nB\n(b) When does the joined object AB hit to the ground?\n(c) How much kinetic energy is lost into heat in the collision when the two objects stick\nto each other? (Hint: To solve this problem, you don’t have to compute the velocities\nat the time of the collision.)\n",
+    "source_scan": "dated-exams.pdf#page=11"
+  },
+  {
+    "id": "d2019-q1",
+    "year": 2019,
+    "exam": "Midterm 2",
+    "pdf_page": 13,
+    "question": 1,
+    "parts": {
+      "a.1": "friction-work",
+      "a.4": "weightlessness",
+      "a.5": "ellipse-geometry",
+      "a.6": "orbital-mass",
+      "a.7": "kepler-period",
+      "a.8": "apsis-speed",
+      "a.9": "work-sign",
+      "a.10": "constraint-work",
+      "a.11": "work-sign",
+      "a.12": "conservative-force",
+      "a.13": "equilibrium",
+      "a.14": "work-sign",
+      "a.15": "conservative-force"
+    },
+    "bank_page": null,
+    "original_url": "dated-exams.pdf#page=13",
+    "solution_scan": "dated-exams.pdf#page=13",
+    "source_text_from_bank": null,
+    "source_scan": "dated-exams.pdf#page=13"
+  },
+  {
+    "id": "d2019-q2",
+    "year": 2019,
+    "exam": "Midterm 2",
+    "pdf_page": 14,
+    "question": 2,
+    "parts": {
+      "a": "windshield",
+      "b": "windshield",
+      "c": "windshield"
+    },
+    "bank_page": 36,
+    "original_url": "question-bank.pdf#page=36",
+    "solution_scan": "dated-exams.pdf#page=14",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 36\n32. When the bus B was accelerating towards\nright with constant acceleration aB\n=\n6 m/s2, the driver notices an object A on the\nwindshield (front window), which is sliding\ndown.\nThe kinetic friction coefficient be-\ntween A and the windshield is µk = 0.5.\nB\nA\naB\nµk\ny\nx\n(a) Look at the motion of the object A from the reference frame of the bus (B). Draw the\nfree-body diagram of A in this frame and clearly indicate which forces are real and\nwhich are fictitious. (Use m to denote the mass of A.)\n(b) Write and solve the Newton’s 2nd law equations in bus’s frame and find the acceleration\nof A relative to B. (i.e., find ⃗aA,B. You can take m = 1 kg if you need to.)\n(c) Express ⃗aA, the acceleration of A in the ground reference frame in unit-vector notation.\n",
+    "source_scan": "dated-exams.pdf#page=14"
+  },
+  {
+    "id": "d2019-q3",
+    "year": 2019,
+    "exam": "Midterm 2",
+    "pdf_page": 15,
+    "question": 3,
+    "parts": {
+      "a": "kepler-period",
+      "b": "kepler-period",
+      "c": "apsis-speed"
+    },
+    "bank_page": 71,
+    "original_url": "question-bank.pdf#page=71",
+    "solution_scan": "dated-exams.pdf#page=15",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 71\n67. (a) Derive Kepler’s law of periods for circular orbits, i.e., assume a circular orbit and\ndeduce the proportionality relation between the powers of the period, T, and the\norbital radius, R.\n(b) The orbit of the dwarf planet Eris around Sun\nhas semimajor axis length about 64 AU. Using\nthe fact that the Earth has a nearly circular\norbit with 1 AU radius, find the orbital period\nof Eris.\nRp\nvp\nva\n(c) The perihelion distance (smallest distance to Sun) for Eris is Rp = 40 AU. If vp and va\nrepresent the speeds of Eris at closest and farthest points of its orbit, find vp/va ratio.\n",
+    "source_scan": "dated-exams.pdf#page=15"
+  },
+  {
+    "id": "d2019-q4",
+    "year": 2019,
+    "exam": "Midterm 2",
+    "pdf_page": 16,
+    "question": 4,
+    "parts": {
+      "a": "pendulum-energy",
+      "b": "pendulum-energy",
+      "c": "pendulum-energy",
+      "d": "pendulum-energy"
+    },
+    "bank_page": 58,
+    "original_url": "question-bank.pdf#page=58",
+    "solution_scan": "dated-exams.pdf#page=16",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 58\n54. One end of a massless string is tied to a fixed point\nO, and the other end is attached to a small object\nwith mass m. The object is then released from the\nposition shown by i with zero initial speed. The\nobject swings down and reach the point shown by\nf. All of the questions below are about this final\npoint.\nL\nm i\nf\nO\nθ\n(a) Find the final speed of the object at f.\n(b) Draw the free-body diagram of the object at f.\n(c) Find the radial and tangential components of the acceleration, arad and atan at f.\nShow their directions in a diagram.\n(d) Find the tension T in the string at f.\n",
+    "source_scan": "dated-exams.pdf#page=16"
+  },
+  {
+    "id": "d2019-q5",
+    "year": 2019,
+    "exam": "Midterm 2",
+    "pdf_page": 17,
+    "question": 5,
+    "parts": {
+      "a": "potential-gradient",
+      "b": "dot-work"
+    },
+    "bank_page": 54,
+    "original_url": "question-bank.pdf#page=54",
+    "solution_scan": "dated-exams.pdf#page=17",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 54\n50. (a) An object with mass m = 2 kg moves under the effect of a force whose potential energy\nis given by the expression\nU = U(x, y, z) = 100 −10xy2z3\nwhere x, y and z are in meters and U is in joules. What is the acceleration, ⃗a, of this\nobject at point (1, 1, 1)?\n(b) An object moves from the initial point (x0, y0, z0) = (1, 1, 1) m to the final point\n(x, y, z) = (2, 3, 4) m.\nDuring this time, a constant force ⃗F = (ˆı −5ˆȷ + 3ˆk) N is\napplied on the object. What is the work done by the force ⃗F on the object during this\ninterval?\n",
+    "source_scan": "dated-exams.pdf#page=17"
+  },
+  {
+    "id": "d2019-q6",
+    "year": 2019,
+    "exam": "Midterm 2",
+    "pdf_page": 18,
+    "question": 6,
+    "parts": {
+      "a": "two-springs",
+      "b": "two-springs",
+      "c": "two-springs",
+      "d": "two-springs"
+    },
+    "bank_page": 59,
+    "original_url": "question-bank.pdf#page=59",
+    "solution_scan": "dated-exams.pdf#page=18",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 59\n55. An object with mass m = 3 kg is tied to two\nidentical springs, each with spring constant k =\n600 N/m, which are connected to walls as shown\nin the figure. When the object is at the middle,\nboth springs are in their normal lengths. There\nis no friction between the object and the ground.\nThe object is pulled by a distance x0 = 0.5 m from\nthis position and released from rest.\nm\nk\nk\nm\nx0\n(a) Find the turning points of this motion.\n(b) Find the maximum speed of the object.\n(c) Find the speed when the object is at position x = −0.3 m.\n(d) Find the acceleration when the object is at position x = −0.3 m.\n",
+    "source_scan": "dated-exams.pdf#page=18"
+  },
+  {
+    "id": "d2018-q1",
+    "year": 2018,
+    "exam": "Midterm 2",
+    "pdf_page": 19,
+    "question": 1,
+    "parts": {
+      "a.1": "friction",
+      "a.2": "friction-work",
+      "a.3": "kepler-period",
+      "a.4": "apsis-speed",
+      "a.5": "work-sign",
+      "a.6": "constraint-work",
+      "a.7": "orbit-energy",
+      "a.8": "potential-reference",
+      "a.10": "escape"
+    },
+    "bank_page": null,
+    "original_url": "dated-exams.pdf#page=19",
+    "solution_scan": "dated-exams.pdf#page=19",
+    "source_text_from_bank": null,
+    "source_scan": "dated-exams.pdf#page=19"
+  },
+  {
+    "id": "d2018-q2",
+    "year": 2018,
+    "exam": "Midterm 2",
+    "pdf_page": 20,
+    "question": 2,
+    "parts": {
+      "a": "stacked-blocks",
+      "b": "stacked-blocks",
+      "c": "stacked-blocks",
+      "d": "stacked-blocks"
+    },
+    "bank_page": 42,
+    "original_url": "question-bank.pdf#page=42",
+    "solution_scan": "dated-exams.pdf#page=20",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 42\n38. Two blocks are stacked on top of each other\nas shown. When the lower block is pulled\nby a force of F\n= 15 N, it is observed\nthat the blocks start sliding relative to each\nother.\n(a) Draw the free-body diagrams of each\nblock.\nm2 = 2 kg\nm1 = 1 kg\nF\nµk1 = 0.1\nµk2 = 0.2\n(b) Find the acceleration of each block.\n(c) If the force were F = 12 N, the blocks do not slide relative to each other. Find the\ncommon acceleration of the blocks for this case.\n(d) Find the static friction force acting on the upper block for the motion in part (c).\n",
+    "source_scan": "dated-exams.pdf#page=20"
+  },
+  {
+    "id": "d2018-q3",
+    "year": 2018,
+    "exam": "Midterm 2",
+    "pdf_page": 21,
+    "question": 3,
+    "parts": {
+      "a": "circular-orbit",
+      "b": "gravity-scaling",
+      "c": "circular-orbit",
+      "d": "orbit-classification"
+    },
+    "bank_page": 69,
+    "original_url": "question-bank.pdf#page=69",
+    "solution_scan": "dated-exams.pdf#page=21",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 69\n65. A satellite is in a circular orbit with radius r = 45 000 km\naround a planet. Gravity produced by planet at the location\nof the satellite is g = 0.2 m/s2.\n(a) Find the speed v0 and the period T0 of the satellite.\nv0\nr\n(b) The planet’s radius is about rs = r/7. Find the gravity at the surface of the planet.\n(c) If there were another satellite in circular orbit at the surface level (radius rs), find\nvs/v0 and Ts/T0 ratios where vs and Ts are the speed and the period respectively.\n(d) Due to a collision with an\nasteroid, the speed of the\nsatellite suddenly increases\n(v > v0) but the velocity\nremains in the same direc-\ntion. The new speed is not\nenough for escape.\nDraw\nthe new orbit which will be\nfollowed by the satellite on\nthe figure to the right.\nv\n",
+    "source_scan": "dated-exams.pdf#page=21"
+  },
+  {
+    "id": "d2018-q4",
+    "year": 2018,
+    "exam": "Midterm 2",
+    "pdf_page": 22,
+    "question": 4,
+    "parts": {
+      "a": "work-budget",
+      "b": "loop-contact",
+      "c": "loop-contact"
+    },
+    "bank_page": 57,
+    "original_url": "question-bank.pdf#page=57",
+    "solution_scan": "dated-exams.pdf#page=22",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 57\n53. A spring is compressed by a small block\nwith mass m = 2 kg. When the block is\nreleased from rest, it leaves the spring,\npasses through a rough surface with fric-\ntion, enters into a frictionless circular\ntrack with radius r = 1.5 m and even-\ntually reaches the point P with speed\nvP = 6 m/s.\n3.4 m\nµk = 0.5\nP\nQ\ny\nx\n(a) Find the work done by gravity, Wgrav, by friction, Wfric, by the spring, Wspr, and\nchange in spring potential energy ∆Uspr between the initial time and P.\n(b) Find the normal force and the acceleration at point P.\n(c) Can the block reach the topmost point Q while still being in contact with the circular\ntrack?\n",
+    "source_scan": "dated-exams.pdf#page=22"
+  },
+  {
+    "id": "d2018-q5",
+    "year": 2018,
+    "exam": "Midterm 2",
+    "pdf_page": 23,
+    "question": 5,
+    "parts": {
+      "a": "vertical-springs",
+      "b": "vertical-springs",
+      "c": "vertical-springs",
+      "d": "vertical-springs"
+    },
+    "bank_page": 60,
+    "original_url": "question-bank.pdf#page=60",
+    "solution_scan": "dated-exams.pdf#page=23",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 60\n56. An object with mass m is connected to two identical\nsprings, which are tied to the walls of a box as shown. In\nthe configuration shown in the figure, both springs are in\ntheir equilibrium lengths and y = 0. The object moves\nonly under the effect of the springs and the gravity.\n(a) Find the potential energy U = U(y) of the object as\na function of the y coordinate.\ny\n0\nk\nk\nm\ng\n(b) Suppose that the object is released from rest at the position y = 0. Find both turning\npoints of the motion.\n(c) What is the maximum speed of the object?\n(d) What is the acceleration of the object when it is at position y = 0?\n",
+    "source_scan": "dated-exams.pdf#page=23"
+  },
+  {
+    "id": "d2018-q6",
+    "year": 2018,
+    "exam": "Midterm 2",
+    "pdf_page": 24,
+    "question": 6,
+    "parts": {
+      "a": "spring-launch",
+      "b": "spring-launch"
+    },
+    "bank_page": 80,
+    "original_url": "question-bank.pdf#page=80",
+    "solution_scan": "dated-exams.pdf#page=24",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 80\n76. A massless spring with spring constant k =\n6000 Nm is compressed by x = 20 cm be-\ntween two blocks.\nThe blocks are then re-\nleased from rest on a frictionless ground. The\nspring pushes the blocks away and drops to\nthe ground when it reaches its equilibrium\nlength. Let v1 and v2 be the final velocities of\n10 kg and 20 kg blocks respectively.\n10 kg\n20 kg\n(before)\n10 kg\n20 kg\n(after)\n(a) Write down all equations satisfied by the final velocities (but do not solve them yet)\nand clearly state which physical principle each equation corresponds to.\n(b) Solve the equations above and find the final velocity of each block.\n(c) Find the impulses J1 and J2 applied each block and check Newton’s 3rd law.\n",
+    "source_scan": "dated-exams.pdf#page=24"
+  },
+  {
+    "id": "d2017-q1",
+    "year": 2017,
+    "exam": "Midterm 2",
+    "pdf_page": 25,
+    "question": 1,
+    "parts": {
+      "a.1": "orbital-mass",
+      "a.2": "potential-reference",
+      "a.3": "energy-frame",
+      "a.4": "orbit-energy",
+      "a.5": "constraint-work",
+      "a.6": "friction-work",
+      "b.i": "energy-conservation"
+    },
+    "bank_page": null,
+    "original_url": "dated-exams.pdf#page=25",
+    "solution_scan": "dated-exams.pdf#page=25",
+    "source_text_from_bank": null,
+    "source_scan": "dated-exams.pdf#page=25"
+  },
+  {
+    "id": "d2017-q2",
+    "year": 2017,
+    "exam": "Midterm 2",
+    "pdf_page": 26,
+    "question": 2,
+    "parts": {
+      "a": "kepler-period",
+      "b": "orbit-energy",
+      "c": "escape"
+    },
+    "bank_page": 68,
+    "original_url": "question-bank.pdf#page=68",
+    "solution_scan": "dated-exams.pdf#page=26",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 68\n64. Consider the motion of a satellite with mass m around the Earth (with mass ME).\n(a) Show “Kepler’s law of periods” for a circular orbit. (i.e., derive the relationship between\nthe period, T, and the orbital radius, r.)\n(b) Consider a circular orbit with radius r. Derive the expression of the total mechanical\nenergy E, kinetic energy K and potential energy U as a function of r.\n(c) Suppose that a bullet is fired from the satellite in the radially outward direction with\nspeed w (speed and direction are relative to the satellite). How large should w be so\nthat the bullet completely escapes from the gravitational pull of the Earth?\n",
+    "source_scan": "dated-exams.pdf#page=26"
+  },
+  {
+    "id": "d2017-q3",
+    "year": 2017,
+    "exam": "Midterm 2",
+    "pdf_page": 27,
+    "question": 3,
+    "parts": {
+      "a": "potential-gradient",
+      "b": "potential-gradient",
+      "c": "potential-gradient",
+      "d": "potential-gradient",
+      "e": "potential-gradient"
+    },
+    "bank_page": 53,
+    "original_url": "question-bank.pdf#page=53",
+    "solution_scan": "dated-exams.pdf#page=27",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 53\n49. Consider the motion of an m = 2 kg object in 2 dimensions, under the effect of a force ⃗F\nwhose potential energy is given by\nU = 5y2 −3x2 + 1 ,\nwhere the coordinates x, y of the object are in meters and U is in joules. The object is\nreleased from the origin (0, 0) with initial speed vi = 3 m/s. Some time later, the object is\nobserved at the point (2, 1) with speed vf.\n(a) Is the force ⃗F conservative or not? Briefly explain why.\n(b) What is the force on the object at the initial point (0, 0)?\n(c) What is the force on the object at the final point (2, 1)?\n(d) What is the speed vf?\n(e) What is the work done by the force ⃗F when the object moves from (0, 0) to (2, 1) and\nuse it to verify the work – kinetic energy theorem.\n",
+    "source_scan": "dated-exams.pdf#page=27"
+  },
+  {
+    "id": "d2017-q4",
+    "year": 2017,
+    "exam": "Midterm 2",
+    "pdf_page": 28,
+    "question": 4,
+    "parts": {
+      "a": "pendulum-energy",
+      "b": "pendulum-energy"
+    },
+    "bank_page": 56,
+    "original_url": "question-bank.pdf#page=56",
+    "solution_scan": "dated-exams.pdf#page=28",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 56\n52. The bob of a pendulum is pulled towards left by\n37◦angle and released from rest.\nThe bob has\nmass m = 5 kg and the string has length L = 1 m.\n(a) For the initial position (i) of the bob: Find\nthe tangential, atan, and the radial, arad, com-\nponents of the acceleration and the tension,\nT, in the string.\nm\nL\n37◦\n(i)\n(f)\n(b) Consider the final position (f) of the bob when it is passing from the lowest point:\nFind the tangential, atan, and the radial, arad, components of the acceleration and the\ntension, T, in the string.\n",
+    "source_scan": "dated-exams.pdf#page=28"
+  },
+  {
+    "id": "bank-q31",
+    "year": null,
+    "exam": null,
+    "pdf_page": 35,
+    "question": 31,
+    "parts": "a",
+    "original_url": "question-bank.pdf#page=35",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 35\n31. The following questions are unrelated with each other.\n(a) A block B with mass m = 5 kg is pulled by a constant force of\nF = 35 N to the right, on a frictionless floor. Ali is observing the\nmotion of the block from a bus A, which is accelerating towards\nright with an acceleration of 3 m/s2.\nSolve the problem using Ali’s non-inertial reference frame:\n(i) draw the free-body diagram of the block and (ii) find the\nacceleration of the block (relative to Ali).\nB\nF\nA\n(b) You throw a ball with speed vB = 10 m/s behind a truck which\nis moving away with a speed of vT = 6 m/s. The ball bounces\nelastically from the truck. Find the final velocity of the ball.\n(Hint: Assume that the truck is too massive compared to the\nball.)\nvT\nvB\n(c) A uniform disk (such as a coin) is rolled down on an incline\nwith a 30 cm height. The disk starts from rest at the top and\nrolls without sliding. Find the speed of the center-of-mass of\nthe disk when it reaches the bottom.\n30 cm\nvcm=?\n"
+  },
+  {
+    "id": "bank-q34",
+    "year": null,
+    "exam": null,
+    "pdf_page": 38,
+    "question": 34,
+    "parts": "a–c",
+    "original_url": "question-bank.pdf#page=38",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 38\n34. In the inertial reference frame of the ground,\nthe incline I shown on the figure is acceler-\nating towards right with an acceleration of\naI = 5 m/s2. The block B can slide on the\nincline’s surface without friction. You would\nlike to find the acceleration of the block.\nθ = 37◦\nm\nB\naI\ng\ny\nx\nI\n(a) Use the incline I as the reference frame and draw the free-body diagram of the block\nB in this frame. Which force is fictitious?\n(b) Find the normal force, n, and the magnitude of the relative acceleration aB,I of the\nblock.\nn =\naB,I =\n(c) Using the axes provided on the figure, express the acceleration ⃗aB of the block relative\nto the ground.\n⃗aB,I =\n"
+  },
+  {
+    "id": "bank-q35",
+    "year": null,
+    "exam": null,
+    "pdf_page": 39,
+    "question": 35,
+    "parts": "a–d",
+    "original_url": "question-bank.pdf#page=39",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 39\n35. When two blocks connected by a\nmassless string are pulled in the way\nshown in the figure, they start slid-\ning to the right. The kinetic friction\ncoefficients for both blocks are the\nsame.\nThe relevant data are given\non the figure.\n(a) Draw the free-body diagrams of\nthe blocks below.\nm1 = 1 kg\nm2 = 4 kg\nF = 50 N\n37◦\nµk = 0.5\n(b) Express Newton’s 2nd law below for all blocks and components.\n(c) Find the acceleration of the blocks.\n(d) Compute the values of all unknown forces (normal forces, friction forces and the ten-\nsion).\n"
+  },
+  {
+    "id": "bank-q39",
+    "year": null,
+    "exam": null,
+    "pdf_page": 43,
+    "question": 39,
+    "parts": "a–b",
+    "original_url": "question-bank.pdf#page=43",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 43\n39. Consider the system shown where the top\nblock is pulled horizontally with a force F.\n(a) When the force applied is F = 24 N, it\nis observed that the two blocks do not\nslide relative to each other. Find (i) the\naccelerations a1, a2 of each block, and\n(ii) the friction forces that act on each\nblock.\nm1 = 1 kg\nm2 = 2 kg\nF\nµk = 0.20\nµs = 0.55\nno friction\na1\na2\n(b) When the force applied is F = 36 N, it is observed that the two blocks start sliding\nrelative to each other. Find (i) the accelerations a1, a2 of each block, and (ii) the\nfriction forces that act on each block.\n"
+  },
+  {
+    "id": "bank-q43",
+    "year": null,
+    "exam": null,
+    "pdf_page": 47,
+    "question": 43,
+    "parts": "a–c",
+    "original_url": "question-bank.pdf#page=47",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 47\n43. A block with mass m was standing at rest on level\nground. Then, a constant force F is applied to the\nblock in the direction shown.\n(a) There is a minimum force level, Fmin, such that if\nthe magnitude of the applied force is below that\nlevel (F < Fmin) then the block cannot move.\nFind Fmin.\nm\nF\nθ\nµs, µk\ng\nFmin =\n(b) There is a maximum force level, Fmax, such that if the magnitude of the applied force\nis above that level (F > Fmax) then the block will lose contact with the ground. Find\nFmax.\nFmax =\n(c) If the applied force is between these two extremes (if Fmin < F < Fmax), the box will\nbe dragged on the ground with some acceleration a. Find the acceleration for this case.\na =\n"
+  },
+  {
+    "id": "bank-q48",
+    "year": null,
+    "exam": null,
+    "pdf_page": 52,
+    "question": 48,
+    "parts": "a,b",
+    "original_url": "question-bank.pdf#page=52",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 52\n48. The following two questions are independent of each other.\n(a) An object moves under the effect of a constant force ⃗F = (5ˆı +4ˆȷ+ ˆk) N from an initial\nposition ⃗ri = (2ˆı + 3ˆȷ) m to the final position ⃗rf = 6ˆı m. Find the work done by the\nforce ⃗F .\n(b) The potential energy associated with a conservative force has position dependence\ngiven by\nU = U(x, y, z) = 9 −5x2y + 6z\nwhere x, y, z are in meters and U is in joules. Find the force ⃗F at the point (x, y, z) =\n(1, 1, 1) m.\n"
+  },
+  {
+    "id": "bank-q51",
+    "year": null,
+    "exam": null,
+    "pdf_page": 55,
+    "question": 51,
+    "parts": "a–e",
+    "original_url": "question-bank.pdf#page=55",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 55\n51. In the figure, the block of\nmass m = 5 kg is released\nfrom rest at the topmost\npoint of the incline.\nAfter\nthat, it slides down, com-\npresses the spring by a dis-\ntance x and stops. Only the\nincline’s surface has friction\nwith kinetic friction coeffi-\ncient µk = 0.1. The spring\nconstant is k = 500 N/m.\n(a) What is the work done by the friction on the block?\n(b) What is the work done by friction on the incline?\n(c) What is the work done by gravity on the block?\n(d) What is the change in the gravitational potential energy, ∆Ugrav, of the block?\n(e) Find x.\n"
+  },
+  {
+    "id": "bank-q59",
+    "year": null,
+    "exam": null,
+    "pdf_page": 63,
+    "question": 59,
+    "parts": "a–b",
+    "original_url": "question-bank.pdf#page=63",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 63\n59. A box with mass m = 2 kg is pulled by a constant horizon-\ntal force F = 5 N towards left. The box, starting from rest\nat the top of the incline, slides down a distance of D = 5 m\nalong the incline and reaches the final speed of vf = 4 m/s\nat the bottom of the incline.\n(a) Find the works done by the gravity, the force F and\nthe kinetic friction force during this motion.\nθ = 37◦\nm\nvf\nD\nF\nWgrav =\nWF =\nWkin =\n(b) Suppose now that the box at the bottom is kicked up-\nward so that it starts moving with initial speed vi up\nthe incline. While the same constant force F still being\napplied, the box is able to slide the same distance up\nand instantaneously stops at the topmost point. Find\nthe works done by all the three forces for this motion\nand compute the initial speed.\nθ = 37◦\nm\nvi\nD\nF\nW ′\ngrav =\nW ′\nF =\nW ′\nkin =\nvi =\n"
+  },
+  {
+    "id": "bank-q62",
+    "year": null,
+    "exam": null,
+    "pdf_page": 66,
+    "question": 62,
+    "parts": "a–c",
+    "original_url": "question-bank.pdf#page=66",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 66\n62. A bead with mass m is placed on a thin circular hoop\nof radius R, which is fixed on a vertical plane. There\nis no friction between the bead and the hoop. When\nthe bead is released from rest at the topmost point,\nit slides down and reaches to the point marked f on\nthe graph.\n(a) What is the speed of the bead at the point f?\nR\nθ\nm\nf\ng\nv =\n(b) Draw the free-body diagram of the bead at f and find both the radial and the tangential\ncomponents of the acceleration and the magnitude of the force applied by the hoop on\nthe bead.\narad =\natan =\nF =\n(c) Is there a point in the motion of the bead at which the force between the bead and\nthe hoop becomes zero? At which angle?\nθ =\n"
+  },
+  {
+    "id": "bank-q63",
+    "year": null,
+    "exam": null,
+    "pdf_page": 67,
+    "question": 63,
+    "parts": "a–d",
+    "original_url": "question-bank.pdf#page=67",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 67\n63. S¸aban throws a javelin (mass m) with\nspeed\nv0 =\nr\n3GME\n2RE\nhorizontally from the surface of the Earth\nat the point marked (i).\nAfter a time\n∆t, the javelin reaches maximum height at\npoint (f) where it is at 3RE distance from\nthe center of the Earth.\nIgnore air friction and the rotation of the\nEarth.\nME = Mass of the Earth,\nRE = Radius of the Earth.\n(a) On the figure above: Draw the complete orbit of the javelin and mark the positions of\nthe two focuses. What is the semimajor axis length, a, of the orbit?\n(b) Use conservation of energy to find the final speed v of the javelin at the topmost point,\n(f).\n(c) According to Kepler, there is a circular orbit that has the same period as the javelin.\nWhat is the radius of that orbit?\n(d) Find ∆t, the time it takes for the javelin to move from (i) to (f).\n"
+  },
+  {
+    "id": "bank-q66",
+    "year": null,
+    "exam": null,
+    "pdf_page": 70,
+    "question": 66,
+    "parts": "a–c",
+    "original_url": "question-bank.pdf#page=70",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 70\n66. (a) Stating clearly which principle you use, derive the escape speed, vesc, for a planet with\nradius R and mass M.\n(b) Suppose that a meteorite, which came from an infinitely far away place, strikes the\nplanet. Find the minimum speed the meteorite must have just before it hits the surface.\n(c) Consider two planets with the same density but with different radii. If the ratio of\nthe surface gravities on these planets is g′/g = 4, find the ratio of the corresponding\nescape speeds, v′\nesc/vesc.\n"
+  },
+  {
+    "id": "bank-q70",
+    "year": null,
+    "exam": null,
+    "pdf_page": 74,
+    "question": 70,
+    "parts": "a–d",
+    "original_url": "question-bank.pdf#page=74",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 74\n70. Satellite-1 is in a circular orbit with radius\nR around a planet. Satellite-2 is in an ellip-\ntical orbit around the same planet, with the\ndistance to the planet at the closest and the\nfarthest points being R/2 and 5R/2 respec-\ntively. For all of the following questions, no\npoints will be given without sufficient expla-\nnation.\n(a) Find the ratio of the speeds of Satellite-2\nat points P and A.\nR/2\n5R/2\nR\nB\nv1B\nP\nv2P\nA\nv2A\nv2P\nv2A\n=\n(b) Find the ratio of the acceleration of Satellite-1 at point B to the acceleration of the\nSatellite-2 at point A.\na1B\na2A\n=\n(c) Find the ratio of the period of Satellite-1 to the period of Satellite-2.\nT1\nT2\n=\n(d) Suppose that due to some explosion in satellite-1, a piece with mass m is thrown\nforward from B with a speed 3v1B/2 relative to the planet. What type of orbit does\nthe piece follow? Is it circular, elliptical, parabolic, hyperbolic? Prove and draw the\ntrajectory below.\nType of path:\nm\n3v1B\n2\n"
+  },
+  {
+    "id": "bank-q92",
+    "year": null,
+    "exam": null,
+    "pdf_page": 97,
+    "question": 92,
+    "parts": "d",
+    "original_url": "question-bank.pdf#page=97",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 97\n92. ⃗r = (2ˆı + 3ˆȷ) m having instantaneous velocity ⃗v = (4ˆı −ˆk) m/s. A single force ⃗F = 6ˆk N\nis acting on the object. Compute the following quantities at this instant.\n(a) Find the angular momentum ⃗L of the object.\n(b) Find the torque, ⃗τ, acting on the object.\n(c) Find the acceleration, ⃗a, of the object.\n(d) Find the power of the force.\n"
+  },
+  {
+    "id": "bank-q2-p6",
+    "year": null,
+    "exam": null,
+    "pdf_page": 6,
+    "question": 2,
+    "parts": {
+      "i": "energy-conservation",
+      "v": "kepler-period",
+      "vii": "accelerated-frame",
+      "xiii": "accelerated-frame",
+      "xiv": "accelerated-frame",
+      "xv": "weightlessness"
+    },
+    "original_url": "question-bank.pdf#page=6",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 6\n2. (a) Complete the following sentences in the best possible way.\ni. The total mechanical energy of a system is conserved when\n.\nii. The total linear momentum of a system is conserved when\n.\niii. The total angular momentum of a system is conserved when\n.\niv. In an inelastic collision\nis not\nconserved while\nis conserved.\nv. For the solar system, the period of a planet depends only on the\nof the orbit and nothing else.\nvi. When a hammer and a feather are dropped on the Moon at the same instant and\nfrom the same height, they\nvii. If all laws of physics (in particular Newton’s 1st law) are valid for a reference frame,\nthis frame is called an\nviii. The\nof an object is a measure of its inertia.\nix. In large bodies of water like seas and lakes, the pressure of the water increases\nby 1 atmosphere when you\n.\nx. If you roll down a hollow cylinder and a solid cylinder on an incline, the\ncylinder moves faster because its\n.\nxi. The total angular momentum of a system is conserved when\n.\nxii. Resonance happens when the period of\nis almost the same as the period of\n.\nxiii. We can understand that a given reference frame is inertial by checking that\n.\nxiv. In an accelerated reference frame, the laws of physics\n.\nxv. Free fall motion is the motion of an object which\n.\nxvi. When an acrobat jumps into the air, the acrobat’s\nfollows a parabolic trajectory.\n"
+  },
+  {
+    "id": "bank-q2-p7",
+    "year": null,
+    "exam": null,
+    "pdf_page": 7,
+    "question": 2,
+    "parts": {
+      "xvii": "conservative-force",
+      "xix": "kepler-area"
+    },
+    "original_url": "question-bank.pdf#page=7",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 7\nxvii. For a non-conservative force, it is impossible to define a\n.\nxviii. The total linear momentum of a system is conserved when\n.\nxix. Kepler’s second law, the “law of areas”, states that\n.\n"
+  },
+  {
+    "id": "bank-q31-p35",
+    "year": null,
+    "exam": null,
+    "pdf_page": 35,
+    "question": 31,
+    "parts": {
+      "c": "rolling-energy"
+    },
+    "original_url": "question-bank.pdf#page=35",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 35\n31. The following questions are unrelated with each other.\n(a) A block B with mass m = 5 kg is pulled by a constant force of\nF = 35 N to the right, on a frictionless floor. Ali is observing the\nmotion of the block from a bus A, which is accelerating towards\nright with an acceleration of 3 m/s2.\nSolve the problem using Ali’s non-inertial reference frame:\n(i) draw the free-body diagram of the block and (ii) find the\nacceleration of the block (relative to Ali).\nB\nF\nA\n(b) You throw a ball with speed vB = 10 m/s behind a truck which\nis moving away with a speed of vT = 6 m/s. The ball bounces\nelastically from the truck. Find the final velocity of the ball.\n(Hint: Assume that the truck is too massive compared to the\nball.)\nvT\nvB\n(c) A uniform disk (such as a coin) is rolled down on an incline\nwith a 30 cm height. The disk starts from rest at the top and\nrolls without sliding. Find the speed of the center-of-mass of\nthe disk when it reaches the bottom.\n30 cm\nvcm=?\n"
+  },
+  {
+    "id": "bank-q97-p102",
+    "year": null,
+    "exam": null,
+    "pdf_page": 102,
+    "question": 97,
+    "parts": {
+      "c": "oscillator-energy",
+      "d": "oscillator-energy"
+    },
+    "original_url": "question-bank.pdf#page=102",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 102\n97. An object with mass m = 5 kg is tied to a spring with spring constant k = 4500 N/m. At\ntime t = 0, the object is at the equilibrium point of the spring and it is given an initial kick\nso that it has velocity v0 = +6 m/s. After that the object moves only under the effect of\nthe spring force.\n(a) Find the angular frequency, ω, of the oscillatory motion the object does.\n(b) Find the position, x = x(t), and the velocity, v = v(t), as a function of time, t.\n(c) Find the kinetic energy, K, spring potential energy, U, and the total mechanical energy,\nE, as a function of time, t.\n(d) Find the first time, tTP , at which the object reaches one of the turning points of the\nmotion.\n"
+  },
+  {
+    "id": "bank-q98-p103",
+    "year": null,
+    "exam": null,
+    "pdf_page": 103,
+    "question": 98,
+    "parts": {
+      "c": "oscillator-energy"
+    },
+    "original_url": "question-bank.pdf#page=103",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 103\n98. A block with mass m = 0.5 kg is tied to the end of\na spring with spring constant k = 800 N/m. While\nthe block is at the equilibrium point of the spring, it\nis given a kick at time t = 0 so that it starts moving\nwith initial velocity v0 = 4 m/s.\nk\nm\nv0\nno friction\n(a) Find the position, x, and the velocity, v, of the block as a function of time. (In this\npart you can write your answers without units, but make sure that time, length and\nvelocities are expressed in s, m and m/s respectively.)\nx(t) =\nv(t) =\n(b) What is the first time, t1, at which the block passes from the position x = 0.05 m? (In\nthis and the next part, you can leave π in your answer as π.)\nt1 =\n(c) What is the first time, t2, at which the kinetic energy becomes minimum?\nt2 =\n"
+  },
+  {
+    "id": "bank-q99-p104",
+    "year": null,
+    "exam": null,
+    "pdf_page": 104,
+    "question": 99,
+    "parts": {
+      "c": "oscillator-energy"
+    },
+    "original_url": "question-bank.pdf#page=104",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 104\n99. An object with mass m = 6 kg is connected to a massless spring. The object is pulled by\n10 cm away from the equilibrium position and released from rest. The system then starts\noscillating with angular frequency ω = 10 rad/s.\n(a) What is the spring constant k of the spring?\n(b) Find the position x = x(t) and velocity v = v(t) of the object at time t.\n(c) Find the total energy E at time t. Does E depend on time? Why?\n(d) What is the position and velocity of the object at the time t1 = 0.314 s ≈0.1π s?\n"
+  },
+  {
+    "id": "bank-q100-p105",
+    "year": null,
+    "exam": null,
+    "pdf_page": 105,
+    "question": 100,
+    "parts": {
+      "a": "oscillator-energy",
+      "d": "oscillator-energy"
+    },
+    "original_url": "question-bank.pdf#page=105",
+    "source_text_from_bank": "PHYS 109\nPast Exams\nPage 105\n100. An object with mass m = 3 kg is tied to the end of a massless spring with constant\nk = 1200 N/m. At time t = 0, the object is placed at the equilibrium position x = 0 and\nis given a kick so that it has velocity v = −5 m/s. After that, the object moves under the\neffect of the spring force only.\n(a) Find the turning points of the motion.\n(b) Find the period of the motion.\n(c) Find the position x = x(t) and the velocity v = v(t) of the object at time t.\n(d) Sketch the plots of the position, x, the velocity, v, and the total mechanical energy, E,\nas a function of t.\n"
+  }
+]

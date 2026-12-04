@@ -1,0 +1,124 @@
+{
+  "atlas_chapter_5": {
+    "title": "Friction & non-inertial frames",
+    "giancoli_sections": [
+      {
+        "section": "4-2 Inertial Reference Frames",
+        "pdf_page": 98,
+        "printed_page": 77
+      },
+      {
+        "section": "4-6 Weight and the Normal Force",
+        "pdf_page": 105,
+        "printed_page": 84
+      },
+      {
+        "section": "4-7 Free-Body Diagrams",
+        "pdf_page": 108,
+        "printed_page": 87
+      },
+      {
+        "section": "4-8 Problems Involving Friction, Inclines",
+        "pdf_page": 114,
+        "printed_page": 93
+      },
+      {
+        "section": "Appendix C: Rotating Frames of Reference; Inertial Forces; Coriolis Effect",
+        "pdf_page": 1020,
+        "printed_page": "A-16"
+      }
+    ],
+    "notes": "Translation/rotation inertial-force examples connect §4-2 and Appendix C. Euler vector term is an Atlas extension."
+  },
+  "atlas_chapter_6": {
+    "title": "Gravity & orbits",
+    "giancoli_sections": [
+      {
+        "section": "5-5 Newton’s Law of Universal Gravitation",
+        "pdf_page": 140,
+        "printed_page": 119
+      },
+      {
+        "section": "5-6 Gravity Near the Earth’s Surface",
+        "pdf_page": 142,
+        "printed_page": 121
+      },
+      {
+        "section": "5-7 Satellites and Weightlessness",
+        "pdf_page": 143,
+        "printed_page": 122
+      },
+      {
+        "section": "5-8 Planets, Kepler’s Laws, and Newton’s Synthesis",
+        "pdf_page": 146,
+        "printed_page": 125
+      }
+    ],
+    "notes": "Vis-viva, precise binding/escape derivation, and uniform-sphere interior field are Atlas calculus extensions of textbook gravity and energy principles; not verbatim textbook claims."
+  },
+  "atlas_chapter_7": {
+    "title": "Work & power",
+    "giancoli_sections": [
+      {
+        "section": "6-1 Work Done by a Constant Force",
+        "pdf_page": 160,
+        "printed_page": 139
+      },
+      {
+        "section": "6-2 Work Done by a Varying Force",
+        "pdf_page": 163,
+        "printed_page": 142
+      },
+      {
+        "section": "6-3 Kinetic Energy, and the Work-Energy Principle",
+        "pdf_page": 163,
+        "printed_page": 142
+      },
+      {
+        "section": "6-10 Power",
+        "pdf_page": 180,
+        "printed_page": 159
+      }
+    ]
+  },
+  "atlas_chapter_8": {
+    "title": "Potential energy & conservation",
+    "giancoli_sections": [
+      {
+        "section": "6-4 Potential Energy",
+        "pdf_page": 166,
+        "printed_page": 145
+      },
+      {
+        "section": "6-5 Conservative and Nonconservative Forces",
+        "pdf_page": 170,
+        "printed_page": 149
+      },
+      {
+        "section": "6-6 Mechanical Energy and Its Conservation",
+        "pdf_page": 171,
+        "printed_page": 150
+      },
+      {
+        "section": "6-7 Problem Solving Using Conservation of Mechanical Energy",
+        "pdf_page": 172,
+        "printed_page": 151
+      },
+      {
+        "section": "6-8 Other Forms of Energy and the Law of Conservation of Energy",
+        "pdf_page": 176,
+        "printed_page": 155
+      },
+      {
+        "section": "6-9 Energy Conservation with Dissipative Forces",
+        "pdf_page": 177,
+        "printed_page": 156
+      }
+    ],
+    "cross_links": [
+      "5-7 Satellites and Weightlessness",
+      "5-8 Kepler/Newton synthesis for escape and orbital energy"
+    ],
+    "notes": "Gradient, orbital energy and binding/escape use standard calculus-based mechanics extensions. Mixed-topic rolling and oscillation links: §8-3, §8-7, §11-2, §11-4."
+  }
+}

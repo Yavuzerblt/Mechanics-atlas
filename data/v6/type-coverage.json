@@ -1,0 +1,652 @@
+[
+  {
+    "type": "accelerated-frame",
+    "original_count": 3,
+    "dated_exam_count": 1,
+    "dated_question_count": 1,
+    "dated_ids": [
+      "d2023-q2"
+    ],
+    "bank_ids": [
+      "bank-q2-p6",
+      "bank-q31"
+    ]
+  },
+  {
+    "type": "accelerating-incline",
+    "original_count": 3,
+    "dated_exam_count": 0,
+    "dated_question_count": 0,
+    "dated_ids": [],
+    "bank_ids": [
+      "bank-q34"
+    ]
+  },
+  {
+    "type": "apsis-speed",
+    "original_count": 3,
+    "dated_exam_count": 3,
+    "dated_question_count": 4,
+    "dated_ids": [
+      "d2023-q3",
+      "d2019-q1",
+      "d2019-q3",
+      "d2018-q1"
+    ],
+    "bank_ids": [
+      "bank-q70"
+    ]
+  },
+  {
+    "type": "circular-orbit",
+    "original_count": 3,
+    "dated_exam_count": 2,
+    "dated_question_count": 2,
+    "dated_ids": [
+      "d2022-q2",
+      "d2018-q3"
+    ],
+    "bank_ids": []
+  },
+  {
+    "type": "collision-energy",
+    "original_count": 3,
+    "dated_exam_count": 1,
+    "dated_question_count": 1,
+    "dated_ids": [
+      "d2022-q5"
+    ],
+    "bank_ids": []
+  },
+  {
+    "type": "connected-friction",
+    "original_count": 3,
+    "dated_exam_count": 0,
+    "dated_question_count": 0,
+    "dated_ids": [],
+    "bank_ids": [
+      "bank-q35"
+    ]
+  },
+  {
+    "type": "conservative-force",
+    "original_count": 3,
+    "dated_exam_count": 1,
+    "dated_question_count": 1,
+    "dated_ids": [
+      "d2019-q1"
+    ],
+    "bank_ids": [
+      "bank-q2-p7"
+    ]
+  },
+  {
+    "type": "constraint-work",
+    "original_count": 3,
+    "dated_exam_count": 3,
+    "dated_question_count": 3,
+    "dated_ids": [
+      "d2019-q1",
+      "d2018-q1",
+      "d2017-q1"
+    ],
+    "bank_ids": []
+  },
+  {
+    "type": "dot-work",
+    "original_count": 3,
+    "dated_exam_count": 1,
+    "dated_question_count": 1,
+    "dated_ids": [
+      "d2019-q5"
+    ],
+    "bank_ids": [
+      "bank-q48"
+    ]
+  },
+  {
+    "type": "ellipse-geometry",
+    "original_count": 3,
+    "dated_exam_count": 3,
+    "dated_question_count": 4,
+    "dated_ids": [
+      "d2023-q1",
+      "d2023-q3",
+      "d2022-q1",
+      "d2019-q1"
+    ],
+    "bank_ids": []
+  },
+  {
+    "type": "elliptic-flight",
+    "original_count": 3,
+    "dated_exam_count": 0,
+    "dated_question_count": 0,
+    "dated_ids": [],
+    "bank_ids": [
+      "bank-q63"
+    ]
+  },
+  {
+    "type": "energy-conservation",
+    "original_count": 3,
+    "dated_exam_count": 2,
+    "dated_question_count": 2,
+    "dated_ids": [
+      "d2023-q1",
+      "d2017-q1"
+    ],
+    "bank_ids": [
+      "bank-q2-p6"
+    ]
+  },
+  {
+    "type": "energy-frame",
+    "original_count": 3,
+    "dated_exam_count": 1,
+    "dated_question_count": 1,
+    "dated_ids": [
+      "d2017-q1"
+    ],
+    "bank_ids": []
+  },
+  {
+    "type": "equilibrium",
+    "original_count": 3,
+    "dated_exam_count": 1,
+    "dated_question_count": 1,
+    "dated_ids": [
+      "d2019-q1"
+    ],
+    "bank_ids": []
+  },
+  {
+    "type": "escape",
+    "original_count": 3,
+    "dated_exam_count": 4,
+    "dated_question_count": 5,
+    "dated_ids": [
+      "d2023-q1",
+      "d2022-q1",
+      "d2022-q2",
+      "d2018-q1",
+      "d2017-q2"
+    ],
+    "bank_ids": [
+      "bank-q66"
+    ]
+  },
+  {
+    "type": "friction",
+    "original_count": 3,
+    "dated_exam_count": 2,
+    "dated_question_count": 2,
+    "dated_ids": [
+      "d2023-q1",
+      "d2018-q1"
+    ],
+    "bank_ids": []
+  },
+  {
+    "type": "friction-threshold",
+    "original_count": 3,
+    "dated_exam_count": 0,
+    "dated_question_count": 0,
+    "dated_ids": [],
+    "bank_ids": [
+      "bank-q43"
+    ]
+  },
+  {
+    "type": "friction-work",
+    "original_count": 3,
+    "dated_exam_count": 4,
+    "dated_question_count": 4,
+    "dated_ids": [
+      "d2022-q1",
+      "d2019-q1",
+      "d2018-q1",
+      "d2017-q1"
+    ],
+    "bank_ids": []
+  },
+  {
+    "type": "gravity-scaling",
+    "original_count": 3,
+    "dated_exam_count": 1,
+    "dated_question_count": 1,
+    "dated_ids": [
+      "d2018-q3"
+    ],
+    "bank_ids": [
+      "bank-q66",
+      "bank-q70"
+    ]
+  },
+  {
+    "type": "hoop-energy",
+    "original_count": 3,
+    "dated_exam_count": 0,
+    "dated_question_count": 0,
+    "dated_ids": [],
+    "bank_ids": [
+      "bank-q62"
+    ]
+  },
+  {
+    "type": "incline-spring-energy",
+    "original_count": 3,
+    "dated_exam_count": 0,
+    "dated_question_count": 0,
+    "dated_ids": [],
+    "bank_ids": [
+      "bank-q51"
+    ]
+  },
+  {
+    "type": "kepler-area",
+    "original_count": 3,
+    "dated_exam_count": 2,
+    "dated_question_count": 2,
+    "dated_ids": [
+      "d2023-q1",
+      "d2022-q1"
+    ],
+    "bank_ids": [
+      "bank-q2-p7"
+    ]
+  },
+  {
+    "type": "kepler-period",
+    "original_count": 3,
+    "dated_exam_count": 4,
+    "dated_question_count": 5,
+    "dated_ids": [
+      "d2023-q3",
+      "d2019-q1",
+      "d2019-q3",
+      "d2018-q1",
+      "d2017-q2"
+    ],
+    "bank_ids": [
+      "bank-q2-p6",
+      "bank-q70"
+    ]
+  },
+  {
+    "type": "loop-contact",
+    "original_count": 3,
+    "dated_exam_count": 1,
+    "dated_question_count": 1,
+    "dated_ids": [
+      "d2018-q4"
+    ],
+    "bank_ids": []
+  },
+  {
+    "type": "orbit-classification",
+    "original_count": 3,
+    "dated_exam_count": 1,
+    "dated_question_count": 1,
+    "dated_ids": [
+      "d2018-q3"
+    ],
+    "bank_ids": [
+      "bank-q70"
+    ]
+  },
+  {
+    "type": "orbit-energy",
+    "original_count": 3,
+    "dated_exam_count": 3,
+    "dated_question_count": 4,
+    "dated_ids": [
+      "d2022-q2",
+      "d2018-q1",
+      "d2017-q1",
+      "d2017-q2"
+    ],
+    "bank_ids": []
+  },
+  {
+    "type": "orbital-mass",
+    "original_count": 3,
+    "dated_exam_count": 4,
+    "dated_question_count": 5,
+    "dated_ids": [
+      "d2023-q1",
+      "d2023-q3",
+      "d2022-q1",
+      "d2019-q1",
+      "d2017-q1"
+    ],
+    "bank_ids": []
+  },
+  {
+    "type": "oscillator-energy",
+    "original_count": 3,
+    "dated_exam_count": 0,
+    "dated_question_count": 0,
+    "dated_ids": [],
+    "bank_ids": [
+      "bank-q100-p105",
+      "bank-q97-p102",
+      "bank-q98-p103",
+      "bank-q99-p104"
+    ]
+  },
+  {
+    "type": "pendulum-energy",
+    "original_count": 3,
+    "dated_exam_count": 3,
+    "dated_question_count": 3,
+    "dated_ids": [
+      "d2022-q4",
+      "d2019-q4",
+      "d2017-q4"
+    ],
+    "bank_ids": []
+  },
+  {
+    "type": "potential-gradient",
+    "original_count": 3,
+    "dated_exam_count": 2,
+    "dated_question_count": 2,
+    "dated_ids": [
+      "d2019-q5",
+      "d2017-q3"
+    ],
+    "bank_ids": [
+      "bank-q48"
+    ]
+  },
+  {
+    "type": "potential-reference",
+    "original_count": 3,
+    "dated_exam_count": 2,
+    "dated_question_count": 2,
+    "dated_ids": [
+      "d2018-q1",
+      "d2017-q1"
+    ],
+    "bank_ids": []
+  },
+  {
+    "type": "power",
+    "original_count": 3,
+    "dated_exam_count": 0,
+    "dated_question_count": 0,
+    "dated_ids": [],
+    "bank_ids": [
+      "bank-q92"
+    ]
+  },
+  {
+    "type": "rolling-energy",
+    "original_count": 3,
+    "dated_exam_count": 0,
+    "dated_question_count": 0,
+    "dated_ids": [],
+    "bank_ids": [
+      "bank-q31-p35"
+    ]
+  },
+  {
+    "type": "slack-string",
+    "original_count": 3,
+    "dated_exam_count": 1,
+    "dated_question_count": 1,
+    "dated_ids": [
+      "d2023-q5"
+    ],
+    "bank_ids": []
+  },
+  {
+    "type": "spring-constraint",
+    "original_count": 3,
+    "dated_exam_count": 1,
+    "dated_question_count": 1,
+    "dated_ids": [
+      "d2023-q4"
+    ],
+    "bank_ids": []
+  },
+  {
+    "type": "spring-launch",
+    "original_count": 3,
+    "dated_exam_count": 1,
+    "dated_question_count": 1,
+    "dated_ids": [
+      "d2018-q6"
+    ],
+    "bank_ids": []
+  },
+  {
+    "type": "stacked-blocks",
+    "original_count": 3,
+    "dated_exam_count": 1,
+    "dated_question_count": 1,
+    "dated_ids": [
+      "d2018-q2"
+    ],
+    "bank_ids": [
+      "bank-q39"
+    ]
+  },
+  {
+    "type": "two-springs",
+    "original_count": 3,
+    "dated_exam_count": 1,
+    "dated_question_count": 1,
+    "dated_ids": [
+      "d2019-q6"
+    ],
+    "bank_ids": []
+  },
+  {
+    "type": "variable-work",
+    "original_count": 3,
+    "dated_exam_count": 0,
+    "dated_question_count": 0,
+    "dated_ids": [],
+    "bank_ids": []
+  },
+  {
+    "type": "vertical-springs",
+    "original_count": 3,
+    "dated_exam_count": 1,
+    "dated_question_count": 1,
+    "dated_ids": [
+      "d2018-q5"
+    ],
+    "bank_ids": []
+  },
+  {
+    "type": "weightlessness",
+    "original_count": 3,
+    "dated_exam_count": 3,
+    "dated_question_count": 3,
+    "dated_ids": [
+      "d2023-q1",
+      "d2022-q1",
+      "d2019-q1"
+    ],
+    "bank_ids": []
+  },
+  {
+    "type": "windshield",
+    "original_count": 3,
+    "dated_exam_count": 1,
+    "dated_question_count": 1,
+    "dated_ids": [
+      "d2019-q2"
+    ],
+    "bank_ids": []
+  },
+  {
+    "type": "work-budget",
+    "original_count": 3,
+    "dated_exam_count": 2,
+    "dated_question_count": 2,
+    "dated_ids": [
+      "d2022-q3",
+      "d2018-q4"
+    ],
+    "bank_ids": [
+      "bank-q59"
+    ]
+  },
+  {
+    "type": "work-sign",
+    "original_count": 3,
+    "dated_exam_count": 4,
+    "dated_question_count": 4,
+    "dated_ids": [
+      "d2023-q1",
+      "d2022-q1",
+      "d2019-q1",
+      "d2018-q1"
+    ],
+    "bank_ids": []
+  },
+  {
+    "type": "angled-pull",
+    "original_count": 3,
+    "dated_exam_count": 0,
+    "dated_question_count": 0,
+    "dated_ids": [],
+    "bank_ids": [
+      "bank-q43",
+      "bank-q35"
+    ],
+    "note": "Additional method family; source associations are cross-links, not additive exam counts."
+  },
+  {
+    "type": "no-slip-coupling",
+    "original_count": 3,
+    "dated_exam_count": 1,
+    "dated_question_count": 1,
+    "dated_ids": [
+      "d2018-q2"
+    ],
+    "bank_ids": [
+      "bank-q39"
+    ],
+    "note": "Additional method family; source associations are cross-links, not additive exam counts.",
+    "related_parts": {
+      "d2018-q2": [
+        "c",
+        "d"
+      ]
+    }
+  },
+  {
+    "type": "radial-escape-boost",
+    "original_count": 3,
+    "dated_exam_count": 1,
+    "dated_question_count": 1,
+    "dated_ids": [
+      "d2017-q2"
+    ],
+    "bank_ids": [
+      "bank-q66"
+    ],
+    "note": "Additional method family; source associations are cross-links, not additive exam counts.",
+    "related_parts": {
+      "d2017-q2": [
+        "c"
+      ]
+    }
+  },
+  {
+    "type": "pendulum-force",
+    "original_count": 3,
+    "dated_exam_count": 3,
+    "dated_question_count": 3,
+    "dated_ids": [
+      "d2022-q4",
+      "d2019-q4",
+      "d2017-q4"
+    ],
+    "bank_ids": [],
+    "note": "Additional method family; source associations are cross-links, not additive exam counts.",
+    "related_parts": {
+      "d2022-q4": [
+        "b",
+        "c"
+      ],
+      "d2019-q4": [
+        "b",
+        "c",
+        "d"
+      ],
+      "d2017-q4": [
+        "a",
+        "b"
+      ]
+    }
+  },
+  {
+    "type": "spring-force-equilibrium",
+    "original_count": 3,
+    "dated_exam_count": 3,
+    "dated_question_count": 3,
+    "dated_ids": [
+      "d2023-q4",
+      "d2019-q6",
+      "d2018-q5"
+    ],
+    "bank_ids": [],
+    "note": "Additional method family; source associations are cross-links, not additive exam counts.",
+    "related_parts": {
+      "d2023-q4": [
+        "b"
+      ],
+      "d2019-q6": [
+        "d"
+      ],
+      "d2018-q5": [
+        "c",
+        "d"
+      ]
+    }
+  },
+  {
+    "type": "energy-speed-position",
+    "original_count": 3,
+    "dated_exam_count": 3,
+    "dated_question_count": 3,
+    "dated_ids": [
+      "d2017-q3",
+      "d2019-q6",
+      "d2018-q5"
+    ],
+    "bank_ids": [],
+    "note": "Additional method family; source associations are cross-links, not additive exam counts.",
+    "related_parts": {
+      "d2017-q3": [
+        "d"
+      ],
+      "d2019-q6": [
+        "a",
+        "b",
+        "c"
+      ],
+      "d2018-q5": [
+        "b",
+        "c"
+      ]
+    }
+  },
+  {
+    "type": "constant-density-gravity",
+    "original_count": 3,
+    "dated_exam_count": 0,
+    "dated_question_count": 0,
+    "dated_ids": [],
+    "bank_ids": [
+      "bank-q66"
+    ],
+    "note": "Additional method family; source associations are cross-links, not additive exam counts."
+  }
+]

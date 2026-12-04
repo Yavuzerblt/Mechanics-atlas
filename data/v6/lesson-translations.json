@@ -1,0 +1,297 @@
+{
+  "Static and kinetic friction": [
+    "Statik ve kinetik sürtünme",
+    "Statik sürtünme kaymayı önlemek için sınırına kadar kendini ayarlar; kinetik sürtünme ise yüzeyler birbirine göre kayarken etki eder. Hangi yasayı kullanacağına karar vermeden önce kaymadan gidip gidemeyeceğini test et.",
+    "f ve N: newton; μ boyutsuzdur. Statik eşitliği yalnızca eşik durumda kullan. Giancoli eşleşmesi: 4-8 Sürtünme."
+  ],
+  "Translating accelerating frame": [
+    "Doğrusal ivmeli referans sistemi",
+    "Yere göre A ile ivmelenen dönmeyen bir referans sisteminde cismin yer ivmesinden çerçevenin ivmesini çıkar. İvmeli çerçevede istersen −mA sözde kuvvetini ekleyerek çözebilirsin.",
+    "Yalnız doğrusal ivmelenen ve dönmeyen çerçevelerde kullan. Eylemsiz yer çerçevesinde sözde kuvvet ekleme. Giancoli eşleşmesi: 4-2 Eylemsiz referans çerçeveleri."
+  ],
+  "Apparent weight": [
+    "Görünür ağırlık",
+    "Tartı yerçekimi kuvvetini değil normal kuvveti ölçer.",
+    "N: N; g ve aᵧ: m/s². Yukarı pozitif, düşey temas; serbest düşmede N=0."
+  ],
+  "Universal gravitation": [
+    "Evrensel kütleçekim",
+    "Her iki kütle birbirini merkezlerini birleştiren doğrultuda çeker. Küresel bir cismin dışındaki alan, sanki tüm kütle merkezde toplanmış gibi davranır.",
+    "G: N·m²/kg²; M,m: kg; r merkezden uzaklıktır. Giancoli eşleşmesi: 5-5, 5-6."
+  ],
+  "Conics and apsides": [
+    "Konikler ve yörünge uçları",
+    "Merkez kütle elipsin merkezinde değil odağındadır. Çember sıfır dışmerkezlik durumudur.",
+    "a,b,r: aynı uzunluk birimi; e: boyutsuz. Elips 0≤e<1, parabol e=1, hiperbol e>1."
+  ],
+  "Kepler laws": [
+    "Kepler yasaları",
+    "Bağlı ideal yörünge elipstir; eşit sürelerde eşit alan taranır; periyot büyük yarı eksene bağlıdır.",
+    "T: s; a,r: m; v: m/s. Uydu kütlesi ihmal edilebilir; merkezi kuvvet."
+  ],
+  "Circular orbit": [
+    "Çembersel yörünge",
+    "Merkezcil ivme yörünge yarıçapındaki kütleçekim alanına eşittir.",
+    "v: m/s; T: s; r: m. Yalnız çembersel yörüngede."
+  ],
+  "Work": [
+    "İş",
+    "Yalnız yer değiştirme doğrultusundaki kuvvet bileşeni işe katkı verir.",
+    "W: J; F: N; r,d: m; θ: açı. Sabit kuvvette skaler çarpım, değişken kuvvette integral."
+  ],
+  "Work–kinetic energy theorem": [
+    "İş–kinetik enerji teoremi",
+    "Cisme etkiyen tüm kuvvetlerin işini topla.",
+    "K,W: J; m: kg; v: m/s. Eylemsiz sistemde. Sürtünme tek bir cisme pozitif iş yapabilir."
+  ],
+  "Power": [
+    "Güç",
+    "Güç enerjinin aktarılma hızıdır.",
+    "P: W=J/s; Δt: s. Kuvvetin uygulandığı noktanın anlık hızını kullan."
+  ],
+  "Conservative forces": [
+    "Korunumlu kuvvetler",
+    "Bir kuvvetin yaptığı iş yalnız başlangıç ve bitiş noktasına bağlıysa o kuvvet için potansiyel enerji tanımlanabilir. Bu durumda kuvvet ile potansiyel arasında eksi işaretli bir bağ vardır.",
+    "Yoldan bağımsızlık temel fikirdir. Giancoli eşleşmesi: 6-4 ve 6-5."
+  ],
+  "Gravity and springs": [
+    "Yerçekimi ve yaylar",
+    "Potansiyel enerjinin sıfır noktasını tutarlı seç.",
+    "k: N/m; x: gerçek uzama (m); y,r: m. Sabit g, ideal yay, sonsuzda sıfır kütleçekim potansiyeli."
+  ],
+  "Energy budget": [
+    "Enerji bilançosu",
+    "Korunumlu kuvvetleri potansiyelle, kalan işleri mekanik enerji değişimiyle hesaba kat.",
+    "E,K,U,W: J. Sistemi tanımla; aynı kuvveti iki kez sayma."
+  ],
+  "Turning points and equilibrium": [
+    "Dönüş noktaları ve denge",
+    "Dönüş noktalarında kinetik enerji sıfır olur; bu yüzden E = U yazılır. Denge konumları dU/dx = 0 koşulunu sağlar; kararlılık ise U(x) eğrisinin eğriliğiyle anlaşılır.",
+    "Kararlı denge, U’nun yerel minimumudur. Giancoli eşleşmesi: 6-4/6-5 düşüncesinin uzantısıdır."
+  ],
+  "Binding and escape": [
+    "Bağlanma ve kaçış",
+    "Potansiyel sonsuzda sıfırsa negatif toplam enerji bağlı yörünge demektir.",
+    "E: J; v: m/s. İdeal merkezi kütleçekim. E=0 sınır kaçış, E>0 bağlı olmayan hareket."
+  ],
+  "Rotating and translating frames": [
+    "Dönen ve öteleme yapan sistemler",
+    "Dönmeyen ivmeli sistemde sistem ivmesini çıkar. Sabit açısal hızla dönen sistemde merkezkaç ve Coriolis kuvvetleri de gerekir.",
+    "m: kg; Ω: rad/s; r: m; vrel: m/s; F: N. Sabit Ω ve sabit başlangıç noktası; açısal ivmede Euler terimi de vardır."
+  ],
+  "Conic classification and vis-viva": [
+    "Konik yörüngeler ve vis-viva",
+    "Kepler yasalarının Newton kütleçekimi ve enerjiyle genişletilmesi. Radyal olmayan yörüngelerde negatif enerji elips, sıfır enerji parabol, pozitif enerji hiperbol verir.",
+    "Elipste a pozitif, hiperbolde negatif; parabolde 1/a=0 ve e=1. Parabol için c/|a| kullanılmaz. Vis-viva, Giancoli §5-8 üzerine Atlas ek anlatımıdır."
+  ],
+  "Variable force and work graph": [
+    "Değişken kuvvet ve iş grafiği",
+    "Bir boyutta Fₓ-x grafiğinin işaretli alanı yapılan işe eşittir. Başka kuvvet iş yapmıyorsa negatif alan kinetik enerjiyi azaltır.",
+    "Fₓ: N; x: m; W: J. Başlangıçtan sona işaretli integral alınır."
+  ],
+  "Energy with rolling and oscillation (extension)": [
+    "Yuvarlanma ve salınım enerjisi (ek)",
+    "Yuvarlanan cismin dönme kinetik enerjisini de ekle. İdeal yayda toplam enerji sabittir ve dönüş noktalarında hız sıfırdır.",
+    "I: kg m²; ω: rad/s; A: m; k: N/m. Yuvarlanma için katı cisim; salınımda dengeye göre uzanım."
+  ],
+  "Friction on an incline and angled pull": [
+    "Eğik düzlemde sürtünme ve açılı çekme",
+    "Eğim boyunca ve yüzeye dik eksen seç. Başka dik kuvvet yoksa N=mg cosθ. Yatay zeminde yukarı açılı çekme N değerini azaltır. Kayma ve teması kaybetme koşulları ayrıdır.",
+    "N,F: newton; α,θ: açı; μₛ boyutsuz. Fmin sabit yatay zeminde sağa-yukarı çekme içindir."
+  ],
+  "Coupled blocks and no-slip test": [
+    "Bağlı bloklar ve kaymama testi",
+    "Cisimlerin birlikte hareket ettiği varsayılıyorsa önce ortak ivmeyi kabul et. Bu varsayımın gerektirdiği statik sürtünmeyi hesapla ve μₛN ile karşılaştır. Gerekli değer fazla çıkarsa kinetik sürtünmeye ve ayrı ivmelere geç.",
+    "Ortak ivme modeli yalnız bağıl kayma yokken geçerlidir. Giancoli eşleşmesi: 4-7 ve 4-8."
+  ],
+  "Gravitational field inside a sphere": [
+    "Küre içinde kütleçekim alanı",
+    "Küresel cismin dışında alan merkezdeki noktasal kütle gibidir. Homojen kürede içerideki kütle katkı verir; alan merkezden doğrusal artar.",
+    "ρ: kg/m³; R,r: m; g: m/s². İç formül yalnız homojen küre için."
+  ],
+  "Orbital energy and angular momentum": [
+    "Yörünge enerjisi ve açısal momentum",
+    "Merkezi kütleçekim merkez etrafında sıfır tork uygular. Özgül açısal momentum h=r v⊥; alan hızı h/2. Apsislerde hız teğettir.",
+    "h: m²/s; A: m²; E: J; a: işaretli yarı büyük eksen."
+  ],
+  "Work by springs and friction": [
+    "Yay ve sürtünmenin yaptığı iş",
+    "Hooke yasasına uyan yay için iş, yay potansiyel enerjisindeki değişimin ters işaretlisidir. Sabit N’li yatay bir yüzeyde kinetik sürtünme işi negatif ve yolla orantılıdır.",
+    "k: N/m; x,d: m. Giancoli eşleşmesi: 6-2 ve 6-4/6-5 bağlantıları."
+  ],
+  "Potential diagrams and stability": [
+    "Potansiyel grafikleri ve kararlılık",
+    "Kuvvet U grafiğinin negatif eğimidir. Sabit E için K=E−U; U>E yasak bölgedir. Yerel minimum kararlı, maksimum kararsız; düz durağan noktalar ayrıca incelenir.",
+    "F: N; U,E: J; x: m; v: m/s. Tek boyutlu korunumlu hareket; v sürattir."
+  ],
+  "Circular motion with energy": [
+    "Enerjiyle çembersel hareket",
+    "Önce enerji ile sürati bul, sonra Newton yasasını içe radyal ve teğetsel eksene izdüşür. İp itemez, tek taraflı ray çekemez. Halkaya geçirilmiş boncuk iki yönde kısıtlanabilir.",
+    "R: m; a: m/s²; F: N. Tepe sınırı ip veya tek taraflı iç ray için."
+  ],
+  "Binding, impulses and infinity": [
+    "Bağlanma, ani hız değişimi ve sonsuz",
+    "Ani hız değişiminde konum değişmeden kinetik enerji değişir. Hızları vektörel topla. Sonsuzda potansiyel sıfıra gider, negatif E sonsuza ulaşamaz. Bağlanma enerjisi E=0 için gereken en küçük enerji artışıdır.",
+    "v: m/s; E: J; r: m. Yalıtılmış merkezi kütleçekim; yol cisme çarpmamalıdır."
+  ],
+  "Free-body workflow for friction problems": [
+    "Sürtünmeli sorularda serbest cisim diyagramı akışı",
+    "Önce tüm gerçek kuvvetleri çiz, eksenleri beklenen harekete veya kısıta göre seç ve Newton’un ikinci yasasını bileşenler halinde yaz. Sürtünmenin yönü, yalnız cismin hızına değil gerçek ya da yaklaşan bağıl kaymaya göre belirlenir.",
+    "Bileşenlere ayırmadan sürtünme formülüne geçme. Giancoli eşleşmesi: 4-7 Serbest cisim diyagramları, 4-8 Eğikler."
+  ],
+  "Friction on an incline": [
+    "Eğik düzlemde sürtünme",
+    "Düzlem sabitse eksenleri eğik düzleme paralel ve dik seç. Başka normal bileşen yoksa N = mg cosθ olur. Düzlem boyunca gerekli statik sürtünmeyi μₛN ile karşılaştır.",
+    "N ve mg∥ newton cinsindendir; θ açıdır. Kaymama testi başarısız olursa kinetik sürtünmeye geç. Giancoli eşleşmesi: 4-8 Eğikler."
+  ],
+  "Angled pull and lift-off": [
+    "Açılı çekme ve yüzeyden ayrılma",
+    "α açılı bir çekme kuvveti normal kuvveti değiştirir; bu da maksimum sürtünmeyi değiştirir. “Kaymanın başlama” koşulunu “temasın kesilme” koşulundan ayrı incele.",
+    "Yatay zemin ve 0<α<90° için geçerlidir. Temas kesilmesi N = 0 olduğunda olur. Giancoli eşleşmesi: 4-6 Normal kuvvet, 4-8 Sürtünme."
+  ],
+  "Apparent weight and elevators": [
+    "Görünür ağırlık ve asansörler",
+    "Bir tartı mg’yi değil normal kuvveti ölçer. Düşey ivmenin yukarı yönlü bileşeni varsa görünür ağırlık artar, aşağı yönlü bileşeni varsa azalır.",
+    "Yukarıyı pozitif al. Serbest düşmede N = 0 olur. Giancoli eşleşmesi: 4-6 Ağırlık ve normal kuvvet; 5-2 ile temas fikirleri bağlantılıdır."
+  ],
+  "Rotating frames and fictitious forces": [
+    "Dönen çerçeveler ve görünür kuvvetler",
+    "Ω açısal hızıyla dönen koordinatlarda gerçek kuvvetlere görünür kuvvetler eklenir. Merkezkaç eksenden dışarı, Coriolis bağıl hıza dik yönelir.",
+    "Başlangıç noktası da öteleniyorsa −mA eklenir. Gerçek etkileşim değildir. Giancoli Ek C (PDF 1020 ve devamı); Euler vektör terimi Atlas ekidir."
+  ],
+  "Surface gravity and scaling": [
+    "Yüzey çekimi ve ölçekleme",
+    "Küresel cisimlerde yüzey çekimi kütle ve yarıçapa bağlıdır. Yoğunluk biliniyorsa M = 4πρR³/3 yazılarak g’nin R ve ρ ile nasıl değiştiği incelenir.",
+    "Gezegen karşılaştırmalarında kullanışlıdır. Homojen küre içinde g(r) ∝ r olur. Giancoli eşleşmesi: 5-5, 5-6."
+  ],
+  "Ellipse geometry and apsides": [
+    "Elips geometrisi ve apsisler",
+    "Elipste merkezde değil odakta merkezi kütle bulunur. Periapsis ve apoapsis, büyük yarı ekseni ve dışmerkezliği belirler.",
+    "Elips için 0 ≤ e < 1. Giancoli eşleşmesi: 5-8 Kepler yasaları."
+  ],
+  "Areal speed and angular momentum": [
+    "Alansal hız ve açısal momentum",
+    "Merkezi kuvvetlerde merkez etrafındaki tork sıfırdır; bu yüzden açısal momentum korunur. Sonuç olarak alansal hız sabittir; bu da Kepler’in ikinci yasasının Newtoncu biçimidir.",
+    "h: m²/s. Apsislerde hız yarıçapa diktir. Giancoli eşleşmesi: 5-8 Newton sentezi."
+  ],
+  "Orbital energy": [
+    "Yörünge enerjisi",
+    "Bağlı bir Kepler yörüngesinde toplam mekanik enerji yalnız büyük yarı eksene bağlıdır. Dairesel yörünge bunun a = r olan özel hâlidir.",
+    "E joule cinsindendir. Bu, elipste K ve U’nun ayrı ayrı sabit olduğu anlamına gelmez. Giancoli eşleşmesi: 5-7, 5-8 ve enerji bağlantıları."
+  ],
+  "Escape speed and infinity speed": [
+    "Kaçış hızı ve sonsuzdaki hız",
+    "Kaçış hızı, yarıçap r’den başlayıp sonsuzluğa sıfır artık hızla gidebilmek için gereken en küçük hızdır. Daha genel olarak sonsuzdaki fazla hız da enerji korunumundan bulunur.",
+    "Sürtünme ve daha sonra uygulanan itki ihmal edilir. Giancoli eşleşmesi: 5-7 ve 6. bölüm enerji fikirleri."
+  ],
+  "Work by a constant force": [
+    "Sabit kuvvetin yaptığı iş",
+    "İş, kuvvetin yer değiştirme doğrultusundaki bileşeni ile yer değiştirmenin çarpımıdır. Harekete dik bir kuvvet sıfır iş yapar.",
+    "W: J, F: N, d: m. İşaret için açıyı dikkatli kullan. Giancoli eşleşmesi: 6-1."
+  ],
+  "Sign of work and geometry": [
+    "İşin işareti ve geometri",
+    "Tek kuvvetin işi, yer değiştirme doğrultusundaki bileşenine bağlıdır. Kinetik enerjinin artıp azalmasını net iş belirler. Net iş sıfırsa hızın büyüklüğü değişmez; yönü değişebilir veya sabit kalabilir.",
+    "θ kuvvet ile yer değiştirme arasındaki açıdır; her zaman eğim açısı değildir. W: J, F: N, d: m. Giancoli §6-1, §6-3 (s.139–144)."
+  ],
+  "Work by a varying force": [
+    "Değişken kuvvetin yaptığı iş",
+    "Kuvvet konuma göre değişiyorsa yol boyunca kuvvet bileşenini integre et. Bir boyutta iş, Fₓ–x grafiğinin işaretli alanıdır.",
+    "Eksen altındaki alan negatiftir. Giancoli eşleşmesi: 6-2."
+  ],
+  "Kinetic energy": [
+    "Kinetik enerji",
+    "Kinetik enerji yalnız sürate bağlıdır, yöne bağlı değildir. Skaler bir büyüklüktür ve klasik mekaniğe göre negatif olamaz.",
+    "K: J; m: kg; v: m/s. Giancoli eşleşmesi: 6-3."
+  ],
+  "Work-problem workflow": [
+    "İş sorularında çözüm akışı",
+    "Çok adımlı sorularda iş yapan tüm kuvvetleri listele, sonra iş-enerji mi yoksa tam enerji korunumu mu daha uygun karar ver ve işaretleri dikkatle izle. Yol önemliyse ve saf potansiyel enerji tanımı yoksa iş-teoremini kullan.",
+    "Bu yeni bir yasa değil, çözüm stratejisi düğümüdür. Giancoli eşleşmesi: 6-1–6-3 ve 6-9."
+  ],
+  "Gravitational potential near Earth": [
+    "Yer yakınında kütleçekim potansiyeli",
+    "Dünya yüzeyine yakın bölgelerde kütleçekim potansiyel enerjisi yükseklikle yaklaşık doğrusal değişir. Sıfır seviyesini uygun seç ama tutarlı kal.",
+    "g yaklaşık sabit kabul edilen yükseklik farkları için geçerlidir. Giancoli eşleşmesi: 6-4."
+  ],
+  "Elastic potential energy": [
+    "Yay potansiyel enerjisi",
+    "İdeal yayın enerjisi doğal boyundan sapmanın karesiyle orantılıdır. Yay kuvveti potansiyelin negatif türevidir. Düşey düzende toplam potansiyelin denge konumu yayın doğal boyuyla aynı olmak zorunda değildir.",
+    "k: N/m, x: m, U: J. Hooke yasasının geçerli olduğu bölgede. Giancoli §6-4 (s.148; PDF 169)."
+  ],
+  "Gravitational potential of point masses": [
+    "Noktasal kütlelerin kütleçekim potansiyeli",
+    "Yörünge problemlerinde ve büyük yükseklik farklarında mgh yerine ters-r potansiyelini kullan. Sıfır seviye genellikle sonsuzda alınır.",
+    "Çekici iki cisim modelinde U her zaman negatiftir. Giancoli eşleşmesi: 6-4 ve 5. bölüm kütleçekim."
+  ],
+  "Mechanical energy conservation": [
+    "Mekanik enerjinin korunumu",
+    "Yalnız korunumlu kuvvetler iş yapıyorsa K + U sabittir. Bu, farklı konumlardaki hızları bulurken çoğu zaman Newton denklemlerinin yerini alır.",
+    "ΔK = −ΔU ile eşdeğerdir. Giancoli eşleşmesi: 6-6 ve 6-7."
+  ],
+  "Energy with nonconservative work": [
+    "Korunumsuz kuvvetlerle enerji",
+    "Sürtünme, itki ya da başka korunumsuz bir kuvvet varsa enerji denkliğine onun işini açıkça ekle.",
+    "Özel bir etkin model tanımlanmadıkça sürtünmeyi U içine gizleme. Giancoli eşleşmesi: 6-5 ve 6-9."
+  ],
+  "Binding energy and circular-orbit energy": [
+    "Bağlanma enerjisi ve dairesel yörünge enerjisi",
+    "Bağlı bir sistemin toplam enerjisi, sonsuzdaki sıfıra göre negatiftir. Cismi sonsuza çıkarmak için gereken enerji bağlanma enerjisidir.",
+    "Toplam enerji negatif olsa da bağlanma enerjisi pozitiftir. Giancoli eşleşmesi: kütleçekim/yörünge bölümleri ve 6. bölüm enerji fikirleri."
+  ],
+  "Escape and infinity speed": [
+    "Kaçış ve sonsuzdaki hız",
+    "Sonsuzda U=0 seçilirse, sonradan itki veya sürükleme yokken enerjetik kaçış sınırı E=0 ile bulunur. Gerçek yörünge merkez cisimle çarpışmamalıdır.",
+    "Sonsuzdaki hız formülü yalnız E≥0 ve sonsuza ulaşan yörüngeler için. Türetim: Giancoli §5-7 ve §6-6 üzerine Atlas ek anlatımı."
+  ],
+  "Accelerating ramp and wall": [
+    "İvmeli eğik düzlem ve duvar",
+    "Yüzeye teğet ve dik eksen seç. Dönmeyen ivmeli düzlemde etkin yerçekimi g−A vektörüdür. Dik bileşen normali, teğet bileşen sürtünmesiz bağıl ivmeyi belirler. Sağa ivmelenen ön camda N=mA; aşağı kayan cisme sürtünme yukarıdır.",
+    "ŝ yüzey boyunca, n̂ yüzeyden dışarı; tek taraflı temasta N≥0. Giancoli §4-7, §4-8 ve Ek C uygulaması."
+  ],
+  "Circular motion and friction": [
+    "Çembersel hareket ve sürtünme",
+    "Düz virajda gerekli içe doğru kuvveti statik sürtünme sağlar. Sürtünmesiz eğimli virajda normalin yatay bileşeni radyal ivmeyi, düşey bileşeni ağırlığı dengeler.",
+    "İlk sınır düz yol içindir; eğimli viraj bağıntısı sürtünmesizdir. β yataydan ölçülür. Giancoli §5-1–5-3 (s.110–118)."
+  ],
+  "Uniform sphere and two-body corrections": [
+    "Homojen küre ve iki cisim düzeltmesi",
+    "Küresel simetrili cismin dışında toplam kütle, homojen kürenin içinde ise içerilen kütle kullanılır. Benzer kütleli iki cisimde bağıl yörünge periyodu toplam kütleye bağlıdır.",
+    "ρ: kg/m³. İç bölge için homojen yoğunluk; iki cisimde a bağıl yörüngenin yarı büyük eksenidir. Giancoli §5-5, §5-6, §5-8 üzerine ek anlatım."
+  ],
+  "Satellite weightlessness and synchronous orbit": [
+    "Uydularda ağırlıksızlık ve eşzamanlı yörünge",
+    "Serbest düşen kabin ve yolcu birlikte ivmelendiği için yerçekimi kuvvetli olsa bile tartı sıfır gösterebilir. Jeostatik uydu ekvator üzerinde gezegenle aynı yönde ve aynı periyotla döner.",
+    "T: s; r merkezden ölçülür, yükseklik r−R. Giancoli §5-7 (s.122–125)."
+  ],
+  "Work at moving contacts": [
+    "Hareketli temaslarda iş",
+    "Kinetik sürtünme bağıl kayma hızına zıttır. Tek cisim üzerindeki işi pozitif, negatif veya sıfır olabilir; iki temas yüzeyinin toplam sürtünme gücü pozitif değildir. Kaymayan ideal temas cisimler arasında enerji aktarabilir.",
+    "Temas noktasının teğetsel hızları kullanılır. Giancoli §4-8 ve §6-9 üzerine Atlas ek anlatımı."
+  ],
+  "Potential gradient in several dimensions": [
+    "Çok boyutlu potansiyel ve gradyan",
+    "Her koordinata göre kısmi türev alırken diğerlerini sabit tut. Kuvvet potansiyelin en hızlı azaldığı yönü gösterir; ivme kuvvetin kütleye bölümüdür.",
+    "U: J, koordinatlar: m, türevler: N. Giancoli §6-4–6-5 üzerine kalkülüs ek anlatımı."
+  ],
+  "Spring constraints and combined potentials": [
+    "Yay kısıtları ve birleşik potansiyel",
+    "Önce her yayın gerçek uzamasını seçilen koordinatın fonksiyonu olarak yaz. İki eş yatay yayda U=kx²; bir yayın uzaması 2x ise U=2kx² ve genelleştirilmiş kuvvet −4kx olur. Düşey iki yaya mgy ekle.",
+    "İdeal kütlesiz yay ve makara. Yay uzaması ile bloğun yer değiştirmesini karıştırma. Giancoli §6-4, §6-7 uygulaması."
+  ],
+  "Circular tracks, strings and pendulums": [
+    "Çembersel ray, ip ve sarkaç",
+    "Önce enerjiyle hızı, sonra içe doğru Newton yasasıyla temas kuvvetini veya gerilmeyi bul. Aşağı düşeyden θ açılı sarkaçta T−mg cosθ=mv²/L. İp T=0 iken gevşer; iç yüzeydeki blok N=0 iken ayrılabilir. Halkaya geçirilmiş boncuk iki yönlü kısıt kuvveti görebilir.",
+    "Tepe hız şartı yerçekimi ve içe doğru tek taraflı temas/gerilme içindir. Giancoli §5-2, §5-4, §6-7, §11-4."
+  ],
+  "Rolling and oscillator energy (mixed-topic extension)": [
+    "Yuvarlanma ve salınım enerjisi (karma konu)",
+    "Yuvarlanan katı cismin öteleme ve dönme kinetik enerjileri vardır. Sabit yüzeyde kaymadan yuvarlanmada v_cm=ωR. İdeal yay salınımında dengeye göre enerji genliğin karesiyle orantılıdır.",
+    "Karma konu; otomatik olarak temel vize kapsamı sayılmaz. Giancoli §8-3, §8-7 ve §11-2."
+  ],
+  "Potential-energy diagrams and stability": [
+    "Potansiyel enerji grafikleri ve kararlılık",
+    "U(x) grafiğinin negatif eğimi kuvveti, E−U farkı kinetik enerjiyi verir. Böylece izinli bölgeleri, dönüm noktalarını ve kararlı ya da kararsız dengeyi grafikten okuyabilirsin.",
+    "E≥U olmalı. Giancoli §6-4–6-7 üzerine Atlas ek anlatımı."
+  ]
+}
